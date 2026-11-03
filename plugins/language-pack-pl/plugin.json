@@ -1,0 +1,36 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.language-pack-pl",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.2",
+  "minAppVersion": "0.39.1",
+  "platforms": [
+    "desktop"
+  ],
+  "activationEvents": [],
+  "permissions": {},
+  "contributes": {},
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json",
+    "pl": "locales/pl.json"
+  },
+  "resources": {
+    "languages": [
+      {
+        "locale": "pl",
+        "name": "Polski",
+        "messages": "messages/pl.json"
+      }
+    ]
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/language-pack-pl",
+  "license": "GPL-3.0-or-later"
+}

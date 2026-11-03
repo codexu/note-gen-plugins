@@ -28,6 +28,17 @@ NoteGen 官方插件源码与静态插件市场发布工具的维护仓库。
 | [德语语言包](plugins/language-pack-de) | `top.notegen.language-pack-de` | 添加德语界面（由原内置语言迁移） |
 | [韩语语言包](plugins/language-pack-ko) | `top.notegen.language-pack-ko` | 添加韩语界面 |
 | [俄语语言包](plugins/language-pack-ru) | `top.notegen.language-pack-ru` | 添加俄语界面（译文仍需母语校对） |
+| [西班牙语语言包](plugins/language-pack-es) | `top.notegen.language-pack-es` | 添加西班牙语界面（待发布） |
+| [法语语言包](plugins/language-pack-fr) | `top.notegen.language-pack-fr` | 添加法语界面（待发布） |
+| [意大利语语言包](plugins/language-pack-it) | `top.notegen.language-pack-it` | 添加意大利语界面（待发布） |
+| [印度尼西亚语语言包](plugins/language-pack-id) | `top.notegen.language-pack-id` | 添加印度尼西亚语界面（待发布） |
+| [越南语语言包](plugins/language-pack-vi) | `top.notegen.language-pack-vi` | 添加越南语界面（待发布） |
+| [土耳其语语言包](plugins/language-pack-tr) | `top.notegen.language-pack-tr` | 添加土耳其语界面（待发布） |
+| [波兰语语言包](plugins/language-pack-pl) | `top.notegen.language-pack-pl` | 添加波兰语界面（待发布） |
+| [荷兰语语言包](plugins/language-pack-nl) | `top.notegen.language-pack-nl` | 添加荷兰语界面（待发布） |
+| [阿拉伯语语言包](plugins/language-pack-ar) | `top.notegen.language-pack-ar` | 添加阿拉伯语界面（待发布） |
+| [印地语语言包](plugins/language-pack-hi) | `top.notegen.language-pack-hi` | 添加印地语界面（待发布） |
+| [泰语语言包](plugins/language-pack-th) | `top.notegen.language-pack-th` | 添加泰语界面（待发布） |
 | [动态模板](plugins/templates) | `top.notegen.templates` | Markdown 动态模板和自定义字段 |
 | [主题](plugins/themes) | `top.notegen.themes` | 三组完整明暗配色主题 |
 

@@ -10,4 +10,6 @@ Select another language to switch away. Disabling or uninstalling retains any bu
 
 If the language is missing, check activation in the current workspace. Released NoteGen 0.39.1 is supported; see [README](README.en.md) for version and compatibility details. Source preparation is not packaging, signing or publication.
 
-This revision covers 5,168 host fields: 5,166 supplied messages and two inherited ER code templates. Future missing fields follow host fallback rules. Code, paths and product names may remain literal. Other plugins maintain their own translations. Automated checks and builds passed; desktop UI acceptance and native review remain pending.
+This revision covers 5,340 host fields: 5,338 supplied messages and two inherited ER code templates. Future missing fields follow host fallback rules. Code, paths and product names may remain literal. Other plugins maintain their own translations. The 2026-11-03 update adds Wiki, folder activity and Agent change navigation translations and revises RAG wording. Automated checks and builds have not been run for this revision; desktop UI acceptance and native review remain pending.
+
+Version `0.1.1` is prepared for release alongside NoteGen 0.40.0 and has not yet been published.

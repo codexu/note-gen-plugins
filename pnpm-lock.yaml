@@ -316,6 +316,72 @@ importers:
         specifier: ^5.8.3
         version: 5.9.3
 
+  plugins/language-pack-es:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-fr:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-it:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-id:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-vi:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-tr:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-pl:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-nl:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-ar:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-hi:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
+  plugins/language-pack-th:
+    devDependencies:
+      '@notegen/plugin-cli':
+        specifier: workspace:^
+        version: link:../../.sdk/packages/plugin-cli
+
   plugins/language-pack-ja:
     devDependencies:
       '@notegen/plugin-cli':

@@ -30,6 +30,17 @@ release tooling.
 | [German Language Pack](plugins/language-pack-de) | `top.notegen.language-pack-de` | German interface translations migrated from the host |
 | [Korean Language Pack](plugins/language-pack-ko) | `top.notegen.language-pack-ko` | Korean interface translations |
 | [Russian Language Pack](plugins/language-pack-ru) | `top.notegen.language-pack-ru` | Add Russian to the interface (translations still need native review) |
+| [Spanish Language Pack](plugins/language-pack-es) | `top.notegen.language-pack-es` | Add Spanish interface translations (unreleased) |
+| [French Language Pack](plugins/language-pack-fr) | `top.notegen.language-pack-fr` | Add French interface translations (unreleased) |
+| [Italian Language Pack](plugins/language-pack-it) | `top.notegen.language-pack-it` | Add Italian interface translations (unreleased) |
+| [Indonesian Language Pack](plugins/language-pack-id) | `top.notegen.language-pack-id` | Add Indonesian interface translations (unreleased) |
+| [Vietnamese Language Pack](plugins/language-pack-vi) | `top.notegen.language-pack-vi` | Add Vietnamese interface translations (unreleased) |
+| [Turkish Language Pack](plugins/language-pack-tr) | `top.notegen.language-pack-tr` | Add Turkish interface translations (unreleased) |
+| [Polish Language Pack](plugins/language-pack-pl) | `top.notegen.language-pack-pl` | Add Polish interface translations (unreleased) |
+| [Dutch Language Pack](plugins/language-pack-nl) | `top.notegen.language-pack-nl` | Add Dutch interface translations (unreleased) |
+| [Arabic Language Pack](plugins/language-pack-ar) | `top.notegen.language-pack-ar` | Add Arabic interface translations (unreleased) |
+| [Hindi Language Pack](plugins/language-pack-hi) | `top.notegen.language-pack-hi` | Add Hindi interface translations (unreleased) |
+| [Thai Language Pack](plugins/language-pack-th) | `top.notegen.language-pack-th` | Add Thai interface translations (unreleased) |
 | [Dynamic Templates](plugins/templates) | `top.notegen.templates` | Markdown templates and custom fields |
 | [NoteGen Themes](plugins/themes) | `top.notegen.themes` | Three themes with light and dark palettes |
 

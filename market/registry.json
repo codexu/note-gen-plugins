@@ -110,7 +110,7 @@
       ],
       "featured": true,
       "official": true,
-      "changelog": "补齐韩语界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。",
+      "changelog": "更新至 0.1.2（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。",
       "localizations": {
         "en": {
           "name": "Korean Language Pack",
@@ -129,7 +129,7 @@
       ],
       "featured": false,
       "official": true,
-      "changelog": "补齐俄语界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。",
+      "changelog": "更新至 0.1.2（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。",
       "localizations": {
         "en": {
           "name": "Russian Language Pack",
@@ -517,7 +517,7 @@
           "description": "为 NoteGen 界面添加日语支持。"
         }
       },
-      "changelog": "迁移原内置日语界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。"
+      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
     },
     {
       "directory": "plugins/language-pack-pt-br",
@@ -536,7 +536,7 @@
           "description": "为 NoteGen 界面添加巴西葡萄牙语支持。"
         }
       },
-      "changelog": "迁移原内置巴西葡萄牙语界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。"
+      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
     },
     {
       "directory": "plugins/language-pack-zh-tw",
@@ -555,7 +555,7 @@
           "description": "为 NoteGen 界面添加繁体中文支持。"
         }
       },
-      "changelog": "迁移原内置繁体中文界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。"
+      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
     },
     {
       "directory": "plugins/language-pack-de",
@@ -574,7 +574,216 @@
           "description": "为 NoteGen 界面添加德语支持。"
         }
       },
-      "changelog": "迁移原内置德语界面文案至当前宿主的 5,168 个字段，直接提供 5,166 项译文，两项 ER 代码模板继承宿主，兼容已发布的 NoteGen 0.39.1。保留参数和路径标记；桌面界面验收仍待完成。"
+      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
+    },
+    {
+      "directory": "plugins/language-pack-es",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Spanish Language Pack",
+          "description": "Add Spanish to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "西班牙语语言包",
+          "description": "为 NoteGen 界面添加西班牙语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立西班牙语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-fr",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "French Language Pack",
+          "description": "Add French to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "法语语言包",
+          "description": "为 NoteGen 界面添加法语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立法语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-it",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Italian Language Pack",
+          "description": "Add Italian to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "意大利语语言包",
+          "description": "为 NoteGen 界面添加意大利语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立意大利语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-id",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Indonesian Language Pack",
+          "description": "Add Indonesian to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "印度尼西亚语语言包",
+          "description": "为 NoteGen 界面添加印度尼西亚语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立印度尼西亚语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-vi",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Vietnamese Language Pack",
+          "description": "Add Vietnamese to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "越南语语言包",
+          "description": "为 NoteGen 界面添加越南语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立越南语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-tr",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Turkish Language Pack",
+          "description": "Add Turkish to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "土耳其语语言包",
+          "description": "为 NoteGen 界面添加土耳其语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立土耳其语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-pl",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Polish Language Pack",
+          "description": "Add Polish to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "波兰语语言包",
+          "description": "为 NoteGen 界面添加波兰语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立波兰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-nl",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Dutch Language Pack",
+          "description": "Add Dutch to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "荷兰语语言包",
+          "description": "为 NoteGen 界面添加荷兰语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立荷兰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-ar",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Arabic Language Pack",
+          "description": "Add Arabic to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "阿拉伯语语言包",
+          "description": "为 NoteGen 界面添加阿拉伯语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立阿拉伯语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。 本轮不包含宿主全局 RTL 布局。"
+    },
+    {
+      "directory": "plugins/language-pack-hi",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Hindi Language Pack",
+          "description": "Add Hindi to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "印地语语言包",
+          "description": "为 NoteGen 界面添加印地语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立印地语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+    },
+    {
+      "directory": "plugins/language-pack-th",
+      "categories": [
+        "language"
+      ],
+      "featured": false,
+      "official": true,
+      "localizations": {
+        "en": {
+          "name": "Thai Language Pack",
+          "description": "Add Thai to the NoteGen interface."
+        },
+        "zh-CN": {
+          "name": "泰语语言包",
+          "description": "为 NoteGen 界面添加泰语支持。"
+        }
+      },
+      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立泰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
     }
   ]
 }
