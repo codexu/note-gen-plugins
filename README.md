@@ -42,7 +42,7 @@ NoteGen 官方插件源码与静态插件市场发布工具的维护仓库。
 | [动态模板](plugins/templates) | `top.notegen.templates` | Markdown 动态模板和自定义字段 |
 | [主题](plugins/themes) | `top.notegen.themes` | 三组完整明暗配色主题 |
 
-文档预览、文件图标、韩语语言包、动态模板和主题最低要求 NoteGen 0.37.1；公众号排版与导出最低要求 NoteGen 0.38.0。所有插件还需满足各自声明的插件 API 版本。本次新增的 12 个代码块预览插件最低要求 NoteGen 0.38.3。
+文档预览、文件图标、动态模板和主题最低要求 NoteGen 0.37.1，公众号排版与导出最低要求 NoteGen 0.38.0。新版韩语语言包 0.1.2 最低要求 NoteGen 0.40.0，NoteGen 0.39.x 可继续使用兼容的历史版本。所有插件还需满足各自声明的插件 API 版本。本次新增的 12 个代码块预览插件最低要求 NoteGen 0.38.3。
 
 这些插件都是独立插件，只使用
 [`@notegen/plugin-api`](https://github.com/codexu/note-gen-plugin-sdk/tree/main/packages/plugin-api)

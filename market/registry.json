@@ -110,7 +110,7 @@
       ],
       "featured": true,
       "official": true,
-      "changelog": "更新至 0.1.2（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。",
+      "changelog": "更新至 0.1.2，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。",
       "localizations": {
         "en": {
           "name": "Korean Language Pack",
@@ -129,7 +129,7 @@
       ],
       "featured": false,
       "official": true,
-      "changelog": "更新至 0.1.2（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。",
+      "changelog": "更新至 0.1.2，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。",
       "localizations": {
         "en": {
           "name": "Russian Language Pack",
@@ -517,7 +517,7 @@
           "description": "为 NoteGen 界面添加日语支持。"
         }
       },
-      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
+      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
     },
     {
       "directory": "plugins/language-pack-pt-br",
@@ -536,7 +536,7 @@
           "description": "为 NoteGen 界面添加巴西葡萄牙语支持。"
         }
       },
-      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
+      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
     },
     {
       "directory": "plugins/language-pack-zh-tw",
@@ -555,7 +555,7 @@
           "description": "为 NoteGen 界面添加繁体中文支持。"
         }
       },
-      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
+      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
     },
     {
       "directory": "plugins/language-pack-de",
@@ -574,7 +574,7 @@
           "description": "为 NoteGen 界面添加德语支持。"
         }
       },
-      "changelog": "更新至 0.1.1（计划随 NoteGen 0.40.0 发布）：新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。直接提供 5,338 项消息，两项 Mermaid ER 代码模板继承宿主，保持 NoteGen 0.39.1 兼容性。已完成翻译字段覆盖检查；本轮尚未构建、打包或完成桌面界面验收。"
+      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
     },
     {
       "directory": "plugins/language-pack-es",

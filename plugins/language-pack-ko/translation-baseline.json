@@ -38,10 +38,19 @@
     ]
   },
   "translationMethod": "Preserved existing translations; authored missing and changed messages with source parameters and technical identifiers retained. On 2026-11-03, authored translations for 172 new UI messages and revised 6 changed messages against the current host source.",
-  "reviewStatus": "Translation field coverage checked on 2026-11-03: no missing UI messages or extra fields; five empty values match the source; two ER code templates inherit host values. The 178 added/revised messages are translated except the preserved LLM Wiki feature name. ICU validation, tests, lint, type checks, build and packaging have not been run for this revision. Desktop UI acceptance and native-language review remain pending. Earlier verification applies only to previousBaseline.",
+  "reviewStatus": "Field coverage of the 2026-11-03 translation baseline was checked: no missing UI messages or extra fields; five empty values match the source; two ER code templates inherit host values. The 178 added/revised messages are translated except the preserved LLM Wiki feature name. The NoteGen 0.40.0 prompt correction and current local unsigned verification are recorded below. Manual desktop UI acceptance, signed upgrade verification, and native-language review remain pending.",
   "verification": {
-    "status": "pending",
+    "status": "local-unsigned-passed",
+    "date": "2026-11-27",
+    "hostVersion": "0.40.0",
+    "sdkBuild": "passed",
+    "unsignedArchiveValidation": "passed",
+    "hostManifestAndLanguageResourceValidation": "passed",
+    "icuCatalogRegistrationAndPathInterpolation": "passed",
+    "newPackageRejectedOn": ["0.39.0", "0.39.1", "0.39.2"],
+    "signedHistoricalPackageVerifiedOn": ["0.39.2"],
     "desktopUiAcceptance": "pending",
+    "signedUpgrade": "pending",
     "nativeLanguageReview": "pending"
   },
   "fallbackReason": "Inherit the two unchanged Mermaid ER code templates from the host. Their literal o{ syntax is not valid ICU and NoteGen 0.39.1 parses both the override and its Chinese baseline; omitting these code examples preserves compatibility without losing translated UI messages.",
@@ -75,10 +84,17 @@
     "revisedUiMessages": 6,
     "inheritedCodeTemplates": 2
   },
+  "compatibilityUpdate": {
+    "hostVersion": "0.40.0",
+    "hostCommit": "e3e6b53d73f32e96bfe99d9bbbf0205c144d86d0",
+    "messageKey": "article.emptyState.onboarding.agentPrompt.intro",
+    "icuArguments": ["path"],
+    "legacyHostPolicy": "Use an existing compatible package on NoteGen 0.39.x."
+  },
   "releasePlan": {
     "hostVersion": "0.40.0",
-    "status": "metadata-prepared",
-    "note": "Release this translation update together with NoteGen 0.40.0; do not publish separately beforehand. Versions, documentation and marketplace changelog are prepared. Build, packaging, commit, push, signing and publication have not been performed for this revision.",
+    "status": "local-unsigned-verified",
+    "note": "This revision targets NoteGen 0.40.0 and later. The local unsigned package passed compatibility checks. Manual desktop acceptance, signed upgrade verification, and native-language review are pending.",
     "pluginVersion": "0.1.2"
   },
   "coverageReview": {

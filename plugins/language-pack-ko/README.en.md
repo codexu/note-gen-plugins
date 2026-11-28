@@ -6,15 +6,15 @@ Adds **한국어** to NoteGen. Version `0.1.2` supplies declarative language res
 
 ## Install and switch
 
-Install and enable the pack in the current workspace, then open Settings → General Settings → Interface Settings → Language and choose **한국어**. Hosts after the language migration build in only Simplified Chinese and English. NoteGen 0.39.1 retains its original built-in languages, which packs can supplement.
+Install and enable the pack in the current workspace, then open Settings → General Settings → Interface Settings → Language and choose **한국어**. NoteGen 0.40.0 includes Simplified Chinese and English by default.
 
-Supports released NoteGen `0.39.1` and later. Two Mermaid ER code templates inherit host values, so the unreleased unchanged-literal validation fix is not required. Language resource protocol `0.1.2` is unchanged. Desktop only: mobile message fields are retained but do not imply mobile installation support.
+This version requires NoteGen `0.40.0` or later on desktop and uses language resource protocol `0.1.2`. For NoteGen 0.39.x, use an existing compatible version of the pack.
 
 ## Coverage and maintenance
 
-`messages/ko.json` covers **5,340 fields: 5,338 supplied messages and two ER code templates inherited from the host** from the current host baseline, including `common`. It covers settings, records, tags, AI chat, the editor, files, sync, canvases, plugin management and windows. See [translation-baseline.json](translation-baseline.json) for the source commit, hashes and review status.
+`messages/ko.json` covers **5,340 fields: 5,338 supplied messages and two ER code templates inherited from the host** from the translation baseline, including `common`. It covers settings, records, tags, AI chat, the editor, files, sync, canvases, plugin management and windows. See [translation-baseline.json](translation-baseline.json) for the source commit, hashes and review status.
 
-Existing translations retained; missing and changed host messages authored for this revision. The previous baseline passed field coverage, ICU argument checks, host registration and fallback logic, plugin build/pack and the host production build on 2026-11-01. The 2026-11-03 update adds 172 UI messages and revises six existing messages; validation and builds have not been run for this revision. Desktop UI acceptance and native-language review remain pending.
+Existing translations retained; missing and changed host messages authored for this revision. The previous baseline passed field coverage, ICU argument checks, host registration and fallback logic, plugin build/pack and the host production build on 2026-11-01. The 2026-11-03 update adds 172 UI messages and revises six existing messages.
 
 - Preserve ICU argument names and compatible plural structures.
 - Mermaid templates retain executable syntax. `settings.editor.mermaid.templates.er` and `editor.mermaid.templates.er` are omitted and inherited from the host so older ICU validators do not interpret literal `o{` as an argument. These two code examples are not untranslated UI messages.
@@ -28,7 +28,7 @@ After disabling or uninstalling the pack, a built-in language or another provide
 
 ## Developer import
 
-From the plugin repository (not run for the 2026-11-03 update):
+Run the following commands in the plugin repository.
 
 ```bash
 pnpm --filter @notegen/plugin-language-pack-ko build
@@ -44,6 +44,6 @@ Check installation, activation, selection, restart, workspace switching, disable
 
 ## Companion update for NoteGen 0.40.0 (unreleased)
 
-Planned version `0.1.2` adds 172 UI translations and revises six RAG messages, covering LLM Wiki, folder knowledge management and activity status, and Agent change navigation. The pack supplies 5,338 messages and inherits two Mermaid ER code templates from the host. The NoteGen 0.39.1 compatibility declaration is retained; the new UI messages serve 0.40.0.
+Planned version `0.1.2` adds 172 UI translations and revises six RAG messages, covering LLM Wiki, folder knowledge management and activity status, and Agent change navigation. The pack supplies 5,338 messages and inherits two Mermaid ER code templates from the host. The onboarding Agent prompt now uses `{path}` to name the practice note. It asks the Agent to edit only that note, keep the original, and add the corresponding Chinese or English translation after each paragraph.
 
-Translation field coverage has been checked. Builds and packaging have not been run for this revision; desktop acceptance and native review remain pending. Release together with NoteGen 0.40.0, with no separate earlier publication.
+The local SDK build, unsigned packaging and full archive validation passed. The NoteGen 0.40.0 language validator accepted registration and unregistration of the full catalog and resolved the practice note path. The CLI rejected the new pack for NoteGen 0.39.0, 0.39.1 and 0.39.2. The signed historical pack passed the 0.39.2 compatibility checks. Manual desktop acceptance, signed upgrade verification and native-language review are pending.

@@ -5519,7 +5519,7 @@
         "agentPrompt": {
           "label": "Prompt de exemplo",
           "use": "Usar este prompt",
-          "intro": "Please directly revise the note I just organized into a bilingual Chinese-English version.",
+          "intro": "Deixe a nota de prática “{path}” bilíngue, em chinês e inglês. Mantenha o texto original e acrescente a tradução correspondente após cada parágrafo. Edite apenas esta nota.",
           "requirement1": "",
           "requirement2": "",
           "requirement3": "",

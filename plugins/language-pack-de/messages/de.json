@@ -5519,7 +5519,7 @@
         "agentPrompt": {
           "label": "Beispiel-Prompt",
           "use": "Diesen Prompt verwenden",
-          "intro": "Bitte überarbeite die Notiz, die ich gerade organisiert habe, direkt in eine zweisprachige Version (Chinesisch-Englisch).",
+          "intro": "Erstelle für die Übungsnotiz „{path}“ eine zweisprachige Fassung auf Chinesisch und Englisch. Behalte den Originaltext bei und füge nach jedem Absatz die entsprechende Übersetzung hinzu. Bearbeite nur diese Notiz.",
           "requirement1": "",
           "requirement2": "",
           "requirement3": "",
