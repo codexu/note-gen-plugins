@@ -7,7 +7,18 @@
     "jump": "Ga naar verandering {index}",
     "inserted": "Toegevoegd",
     "removed": "Verwijderd",
-    "replaced": "Vervangen"
+    "replaced": "Vervangen",
+    "attributes": "Attribuutwijzigingen",
+    "before": "Voor",
+    "after": "Na",
+    "imageLoading": "Afbeelding wordt geladen...",
+    "imageError": "Afbeelding niet beschikbaar. Bekijk zijn bronpad.",
+    "linkUrl": "Koppelingsadres",
+    "imageSource": "Afbeeldingsbron",
+    "imageDescription": "Afbeeldingsbeschrijving",
+    "title": "Titel",
+    "reviewing": "Agent wijzigingen doornemen. Het document is tijdelijk alleen-lezen.",
+    "returnToEditing": "Annuleren en terugkeren naar bewerken"
   },
   "screenshotPin": {
     "title": "Schermafdruk met gepind",
@@ -111,11 +122,11 @@
     "moreRecord": "Meer records",
     "open": "Openen",
     "showMain": "Hoofdvenster tonen",
-    "newNote": "Nieuwe opmerking",
+    "newNote": "Nieuwe notitie",
     "newFolder": "Nieuwe map",
     "settings": "Instellingen",
     "window": "Venster",
-    "pinToggle": "Vastzetten of losmaken",
+    "pinToggle": "Vastzetten / Losmaken",
     "hideWindow": "Verbergen voor lade",
     "quit": "NoteGen stoppen"
   },
@@ -1782,10 +1793,10 @@
       "tts": {
         "title": "Tekst-tot-spraak (TTS)",
         "desc": "Voorlezen van de functionaliteit voor het afspelen van spraak voor chat-inhoud instellen.",
-        "modeDesc": "Liever standaard browser en systeemstemmen, en gebruik een model alleen wanneer dat nodig is voor een betere ervaring.",
+        "modeDesc": "De automatische modus gebruikt eerst het geselecteerde model en valt terug op een systeemstem.",
         "model": {
           "title": "Model TTS",
-          "desc": "Optioneel. Stel een model in om de automatische modus te verbeteren of om alleen modelmodus aan te zetten."
+          "desc": "Je eigen geconfigureerde model heeft standaard voorrang. Anders stuurt NoteGen TTS de tekst naar de cloud voor spraaksynthese."
         },
         "speed": {
           "title": "Speech rate",
@@ -1798,24 +1809,32 @@
         "modeDesc": "Liever standaard native browser herkenning, en terugvallen op een model wanneer lokale ondersteuning is niet beschikbaar.",
         "model": {
           "title": "STT-model",
-          "desc": "Optioneel. Stel een model in voor automatische terugval of voor model-alleen modus."
+          "desc": "Uw geconfigureerd model heeft prioriteit. Anders uploadt NoteGen STT opnames naar de cloud voor transcriptie."
+        },
+        "dictation": {
+          "title": "Chattendictie",
+          "desc": "Autostreams met herkende real-time modellen en transcribers andere opnames nadat u stopt. Pauzeer detectie uploadt een clip per zin, elk tellend als een verzoek. Annuleren kan audio die al in een van beide live modes is verzonden niet intrekken.",
+          "auto": "Automatisch",
+          "realtime": "OpenAI Realtime",
+          "segmented": "Splitsen bij pauzes",
+          "file": "Na opname"
         }
       }
     },
     "readAloud": {
       "title": "Hardop lezen",
-      "desc": "Stel voorlezen hardop gedrag in. Systeemstemmen hebben standaard de voorkeur, met modelspraak als een verbetering.",
+      "desc": "Kies een spraakmodel en afspeelmodus.",
       "options": {
         "mode": {
           "title": "Modus",
-          "desc": "Automodus geeft de voorkeur aan systeemstemmen en probeert alleen een model wanneer lokale spraak niet beschikbaar is.",
+          "desc": "De automatische modus gebruikt eerst het geselecteerde model en valt terug op een systeemstem.",
           "auto": "Automatisch (aanbevolen)",
           "local": "Alleen lokaal",
           "model": "Uitsluitend model"
         },
         "audioModel": {
           "title": "Hard lezen model",
-          "desc": "Optioneel. Stel een model in om de automatische modus te verbeteren of om alleen modelmodus aan te zetten."
+          "desc": "Je eigen geconfigureerde model heeft standaard voorrang. Anders stuurt NoteGen TTS de tekst naar de cloud voor spraaksynthese."
         },
         "speed": {
           "title": "Snelheid",
@@ -1895,11 +1914,11 @@
         "description": "Noten, records en instellingen blijven op dit apparaat staan. Bestaande externe instellingen worden bewaard zodat u op elk moment kunt terugschakelen."
       },
       "selfHosted": {
-        "title": "Zelf-gehost",
-        "experimentalWarningTitle": "Zelf-gehoste synchronisatie is experimenteel",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen sync is experimenteel",
         "experimentalWarningDescription": "Deze functie kan onbekende defecten bevatten. De veiligheid van gegevens tijdens synchronisatie of in opslag op afstand is momenteel niet gegarandeerd.",
         "experimentalBackupTitle": "Een back-up van uw gegevens voordat u doorgaat",
-        "experimentalBackupDescription": "Maak een complete back-up van uw werkblad voordat u deze functie inschakelt en bewaar herstelbare kopieën tijdens het gebruik ervan. Gebruik geen zelfgehoste synchronisatie als enige back-up voor belangrijke gegevens.",
+        "experimentalBackupDescription": "Maak een aparte back-up van uw werkruimte voordat u synchroniseert, en bewaar herstelbare kopieën tijdens het gebruik ervan.",
         "experimentalAcknowledge": "Ik begrijp de risico’s en wil doorgaan.",
         "deploymentGuide": "Bekijk server implementatie handleiding",
         "transferTarget": "Kies een eigen beschrijfbare werkruimte",
@@ -1912,7 +1931,6 @@
         "instanceChangeDescription": "De instantie-identiteit op {server} is veranderd. Ga verder na bevestiging dat u de server opnieuw hebt ingesteld of vervangen. Na een succesvolle aanmelding worden oude sync bindingen, referenties en sync sleutels gepensioneerd. Lokale notities worden bewaard, en u moet gegevensverschillen bekijken voordat u gaat synchroniseren.",
         "instanceChangeConfirm": "Bevestigen en opnieuw verbinden",
         "instanceChangeCancel": "Annuleren",
-        "connectedToast": "Bevestig uw gegevens om te beginnen met synchroniseren.",
         "connectionFailed": "Verbinding mislukt",
         "disconnectedToast": "Zelfgehoste synchronisatie verbroken",
         "connectionTitle": "Verbinden met zelf-gehoste synchronisatie",
@@ -1923,16 +1941,16 @@
         "insecureDescription": "Dit is een niet-lokaal HTTP adres. Login en sync verkeer kan zichtbaar zijn op het netwerk.",
         "login": "Rekening",
         "password": "Wachtwoord",
-        "totp": "Code met twee factoren (facultatief)",
+        "totp": "Code met twee factoren",
         "connected": "Verbonden",
-        "browserAuthorization": "Machtigen in browser",
-        "passwordLogin": "Aanmelden met wachtwoord",
-        "usePassword": "Wachtwoord of TOTP gebruiken",
+        "browserAuthorization": "Aanmelden met browser",
+        "passwordLogin": "Aanmelden",
+        "usePassword": "Aanmelden met gebruikersnaam en wachtwoord",
         "disconnectTitle": "Server verbreken",
         "disconnectDescription": "De sleutels van de geloofsbrieven en het werkblad worden uit beveiligde opslag verwijderd; gedownloade lokale bestanden worden bewaard.",
         "disconnect": "Verbinding verbreken",
         "reauthenticationTitle": "Vergunning verlopen",
-        "reauthenticationDescription": "Machtig opnieuw in uw browser. Bestaande lokale gegevens en werkruimte verenigingen worden bewaard.",
+        "reauthenticationDescription": "Meld je weer aan bij je huidige account om weer te synchroniseren.",
         "personalDataTitle": "Persoonsgegevens",
         "personalDataDescription": "Kies welke persoonlijke-ruimtedomeinen synchroniseren. Paden, geheimen, caches, indexen en hardwarekeuzes blijven altijd lokaal.",
         "domains": {
@@ -2059,7 +2077,77 @@
           "viewer": "Kijker",
           "editor": "Editor",
           "manager": "Manager"
-        }
+        },
+        "accountUnavailable": "Accountgegevens niet beschikbaar",
+        "currentSyncAccount": "Momenteel synchroniseren met {login}",
+        "currentLinkedAccount": "Momenteel gekoppelde rekening · {login}",
+        "pendingAccount": "In afwachting van de rekening · {login}",
+        "signInAgain": "Opnieuw aanmelden",
+        "reauthenticationAccountHint": "Meld je weer aan als {login} om verder te gaan. Als de browser is aangemeld bij een ander account, schakelt u daar eerst van account.",
+        "reauthenticationAccountMismatch": "Je hebt een ander account goedgekeurd. Schakel over naar het account dat hier in uw browser wordt getoond en start de autorisatie opnieuw.",
+        "initializeServer": "Serverinstellingen openen",
+        "serverCheckFailedHint": "Controleer uw netwerk en het serveradres en voer de controle opnieuw uit.",
+        "serverNotReadyHint": "De server is bereikbaar maar kan nog niet synchroniseren. Controleer de implementatie of neem contact op met de beheerder, probeer het dan opnieuw.",
+        "serverProtocolMismatchHint": "Update NoteGen of uw server naar een compatibele versie, voer dan de controle opnieuw uit.",
+        "serviceUnavailableHint": "Controleer of de server draait en dit apparaat kan het bereiken en probeer het dan opnieuw. Opgeslagen wijzigingen zullen synchroniseren wanneer de verbinding terugkeert.",
+        "editServerAddress": "Serveradres bewerken",
+        "cancelSetup": "Afbreken van verbinding",
+        "cancelSetupDescription": "Hiermee wordt de nog niet ingestelde setup beëindigd. U kunt doorgaan met het gebruik van uw gekoppelde account en lokale gegevens.",
+        "cancelSetupConfirm": "Instellen verwerpen",
+        "setupCancelledToast": "In afwachting van synchronisatie-opstelling afgewezen",
+        "keepConnection": "Verbinding houden",
+        "initialLibraryChoose": "Een cloud-werkblad selecteren",
+        "initialLibraryRequired": "Kies een cloud-werkblad om door te gaan.",
+        "initialLibraryAutomaticExisting": "{name} automatisch gebruiken",
+        "initialLibraryAutomaticNew": "Een cloud-werkblad aanmaken na bevestiging",
+        "initialLibraryBoundToOtherAccount": "{name} (op dit apparaat gekoppeld aan een ander synchronisatieaccount)",
+        "personalDataLoading": "Het laden van opties voor persoonlijke gegevens...",
+        "personalDataLoadFailed": "Kon de opties voor persoonlijke gegevens niet laden. Probeer het nog eens.",
+        "personalDataEnabledCount": "{enabled} van {total} ingeschakeld",
+        "officialSource": "Officiële sync (Beta)",
+        "customSource": "Zelf-gehoste server",
+        "serviceSource": "Kies een synchronisatiedienst",
+        "changeConnection": "Dienst of account wijzigen",
+        "officialDescription": "Synchroniseer bibliotheken en persoonlijke gegevens over apparaten met de officiële NoteGen beta service.",
+        "officialServiceDetails": "Over de beta service",
+        "checkServer": "Controleer de server",
+        "serverCheckPassed": "Server beschikbaar",
+        "serverCheckFailed": "Servercontrole mislukt",
+        "serverNotReady": "Server is nog niet klaar",
+        "serverProtocolMismatch": "Oncompatibel sync-protocol",
+        "serverSetupRequired": "Serverconfiguratie vereist",
+        "openAccountPage": "Accountpagina openen",
+        "registerInBrowser": "Registreren",
+        "invitationRegistrationHint": "Open de uitnodigingslink van uw beheerder in een browser. Na de registratie, keer terug naar NoteGen om in te loggen.",
+        "closedRegistrationHint": "De registratie is gesloten. Bestaande gebruikers kunnen zich aanmelden.",
+        "associatedAccount": "Verbonden rekening {login}",
+        "manageDevices": "Devices beheren",
+        "waitingForBrowser": "Bevestig dit apparaat in uw browser",
+        "deviceCode": "Code {code}. {seconds} seconden resterend.",
+        "reopenBrowser": "Browser opnieuw openen",
+        "copyDeviceCode": "Kopieer apparaatcode",
+        "copyRequestId": "Exemplaar verzoek ID {id}",
+        "copied": "Gekopiëerd",
+        "authorizationDenied": "Dit apparaat werd geweigerd in de browser.",
+        "authorizationExpired": "Apparaatmachtiging verlopen. Een nieuwe browserverbinding starten.",
+        "authorizationInProgress": "Er is al een inlogpoging gaande.",
+        "credentialsInvalid": "De gebruikersnaam of wachtwoord is onjuist.",
+        "totpRequired": "Voer de zescijferige code in van uw authenticator.",
+        "officialOriginMismatch": "De officiële synchronisatiedienst gaf een onverwacht adres terug. De verbinding werd gestopt.",
+        "browserUnavailable": "Deze server heeft browsermachtiging uitgeschakeld. Verbind met uw gebruikersnaam en wachtwoord.",
+        "dismissExperimentalNotice": "De experimentele sync-notitie verwerpen",
+        "recentAccounts": "Recentelijk gebruikte accounts",
+        "initialLibraryTitle": "Cloud werkblad voor eerste synchronisatie",
+        "initialLibraryDescription": "Kies een cloudwerkruimte die u bezit om te koppelen aan de huidige lokale map. Uw keuze wordt van kracht nadat u de synchronisatie heeft bevestigd.",
+        "initialLibraryLocalRoot": "Lokale map",
+        "initialLibraryAutomatic": "Kies automatisch",
+        "initialLibraryLoading": "Bezig met laden van cloud werkruimten...",
+        "initialLibraryUnavailable": "Geselecteerde werkblad niet beschikbaar",
+        "initialLibraryLoadFailed": "Kon de cloudwerkruimtes niet laden.",
+        "initialLibrarySaveFailed": "Kon de werkbladselectie niet opslaan. Probeer het nog eens.",
+        "initialLibraryRetry": "Werkbladen herladen",
+        "setupDialogTitle": "Synchronisatie instellen voltooien",
+        "setupLater": "Later instellen"
       },
       "connectionTab": "Verbinding",
       "syncOptionsTab": "Synchronisatieopties",
@@ -2326,7 +2414,11 @@
         "statusConnectedDescription": "Het account en de lokale spiegelwerkruimte zijn klaar voor synchroniseren.",
         "statusDisconnectingTitle": "OneDrive wordt verbroken",
         "statusDisconnectingDescription": "Veilig verwijderen van de Microsoft-gegevens die zijn opgeslagen op dit apparaat.",
-        "statusErrorTitle": "OneDrive-bewerking is mislukt"
+        "statusErrorTitle": "OneDrive-bewerking is mislukt",
+        "statusSignInRequiredTitle": "Aanmelden bij OneDrive opnieuw",
+        "statusSignInRequiredDescription": "Meld u aan met hetzelfde Microsoft-account om uw werkruimte weer te synchroniseren.",
+        "credentialStorageUnavailable": "NoteGen kon geen toegang krijgen tot de OneDrive-gegevens die op dit apparaat zijn opgeslagen. Ontgrendel je apparaat en probeer het opnieuw.",
+        "signInAgain": "Opnieuw aanmelden"
       },
       "iCloud": {
         "title": "iCloud",
@@ -2648,7 +2740,7 @@
         "invalidJsonFile": "Gegevens op afstand .{path} bevat ongeldig of afgekapt JSON. Synchroniseren gestopt. Reparatie het bestand en opnieuw proberen; corrupte inhoud zal niet worden behandeld als lege gegevens.",
         "selfHostedInvalidResponse": "De zelf gehoste API gaf een lege of ongeldige reactie ({path}). Controleer of de server draait en het adres wijst naar de API dienst, dan opnieuw proberen.",
         "selfHostedAuthenticationRequired": "Uw zelf-gehoste sessie is verlopen ({path}). Machtig opnieuw in zelf-gehoste instellingen, dan opnieuw proberen.",
-        "selfHostedSecureStorageUnavailable": "Kon geen toegang krijgen tot de systeem credential store. Automatisch synchroniseren wordt gepauzeerd. Klik op \"Opnieuw proberen\" om opnieuw toegang te verlenen.",
+        "selfHostedSecureStorageUnavailable": "Lokale synchronisatiegegevens zijn niet beschikbaar. Automatische synchronisatie wordt gepauzeerd. Probeer de huidige actie opnieuw.",
         "emptyJsonFile": "Gegevens op afstand .{path}De inhoud is leeg. Synchronisatie gestopt. Controleer het bestand of netwerkantwoord en probeer het opnieuw.",
         "invalidSchemaFile": "Gegevens op afstand .{path}De structuur is ongeldig. Synchronisatie gestopt. Repareer het bestand en probeer het opnieuw; lokale gegevens worden niet gewist.",
         "conditionalUnsupported": "Deze provider of bestandsversie kan geen betrouwbare voorwaardelijke schrijfsels ondersteunen. De bewerking is gestopt. Kies voor \"Use remote\" om alleen te lezen, of gebruik een provider met versievoorwaarden.",
@@ -2741,7 +2833,48 @@
         "nativeBootstrapIncomplete": "{path} snapshot-objecten konden niet lokaal worden toegepast. Initialisatie blijft onvolledig en mislukte items zullen opnieuw worden opgehaald.",
         "nativeLocalSnapshotPending": "De server heeft lokale wijzigingen geaccepteerd, maar de lokale kopie moet nog hersteld worden. Het zal opnieuw worden opgevraagd; bestaande back-ups behouden.",
         "nativeTagIdentityMissing": "Deze tag heeft geen lokale sync-identiteit. Herstart NoteGen om de lokale data initialisatie te voltooien en probeer het dan opnieuw.",
-        "nativeStorageBudgetExceeded": "Het opslagbudget voor accounts of instanties is uitgeput. Vraag de beheerder om het aan te passen of opgeslagen gegevens te wissen alvorens opnieuw te proberen."
+        "nativeStorageBudgetExceeded": "Het opslagbudget voor accounts of instanties is uitgeput. Vraag de beheerder om het aan te passen of opgeslagen gegevens te wissen alvorens opnieuw te proberen.",
+        "targetAccount": "Doelaccount",
+        "targetService": "Doeldienst",
+        "editSyncScope": "Sync-scope wijzigen",
+        "returnToSetup": "Terug naar synchronisatie setup",
+        "returnToConnection": "Verbindingsinstellingen controleren",
+        "signInToContinue": "Aanmelden om verder te gaan",
+        "searchDifferences": "Zoekverschillen",
+        "noMatchingDifferences": "Geen matching verschillen",
+        "showMoreDifferences": "Meer verschillen tonen",
+        "differenceSearchCount": "Item {shown} van {matched} wedstrijden ({total} totaal verschillen)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "Lokale inhoud uploaden en synchroniseren",
+            "description": "De server heeft geen notities of andere inhoud. Bevestigen om inhoud te uploaden binnen de huidige sync-scope."
+          },
+          "download": {
+            "action": "Inhoud downloaden en synchroniseren",
+            "description": "Dit apparaat heeft geen notities of andere inhoud. Bevestigen om de inhoud van de server te synchroniseren met dit apparaat."
+          },
+          "merge": {
+            "action": "Inhoud samenvoegen en synchroniseren",
+            "description": "Beide kanten hebben inhoud. Synchroniseren houdt inhoud uniek aan beide kanten en gebruikt sync versies om gedeelde items en verwijderingen te verwerken."
+          },
+          "enable": {
+            "action": "Two-way synchronisatie inschakelen",
+            "description": "Geen van beide zijden heeft notities of andere inhoud. Nieuwe inhoud zal automatisch synchroniseren, en voorkeuren zullen uw synchronisatie-instellingen volgen."
+          }
+        },
+        "officialMergeRequired": "NoteGen Officiële Sync maakt gebruik van twee-weg merge. Controleer de gegevens opnieuw en bevestig om door te gaan.",
+        "localLibraryFolder": "Lokale map",
+        "remoteLibrary": "Destination cloud werkblad",
+        "newRemoteLibrary": "Een cloud-werkblad aanmaken na bevestiging",
+        "initialLibraryInvalid": "De geselecteerde cloud-werkruimte is niet meer beschikbaar voor deze map. Keer terug naar Official Sync instellingen, kies een werkblad en scan opnieuw.",
+        "nativeEpochReviewRequired": "De synchronisatieversie van de officiële dienst is veranderd. Synchroniseren voor deze werkruimte is gepauzeerd. Lokale bestanden en in behandeling zijnde wijzigingen worden bewaard. Contact NoteGen ondersteuning om herstel opties te herzien.",
+        "nativeWorkspaceProfileMismatch": "Deze bibliotheek is al gekoppeld aan een ander sync-account. Selecteer een andere bibliotheek.",
+        "nativeRateLimited": "Te veel verzoeken. Probeer het later nog eens.",
+        "nativeMaintenance": "De server wordt onderhouden. Uw lokale wijzigingen worden opgeslagen en kunnen synchroniseren wanneer de dienst terugkeert.",
+        "nativeAccountQuota": "Uw account heeft geen sync-opslag meer. Maak ruimte vrij in je webaccount en probeer het dan opnieuw.",
+        "nativeServerQuota": "De server heeft geen synchronisatieopslag meer. Neem contact op met uw beheerder of probeer het later opnieuw.",
+        "nativeAttachmentTooLarge": "Een bijlage overschrijdt de limiet voor bestandsgrootte van de server. Verminder zijn grootte, probeer het dan opnieuw.",
+        "selfHostedSessionRequired": "Meld je aan bij je synchronisatie-account om verder te gaan."
       }
     },
     "imageHosting": {
@@ -2866,7 +2999,7 @@
         "endpointRequired": "Eindpunt vereist",
         "endpointAutomaticDesc": "Laat leeg om {endpoint} te gebruiken; het invoeren van een waarde overschrijft het gegenereerde eindpunt.",
         "endpointRequiredDetails": {
-          "cloudflare-r2": "Vereist. Gebruik https://<ACCOUNT_ID>.r2.cloudflarestorage.com.",
+          "cloudflare-r2": "Vereist. Gebruik https://'<ACCOUNT_ID>'.r2.cloudflarestorage.com",
           "minio": "Vereist. Voer het MinIO API adres en de haven in, zoals http://127.0.0.1:9000.",
           "custom": "Vereist. Voer de volledige URL van de S3-compatibele API in."
         },
@@ -2924,7 +3057,7 @@
         "title": "Aangepaste HTTP",
         "description": "Verbind elke dienst die een POST of PUT upload eindpunt levert",
         "url": "Uploadadres",
-        "urlDesc": "De URL kan ’{filename}’ en ’{originalName}’ plaatshouders bevatten.",
+        "urlDesc": "De URL kan de tijdelijke aanduidingen '{filename}' en '{originalName}' bevatten.",
         "method": "Verzoekmethode",
         "fileField": "Bestandsveld",
         "headers": "Berichtkoppen aanvragen",
@@ -3169,7 +3302,7 @@
       "clearFilesConfirm": "Dit verwijdert permanent lokale afbeeldingen, artikelen en tijdelijke bestanden. Deze actie kan niet ongedaan worden gemaakt. Doorgaan?",
       "filesCleared": "Bestanden gewist",
       "dataClearedRestartTitle": "Herstarten vereist",
-      "dataClearedRestartDesc": "De gegevens zijn gewist en de app zal nu sluiten. Start opnieuw.",
+      "dataClearedRestartDesc": "De volgende lancering zal de instellingen en de database wissen en de startgids tonen.",
       "cancelButton": "Annuleren",
       "confirmClearButton": "Permanent wissen",
       "clearButton": "Wissen",
@@ -3181,21 +3314,22 @@
       "importConfigSuccessMobile": "Configureer met succes gedownload, herstart de app handmatig",
       "exportConfigSuccess": "Exporteren succesvol",
       "importButton": "Importeren",
-      "exportButton": "Uitvoer"
+      "exportButton": "Uitvoer",
+      "clearDataFailed": "Kon gegevens niet opruimen"
     },
     "localMcp": {
       "title": "Laat AI toegang tot NoteGen",
-      "desc": "Laat andere lokale AI-tools toegang krijgen tot de huidige werkruimte via MCP.",
+      "desc": "Laat AI-tools toegang krijgen tot de huidige werkruimte via MCP. Toegang is standaard lokaal.",
       "serviceTitle": "NoteGen MCP-server",
       "running": "Uitvoeren",
       "stopped": "Gestopt",
-      "error": "Poortfout",
+      "error": "Starten is mislukt",
       "portErrorTitle": "Kon de lokale MCP-server niet starten",
       "permissionDesc": "Externe AI kan elk Markdown bestand in de huidige werkruimte ({workspace}) beheren en volgt automatisch veranderingen op het werkblad.",
       "defaultWorkspace": "Standaard werkblad",
       "defaultConnectionName": "NoteGen",
       "portTitle": "Diensthaven",
-      "portDesc": "Luistert alleen op dit apparaat en treedt onmiddellijk in werking. Bestaande agenten moeten hun verbindingsadres bijwerken.",
+      "portDesc": "Het wordt onmiddellijk van kracht. Bestaande agenten moeten hun verbindingsadres bijwerken.",
       "save": "Opslaan",
       "portInvalid": "De poort moet een geheel getal zijn tussen 1024 en 65535",
       "portSaved": "Dienstpoort bijgewerkt",
@@ -3215,7 +3349,22 @@
       "done": "Klaar",
       "loadFailed": "Kon lokale MCP-instellingen niet laden",
       "updateFailed": "Kon de lokale MCP-server niet bijwerken",
-      "actionFailed": "Verbindingsactie mislukt"
+      "actionFailed": "Verbindingsactie mislukt",
+      "hostTitle": "Luister.",
+      "hostDesc": "Lokale toegang gebruikt 127.0.0.1. Gebruik voor andere apparaten de LAN IP van deze computer.",
+      "localOnly": "Alleen dit apparaat",
+      "unsavedHost": "Niet-opgeslagen veranderingen. Het opgeslagen adres is {host}.",
+      "allIpv4": "Alle IPv4 interfaces (0.0.0.0)",
+      "customHost": "Aangepast IP",
+      "hostInvalid": "Vul een geldig IPv4 of IPv6 adres in",
+      "hostSaved": "Luister adres bijgewerkt",
+      "hostUpdateFailed": "Kon het luisteradres niet bijwerken",
+      "confirmTitle": "Toegang tot het netwerk tot MCP ?",
+      "confirmDesc": "De server luistert op {host}. De adressen 0.0.0.0 en :: gelden voor alle IPv4- en IPv6-interfaces respectievelijk. HTTP verstuurt de sleutel en notities zonder versleuteling. Iedereen met de sleutel kan notities lezen, bewerken en verwijderen. Gebruik een vertrouwd netwerk en schakel terug naar lokale toegang voordat je van netwerk wisselt.",
+      "enableServer": "Server inschakelen",
+      "exposedTitle": "Netwerktoegang ingeschakeld",
+      "exposedDesc": "Luistert op {host}. HTTP verstuurt de sleutel en notities zonder versleuteling. Gebruik alleen vertrouwde netwerken.",
+      "wildcardHint": "De gekopieerde configuratie gebruikt de lokale URL {endpoint}. Op andere apparaten, vervang het loopback adres met deze computer LAN IP."
     },
     "chat": {
       "title": "Instellingen voor chat",
@@ -3448,7 +3597,32 @@
       "addModel": "Model toevoegen",
       "newModel": "Nieuw model",
       "checkConnection": "Testverbinding",
-      "model": "Model"
+      "model": "Model",
+      "speech": {
+        "convertRecordingToWav": "Opnames omzetten naar WAV voor het uploaden",
+        "connected": "Transcriptie eindpunt reageerde. Het stille monster meet de nauwkeurigheid niet.",
+        "auto": "Automatisch",
+        "playback": "Spraakbezorging",
+        "pcm": "PCM stroom (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "Streaminggateway (stream=true)",
+        "file": "Audiobestand",
+        "format": "Audioformaat",
+        "formatHint": "Auto probeert 24 kHz mono PCM eerst in automatische afspeelmodus. Een bestandsformaat kiezen maakt het afspelen per segment mogelijk.",
+        "omitVoice": "Voice verwijderen en de standaardserver gebruiken",
+        "omitSpeed": "Verlaat snelheid",
+        "inherit": "spraakinstellingen gebruiken",
+        "handshake": "Realtime verbindingsparameters",
+        "intent": "OpenAI (intentie)",
+        "model": "Gateway (intentie + model)",
+        "language": "Taal voor transcriptie",
+        "languageHint": "Automatisch detecteren indien leeg, bv. zh of nl",
+        "prompt": "Transcriptieprompt",
+        "temperature": "Temperatuur van de bestandsafschrijving (0",
+        "parameters": "Extra aanvraagparameters (JSON)",
+        "parametersHint": "Voeg provider-specifieke velden toe. Criminaliteiten en velden die hierboven al zijn geconfigureerd, wegsturen.",
+        "invalid": "Voer een JSON object in zonder model, audio of andere gereserveerde velden."
+      }
     },
     "file": {
       "title": "Bestandsinstellingen",
@@ -3759,7 +3933,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "Tags beheren",
+      "manage": "Tags bewerken",
       "help": "Selecteer meerdere tags. Gebruik / voor nesten, zoals Ideeën/Muziek. De primaire tag blijft de bestemming opslaan; gebruik Move Tag om het te wijzigen. Wijzigingen zijn van toepassing op opslaan.",
       "primary": "Primair",
       "search": "Tags zoeken of aanmaken",
@@ -3904,8 +4078,38 @@
         "moreActions": "Meer acties",
         "tag": "Tag",
         "discardTitle": "Niet-opgeslagen wijzigingen weggooien?",
-        "discardDescription": "Uw wijzigingen worden niet bewaard na het verlaten van deze pagina.",
-        "discard": "Wijzigingen verwerpen"
+        "discardDescription": "U kunt dit ontwerp blijven bewerken of verwerpen.",
+        "discard": "Wijzigingen verwerpen",
+        "bodyTools": "Hulpmiddelen voor inhoud",
+        "copyBody": "Inhoud kopiëren",
+        "exportBody": "Uitvoerinhoud",
+        "openOriginalPage": "Originele pagina openen",
+        "recognizeText": "Tekst herkennen",
+        "recognitionChanged": "Het record veranderde tijdens de erkenning. Bekijk het en probeer het opnieuw.",
+        "regeneratingDescription": "Regenereren beschrijving...",
+        "imageBody": "Tekst",
+        "imageView": "Afbeelding",
+        "imageViewMode": "Recordweergave",
+        "showImageDescription": "Afbeeldingsbeschrijving tonen",
+        "hideImageDescription": "Afbeeldingsbeschrijving verbergen",
+        "editImageConflict": "Het beeld is veranderd. Heropen deze plaat om de nieuwste afbeelding te laden.",
+        "editImageProcessing": "Het beeld wordt nog steeds verwerkt. Probeer nog eens te sparen in een moment.",
+        "editDescription": "Beschrijving bewerken",
+        "descriptionHelp": "De beschrijving wordt weergegeven in recordlijsten en tabbladen.",
+        "descriptionLoadFailed": "Kon de recordbeschrijving niet laden.",
+        "descriptionChanged": "De beschrijving kan veranderd zijn. Open de editor om de nieuwste versie te laden.",
+        "backToTop": "Terug naar boven",
+        "classification": "Tags",
+        "copySource": "Pad kopiëren",
+        "todoTitle": "Titel",
+        "todoNotes": "Opmerkingen",
+        "todoNotesPlaceholder": "Noten toevoegen...",
+        "linkUrl": "URL",
+        "readOnly": "Alleen-lezen",
+        "emptyContent": "Geen inhoud",
+        "saveFailed": "Kon niet opslaan",
+        "retrySave": "Opslaan opnieuw proberen",
+        "previewImage": "Voorbeeld afbeelding"
       },
       "type": {
         "scan": "Scannen",
@@ -3914,8 +4118,8 @@
         "text": "Tekst",
         "recording": "Opname",
         "file": "Bestand",
-        "link": "Verband",
-        "todo": "Te doen",
+        "link": "Link",
+        "todo": "Taak",
         "pdf": "PDF",
         "upload": "Uploadrecord",
         "download": "Record downloaden",
@@ -3986,7 +4190,10 @@
         "cancel": "Annuleren",
         "selectTag": "Tag selecteren",
         "completed": "Voltooid",
-        "uncompleted": "Onvoltooid"
+        "uncompleted": "Onvoltooid",
+        "status": "Status",
+        "markCompleted": "Markeren als voltooid",
+        "markUncompleted": "Markeren als onvoltooid"
       },
       "clipboard": {
         "detectedImage": "Klembordafbeelding gedetecteerd",
@@ -4262,11 +4469,10 @@
         "noPrompt": "Geen prompt ingesteld",
         "configureModel": "Model instellen",
         "recentConversations": "Recente gesprekken",
-        "deleteConversation": "Gesprek verwijderen",
         "conversationHistory": "Geschiedenis",
         "viewMore": "Meer weergeven",
         "messages": "berichten",
-        "searchPlaceholder": "Gesprekken doorzoeken...",
+        "searchPlaceholder": "Zoeken naar titels of berichten",
         "noMatchingConversations": "Geen overeenkomende gesprekken gevonden",
         "noConversationHistory": "Nog geen gespreksgeschiedenis",
         "quickPrompts": {
@@ -4377,13 +4583,19 @@
         "unlockContext": "Context ontgrendelen",
         "removeContext": "Context verwijderen",
         "placeholder": {
-          "default": "Typ een bericht...",
+          "default": "Stel een vraag of zet uw notities in een artikel...",
           "pending": "Typ een bericht en pas het aan in de lijst...",
           "approval": "Typ herziene instructies om de lopende actie te vervangen...",
           "noApiKey": "No API Key geconfigureerd, kan AI-chat niet gebruiken...",
           "on": "AI suggesties over",
           "off": "AI suggesties uit",
-          "noPrimaryModel": "Geen primair model geconfigureerd, kan geen AI-chat gebruiken..."
+          "noPrimaryModel": "Geen primair model geconfigureerd, kan geen AI-chat gebruiken...",
+          "chat": "Waar wil je over praten?",
+          "write": "Wat wil je vandaag schrijven?",
+          "create": "Stel een vraag, organiseer uw notities, of schrijf een artikel...",
+          "task": "Stel een vraag of beschrijf een taak...",
+          "help": "Hoe kan ik helpen?",
+          "shortcuts": "Stel een vraag, type @ naar referentie-inhoud of / om een vaardigheid te gebruiken"
         },
         "translate": {
           "tooltip": "Vertalen",
@@ -4467,6 +4679,14 @@
           "clipboard": {
             "title": "Klembordbewaking",
             "description": "Klembordinhoud automatisch lezen"
+          },
+          "autoTitle": {
+            "title": "Gesprekstitels genereren met AI",
+            "description": "Nieuwe chats maken een extra verzoek aan het huidige model met behulp van het eerste sms-bericht. Tijdelijke chats zijn uitgesloten."
+          },
+          "autoLink": {
+            "title": "Automatisch openen van inhoud koppelen",
+            "description": "Voeg de huidige notitie, opname, canvas of webpagina in de chat."
           }
         },
         "addAttachment": {
@@ -4751,6 +4971,26 @@
               "install_skill_node_dependencies": {
                 "title": "Skill Node.js pakketten installeren",
                 "description": "Download de vermelde npm-pakketten in deze eigen omgeving van Skill."
+              },
+              "conversation_archive": {
+                "title": "Archiefconversatie",
+                "description": "De assistent zal deze chat verplaatsen naar Gearchiveerd en alle berichten bewaren. Elke huidige run zal doorgaan, maar toekomstige automatische runs zullen pauzeren."
+              },
+              "conversation_restore": {
+                "title": "Conversatie herstellen",
+                "description": "De assistent zal deze chat terug verplaatsen naar uw chatlijst. U moet elke gekoppelde taak handmatig hervatten."
+              },
+              "conversation_create": {
+                "title": "Een gesprek aanmaken",
+                "description": "De assistent zal deze instructies volgen in een nieuw gesprek. Je kunt de voortgang hier volgen.",
+                "handoff": "De assistent zal dit bericht opslaan in een nieuwe chat zonder het te draaien.",
+                "conversationTitle": "Gesprekstitel",
+                "content": "Eerste bericht"
+              },
+              "conversation_rename": {
+                "title": "Conversatie hernoemen",
+                "description": "De AI zal de titel van dit gesprek bijwerken.",
+                "id": "Gesprek ID"
               }
             },
             "previewBefore": "Vóór wijzigingen",
@@ -4779,6 +5019,61 @@
             "retry": "Opnieuw proberen",
             "submitError": "Kon niet verzenden. Probeer het opnieuw.",
             "expiredDescription": "Deze interactie is beëindigd. Start een nieuwe in de huidige chat."
+          },
+          "editorProposedDiff": "Voorgestelde diff weergeven",
+          "editorEditSkipped": "Bewerken niet toegepast",
+          "changes": {
+            "diff": "Beeld diff",
+            "proposedDiff": "Voorgesteld verschil",
+            "addedCount": "{count} regels toegevoegd",
+            "removedCount": "{count} lijnen verwijderd",
+            "wrap": "Regelen omwikkelen",
+            "unchanged": "De inhoud is ongewijzigd.",
+            "diffRegion": "Bestandswijzigingen, scroll om te bekijken",
+            "before": "Voor",
+            "after": "Na",
+            "content": "Inhoud",
+            "showContext": "{count} ongewijzigde regels tonen",
+            "hideContext": "Inklappen context",
+            "addedLine": "Toegevoegd",
+            "removedLine": "Verwijderd",
+            "contextLine": "Context",
+            "hunkCount": "Diff-regio's: {count}",
+            "hunkPosition": "Voordeel {current} van {total}",
+            "previous": "Vorige",
+            "next": "Volgende",
+            "showMoreChanges": "De resterende {count} regels tonen",
+            "noNewline": "Geen nieuwe regel aan het einde",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "Bestandswijzigingen",
+            "fileCount": "Bestanden in deze uitvoering: {count}",
+            "operationCount": "Wijzigingen: {count}, nieuwste eerste",
+            "applied": "Toegepast",
+            "not-applied": "Niet van toepassing",
+            "cancelled": "Geannuleerd; deze wijziging is niet toegepast",
+            "stale": "De oorspronkelijke inhoud is gewijzigd; deze bewerking is niet toegepast",
+            "unverified": "Het resultaat moet gecontroleerd worden. Controleer het huidige bestand.",
+            "unverifiedShort": "Ongeverifieerd",
+            "actualDiff": "Verschillen in werkelijke inhoud",
+            "inlineUnavailable": "De editorvoorbeeld is niet beschikbaar. Bekijk het verschil hieronder.",
+            "reverted": "Teruggedraaid",
+            "created": "Bestand aangemaakt",
+            "deleted": "Bestand verwijderd",
+            "updated": "Bijgewerkte inhoud",
+            "undo": "Deze wijziging terugdraaien",
+            "undoLatestFirst": "Nieuwere wijzigingen terugdraaien naar dit bestand.",
+            "undoHistoryUnsaved": "De inhoud is hersteld, maar de terugdraairecord is niet opgeslagen.",
+            "undoContentUnsaved": "De inhoud van de editor is hersteld, maar is niet opgeslagen in het bestand. Bewaar het voordat je sluit.",
+            "undoRefreshIncomplete": "De inhoud is hersteld, maar de interface is nog niet klaar met verfrissen. Open het bestand om het te verifiëren.",
+            "undoReason": {
+              "changed": "Het bestand heeft nieuwere wijzigingen, dus er is niets teruggezet.",
+              "workspace": "Keer terug naar de oorspronkelijke werkruimte om deze wijziging terug te draaien.",
+              "unavailable": "Deze verandering kan nu niet hersteld worden.",
+              "failed": "De terugkeer is niet voltooid. Probeer het later nog eens.",
+              "busy": "Wacht tot de huidige taak voltooid is voordat ze teruggedraaid wordt."
+            },
+            "stalePreview": "De inhoud of de editormodus is gewijzigd. Annuleer dit voorstel en genereer een nieuw verschil."
           }
         },
         "fileLink": {
@@ -4883,7 +5178,9 @@
         "loading": "Laden",
         "stop": "Afspelen stoppen",
         "copy": "Kopiëren",
-        "copied": "Gekopiëerd"
+        "copied": "Gekopiëerd",
+        "speechFallback": "Een systeemstem gebruiken voor deze lezing.",
+        "speechFailed": "Kan niet hardop lezen. Controleer uw spraakinstellingen of probeer het later opnieuw."
       },
       "ragSources": {
         "label": "Referentie: {sources}",
@@ -4902,7 +5199,9 @@
         "tagLabel": "Tag {id}",
         "skillsUsed": "{count, plural, one {# vaardigheid gebruikt} other {# vaardigheden gebruikt}}",
         "expandDescription": "Beschrijving uitvouwen",
-        "collapseDescription": "Inklappende beschrijving"
+        "collapseDescription": "Inklappende beschrijving",
+        "recordUnavailable": "Originele record niet beschikbaar op dit apparaat",
+        "sourceUnavailable": "Originele bron niet beschikbaar op dit apparaat"
       },
       "preview": {
         "close": "Sluiten",
@@ -4952,6 +5251,197 @@
           "UNSUPPORTED_PLATFORM": "Open of sla gegenereerde bestanden op in de desktop-app.",
           "OPEN_FAILED": "Het systeem kon dit bestand niet openen. Controleer of een compatibele app is geïnstalleerd.",
           "SAVE_FAILED": "Kon het bestand niet kopiëren naar de geselecteerde locatie. Probeer opnieuw."
+        }
+      },
+      "schedule": {
+        "tab": "Taken",
+        "empty": "Nog geen taken",
+        "emptyHint": "Probeer te vragen in een chat, \"Elke dag om 9 uur, zoek naar Black Myth nieuws en sla een samenvatting als een noot.\"",
+        "create": "Taak maken",
+        "edit": "Taak bewerken",
+        "manage": "Taak beheren",
+        "running": "Bezig",
+        "paused": "Gepauzeerd",
+        "ended": "Beëindigd",
+        "scheduled": "Ingeschakeld",
+        "next": "Volgende punt {time}",
+        "last": "Laatste run {time} · {status}",
+        "status": {
+          "completed": "Voltooid",
+          "empty": "Geen updates",
+          "failed": "Mislukt",
+          "stopped": "Gestopt"
+        },
+        "autoPaused": "Gepauzeerd na drie opeenvolgende storingen. Controleer de instellingen voordat u verder gaat.",
+        "run": "Nu uitvoeren",
+        "preview": "Proefdraaien",
+        "pause": "Taak pauzeren",
+        "resume": "Taak hervatten",
+        "skip": "Volgende uitvoering overslaan",
+        "remove": "Taak verwijderen",
+        "confirm": {
+          "run": "‘{title}’ nu uitvoeren? De opgeslagen instructies, het model en de machtigingen worden gebruikt. Notities worden volgens de instellingen opgeslagen.",
+          "preview": "Test de opgeslagen instructies voor “{title}”? Dit maakt gebruik van het geselecteerde model en permissies. Het resultaat blijft in de chat zonder een noot te maken.",
+          "skip": "De volgende uitvoering van ‘{title}’ overslaan? Als dit de laatste uitvoering is, eindigt de taak.",
+          "remove": "Taak ‘{title}’ verwijderen? De chat en opgeslagen notities blijven behouden."
+        },
+        "done": {
+          "pause": "Taak gepauzeerd",
+          "resume": "Taak hervat",
+          "skip": "Volgende run overgeslagen",
+          "remove": "Taak verwijderd"
+        },
+        "repeat": "Herhalen",
+        "frequency": {
+          "once": "Eenmaal",
+          "interval": "Uurinterval",
+          "daily": "Dagelijks",
+          "weekdays": "Ma–vr",
+          "weekly": "Wekelijks",
+          "monthly": "Maandelijks"
+        },
+        "time": "Lokale tijd",
+        "date": "Datum uitvoeren",
+        "pickTime": "Kies tijd",
+        "pickDate": "Kies datum",
+        "hour": "Uur",
+        "minute": "Minuut",
+        "clearDate": "Datum wissen",
+        "hours": "Uren tussen runs",
+        "everyHours": "Elke {count} uur",
+        "days": "Dagen per week",
+        "monthDay": "Dag van de maand",
+        "lastDay": "Laatste dag van elke maand",
+        "monthlyDay": "Maandelijks op dag {day}",
+        "shortMonth": "Maanden zonder deze datum zullen worden overgeslagen.",
+        "prompt": "Instructies voor elke run",
+        "example": "Vind recent Black Myth nieuws, vat elk verhaal samen met bronlinks en sla eerder gerapporteerde items over.",
+        "access": "Rechten",
+        "none": "Geen",
+        "requireWeb": "Web zoeken",
+        "requireWebHint": "Zoekopdrachten naar een zoekmachine sturen. Schakel het zoeken naar het geselecteerde model in. Foute zoekopdrachten zullen note-creatie overslaan.",
+        "readWorkspace": "Werkruimte lezen",
+        "readWorkspaceHint": "Grant alleen-lezen toegang tot notities en documenten. Relevante inhoud zal naar het geselecteerde model worden verzonden.",
+        "saveTo": "Opslaan naar",
+        "chatOnly": "Alleen chat",
+        "rootFolder": "Hoofdmap",
+        "noteIn": "Noot · {folder}",
+        "note": "Opslaan als een Markdown noot",
+        "folder": "Werkbladmap",
+        "createFolderTitle": "De map aanmaken en de taak inschakelen?",
+        "createFolderDescription": "“{folder}” bestaat niet in deze werkruimte. Dit zal het maken en alle ontbrekende oudermappen.",
+        "createFolderAndSave": "Aanmaken en inschakelen",
+        "createFolderFailed": "Kon de map niet aanmaken. Controleer het pad en werkblad schrijfrechten.",
+        "root": "Laat leeg voor root",
+        "fileName": "Bestandnaam",
+        "insertToken": "Bestandsnaam variabele {token} invoegen",
+        "path": "Voorbeeld {path}. Dubbele namen krijgen een nummer.",
+        "template": "Kies een Markdown sjabloon (facultatief)",
+        "clearTemplate": "Sjabloon verwijderen",
+        "templateHint": "Het sjabloon wordt als opmaakreferentie naar het geselecteerde model gestuurd.",
+        "advanced": "Meer instellingen",
+        "optionsHint": "Model, waarschuwingen en gemiste ritten",
+        "until": "Tot {date}",
+        "model": "Chattenmodel",
+        "primary": "Primair model gebruiken",
+        "notifications": "Kennisgevingen",
+        "notify": {
+          "new": "Resultaten of storingen",
+          "always": "Elke run",
+          "errors": "Alleen fouten",
+          "silent": "Uit"
+        },
+        "missedRuns": "Gemiste runs",
+        "missed": {
+          "once": "Eenmaal inhalen.",
+          "skip": "Overslaan na 5 minuten",
+          "merge": "Overgeslagen periodes combineren"
+        },
+        "endDate": "Einddatum, inclusief (facultatief)",
+        "stopWhen": "Stoptoestand (facultatief)",
+        "stopHint": "Stop bijvoorbeeld wanneer de releasedatum officieel is",
+        "runtimeInfo": "Hoe taken lopen",
+        "local": "Taken worden uitgevoerd op dit apparaat in de huidige werkruimte. Houd NoteGen open en in de voorgrond op mobiel. Gemiste runs volgen je instellingen. Drie opeenvolgende mislukkingen onderbreken de taak.",
+        "checkEndDate": "De volgende ronde is voorbij de einddatum. Wijzig het in Meer instellingen.",
+        "noNext": "Kies een toekomstige runtijd",
+        "confirmSave": "Opslaan en inschakelen",
+        "saved": "Taak opgeslagen en ingeschakeld",
+        "busy": "U kunt de taak bewerken wanneer deze wordt uitgevoerd.",
+        "invalid": "Controleer de data, tijd en instructies. Instructies kunnen tot 32,000 karakters bevatten.",
+        "invalidPath": "Controleer de map en bestandsnaam. Gebruik alleen de bovenstaande variabelen.",
+        "invalidFolder": "Kies een toegankelijke werkbladmap. Vermijd bestanden en symbolische links.",
+        "invalidTemplate": "Kies een niet leeg Markdown bestand in deze werkruimte met maximaal 16,000 tekens.",
+        "noModel": "Kies een beschikbaar chatmodel in de modelinstellingen.",
+        "noWeb": "Schakel web zoeken naar het geselecteerde model in of schakel het uit onder Permissions.",
+        "changed": "De chat of werkruimte is veranderd. Open de taakinstellingen opnieuw.",
+        "actionFailed": "Kon de actie niet voltooien. Controleer de taakinstellingen en probeer het opnieuw."
+      },
+      "history": {
+        "viewAll": "Alles tonen",
+        "current": "Lopend",
+        "activeCount": "Lopende chats: {count, number}",
+        "unreadCount": "Nieuwe resultaten: {count, number}",
+        "queued": "{count} wachtrij",
+        "messageCount": "Berichten: {count, number}",
+        "actions": "‘{title}’ beheren",
+        "rename": "Conversatie hernoemen",
+        "suggest": "Titel voorstellen",
+        "suggestHint": "Vraag het huidige model om een titel uit het eerste sms-bericht voor te stellen. Bewaar het om het toe te passen.",
+        "suggestFailed": "Ik kon geen titel voorstellen. Controleer uw model en chatinhoud, of voer een titel handmatig in.",
+        "historyTab": "Chats",
+        "archivedTab": "Gearchiveerd",
+        "showChats": "Gesprekken bekijken ({count})",
+        "showArchive": "Gearchiveerde chats weergeven ({count})",
+        "archive": "Archiveren",
+        "restore": "Herstellen",
+        "undo": "Ongedaan maken",
+        "archived": "Gearchiveerd gesprek",
+        "archivedNamed": "Gearchiveerd “{title}”",
+        "archivedSchedule": "“{title}” gearchiveerd en zijn taak gepauzeerd",
+        "restoredSchedule": "Chat hersteld. De gekoppelde taak wordt niet automatisch hervat. Je kunt deze bovenaan de chat beheren.",
+        "archivedAt": "Gearchiveerd {time}",
+        "restoreNamed": "Herstel “{title}”",
+        "restored": "Teruggeplaatst naar chats",
+        "deletePermanently": "Definitief verwijderen",
+        "deleteTitle": "‘{title}’ definitief verwijderen?",
+        "deleteDescription": "De chat, alle berichten en de gekoppelde taak worden definitief verwijderd. Dit kan niet ongedaan worden gemaakt. Opgeslagen notities blijven behouden.",
+        "deleted": "Chatten permanent verwijderd",
+        "deleteBusy": "Dit gesprek is nog aan de gang. Stop de huidige run of wacht tot deze klaar is voordat de chat wordt verwijderd.",
+        "deleteFailed": "Kon de chat niet verwijderen. Probeer het nog eens.",
+        "noArchive": "Geen gearchiveerde gesprekken",
+        "archiveHint": "Kies Archief uit het menu van een chat. U kunt het hier openen, herstellen of permanent verwijderen.",
+        "archiveNotice": "Deze chat is gearchiveerd. Herstel het om verder te gaan.",
+        "runSavedTask": "Voer de bovenstaande instructies uit",
+        "taskNotStarted": "De instructies zijn nog niet uitgevoerd. Open deze chat om ze te leiden.",
+        "actionFailed": "Ik kon het gesprek niet bijwerken. Probeer het nog eens.",
+        "openFailed": "Ik kon het gesprek niet openen. Probeer het nog eens.",
+        "openCreated": "Openen",
+        "previewFailed": "Berichten zijn niet beschikbaar. Je kunt nog steeds zoeken op titel.",
+        "emptyHint": "Opgeslagen chats verschijnen hier nadat u uw eerste bericht hebt verzonden.",
+        "leaveTemporary": "Dit tijdelijke gesprek verlaten?",
+        "switch": "Gesprekken wisselen",
+        "groups": {
+          "attention": "Heeft uw input nodig",
+          "running": "Bezig",
+          "unread": "Nieuwe resultaten",
+          "pinned": "Vastgezet",
+          "week": "Afgelopen 7 dagen",
+          "earlier": "Eerder"
+        },
+        "status": {
+          "idle": "Inactief",
+          "analyzing_images": "Afbeeldingen lezen",
+          "preparing_context": "Voorbereiding",
+          "thinking": "Denken",
+          "calling_tool": "Hulpmiddelen gebruiken",
+          "waiting_approval": "Vereiste goedkeuring",
+          "waiting_answer": "Heeft een antwoord nodig",
+          "applying_change": "Bewerken",
+          "recovering": "Herstel",
+          "steering": "Aanpassen",
+          "completed": "Voltooid",
+          "stopped": "Gestopt",
+          "failed": "Mislukt"
         }
       }
     },
@@ -5041,7 +5531,12 @@
       "fileType": "Canvas-bestand",
       "defaultTitle": "Geïmporteerd canvas",
       "success": "Geïmporteerd canvas",
-      "error": "Dit bestand kon niet worden geïmporteerd"
+      "error": "Dit bestand kon niet worden geïmporteerd",
+      "mermaid": {
+        "header": "Start het Mermaid diagram met flowchart of graph gevolgd door een richting, zoals flowchart TD.",
+        "syntax": "Line {line} bevat niet-ondersteunde of ongeldige Mermaid syntax.",
+        "empty": "Het Mermaid diagram bevat geen knooppunten."
+      }
     },
     "untitled": "Naamloos canvas",
     "more": "Meer acties",
@@ -5158,7 +5653,7 @@
       "record": "Opname",
       "image": "Afbeelding",
       "link": "Weblink",
-      "todo": "Te doen",
+      "todo": "Taak",
       "group": "Groep",
       "chart": "Gegevensdiagram"
     },
@@ -5389,8 +5884,8 @@
     "view": "Beeld",
     "logout": "Afmelden",
     "setting": "Instellingen",
-    "files": "Opmerkingen",
-    "outline": "Omtrek",
+    "files": "Notities",
+    "outline": "Documentstructuur",
     "showLeftSidebar": "Linker zijbalk tonen",
     "hideLeftSidebar": "Linker zijbalk verbergen",
     "showCenterPanel": "Editor tonen",
@@ -5483,7 +5978,7 @@
         "menuLabel": "Tonen en herschikken",
         "dragHandle": "Sleep naar bestelling: {section}",
         "reset": "Standaardinstellingen herstellen",
-        "resetOnboarding": "Aan boord opnieuw opstarten",
+        "resetOnboarding": "Hulplijn herstarten",
         "sections": {
           "actions": "Snelle acties",
           "onboarding": "Aan de slag",
@@ -5511,73 +6006,68 @@
         }
       },
       "onboarding": {
-        "title": "Aan boord",
-        "subtitle": "Loop door deze drie taken om de kern NoteGen flow te leren.",
-        "start": "Starten",
-        "viewHint": "Tip tonen",
+        "title": "Aan de slag",
+        "start": "Zoek de recordknop",
         "continue": "Doorgaan",
         "completed": "Klaar",
-        "allDone": "Alle taken zijn voltooid. Je hebt de kern NoteGen workflow al geprobeerd.",
-        "stepLabel": "Taak ({current}/ {total})",
-        "stepCompletedLabel": "Voltooid taak ({current}/{total})",
+        "allDone": "Gids voltooid. Je bewaarde een record, organiseerde een briefje, en bewerkte het met de agent.",
         "afterOrganizeDialog": {
-          "title": "Voltooide taak (2/3)",
-          "description": "Wil je doorgaan en de AI Agent gebruiken om deze noot in een tweetalige versie te veranderen?",
-          "confirm": "Doorgaan",
-          "cancel": "Niet nu."
+          "title": "Oefennotitie opgeslagen",
+          "description": "Gebruik vervolgens de agent om dit briefje tweetalig te maken in het Chinees en Engels.",
+          "confirm": "Tweetalige vertaling proberen",
+          "cancel": "Ga verder later"
         },
         "agentPrompt": {
-          "label": "Voorbeeldprompt",
-          "use": "Deze prompt gebruiken",
-          "intro": "Gelieve de notitie die ik net georganiseerd in een tweetalige Chinees-Engelse versie te herzien.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "intro": "Maak de oefennotitie ‘{path}’ tweetalig in het Chinees en Engels. Behoud de oorspronkelijke tekst en voeg na elke alinea de bijbehorende vertaling toe. Bewerk alleen deze notitie.",
+          "unavailable": "Open de oefennotitie van de start-checklist.",
+          "retry": "De agent was nog niet klaar met het bewerken van de notitie. Je kunt het monster nog een keer sturen."
         },
         "steps": {
           "createRecord": {
-            "title": "Maak uw eerste record",
-            "desc": "Bewaar een monsterrecord en leer waar snel gevangen worden leeft."
+            "title": "Een tekstrecord opslaan",
+            "desc": "Probeer het voorbeeld of vervang het door je eigen tekst.",
+            "shortTitle": "Opname"
           },
           "organizeNote": {
-            "title": "Organiseer het in een notitie",
-            "desc": "Zet dat record om in een gestructureerde noot."
+            "title": "Verander het record in een noot",
+            "desc": "Gebruik AI om een Markdown noot te maken van de record die je net hebt opgeslagen.",
+            "shortTitle": "Organiseren"
           },
           "aiPolish": {
-            "title": "Gebruik Agent voor tweetalige vertaling",
-            "desc": "Gebruik de AI Agent om de notitie die je net georganiseerd in een tweetalige versie."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "Uw eerste record is opgeslagen",
-            "desc": "Je weet nu waar snel gevangen worden leeft."
-          },
-          "organize-note": {
-            "title": "Je record is nu een noot.",
-            "desc": "Probeer vervolgens AI te gebruiken om de noot te herzien."
-          },
-          "ai-polish": {
-            "title": "Je gebruikte de agent op het briefje.",
-            "desc": "Je hebt de stroom van vangst naar note organisatie tot Agent-ondersteunde verwerking voltooid."
+            "title": "Maak de notitie tweetalig",
+            "desc": "Stuur het monster in de chat zodat de agent de notitie kan bewerken die je net gemaakt hebt.",
+            "shortTitle": "Vertalen"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "Dit is de snelle record ingang",
-            "desc": "Klik hier om de tekst te openen. We zullen een sample record voorlezen zodat je het meteen kunt opslaan."
+            "title": "Tekstafbeelding openen",
+            "desc": "Klik op Tekst in de titelbalk. Bewerk het monster en sla het dan op."
           },
           "organize-note": {
-            "title": "Deze knop organiseert records in een noot",
-            "desc": "Gebruik het om je gevangen record in een volledige Markdown noot te veranderen."
+            "title": "Organiseer je record met AI",
+            "desc": "Klik op Notes Organiseren in de linker zijbalk. De record die u net hebt opgeslagen zal voor u worden geselecteerd."
           },
           "ai-polish": {
-            "title": "Gebruik de agent op het briefje dat je hier hebt gemaakt.",
-            "desc": "Voeg de sampleprompt in de chat en stuur het. Het Agent zal een tweetalige versie genereren op basis van de huidige noot."
+            "title": "Stuur het voorbeeld in de chat",
+            "desc": "Het monster verschijnt wanneer de chatinvoer geen concept, bijlagen of referenties bevat. Bekijk het en klik op Verzenden."
           }
-        }
+        },
+        "progress": "{completed} van {total} volledig",
+        "status": {
+          "current": "Volgende",
+          "pending": "In afwachting"
+        },
+        "configureModel": "Kies een chatmodel",
+        "modelRequired": "Kies een chatmodel om te blijven organiseren of vertalen.",
+        "recreateRecord": "Opnieuw opnemen",
+        "recreateNote": "Opnieuw organiseren",
+        "artifactMissing": "Uw oefeninhoud is niet beschikbaar. Herhaal deze stap om verder te gaan.",
+        "workspaceMismatch": "Uw praktijkinhoud bevindt zich in een andere werkruimte. Ga terug om verder te gaan of begin hier.",
+        "restartInWorkspace": "Begin hier maar.",
+        "openPracticeFailed": "Kon deze stap niet openen. Probeer het alsjeblieft opnieuw.",
+        "dismissHint": "Hint verwerpen",
+        "sampleRecord": "Deze week wil ik ideeën opschrijven voordat ik ze probeer op te schrijven.\n\nAls er iets in me opkomt, bewaar ik een zin en los het later op.\n\nVrijdag zal ik tien minuten door de verslagen van de week lezen, gerelateerde ideeën groeperen, en er eentje in een korte noot veranderen."
       }
     },
     "unsupportedFile": {
@@ -5618,7 +6108,7 @@
         "accessRepo": "Toegangsrepository",
         "loadingSync": "Synchronisatie-informatie laden",
         "configSync": "Synchronisatie instellen",
-        "newArticle": "Nieuwe opmerking",
+        "newArticle": "Nieuwe notitie",
         "newFolder": "Nieuwe map",
         "refresh": "Verversen",
         "toggleFolders": "Mappen aan/uit",
@@ -5705,11 +6195,23 @@
         "rag": "RAG indexcijfer",
         "sync": "Bestand synchroniseren",
         "wikiWorking": "Broninhoud compileren",
-        "wikiIdle": "Geen compilatie uitgevoerd",
         "ragWorking": "Bijwerken van de index",
         "ragIndexed": "Beschikbare index",
         "ragIdle": "Nog geen index",
-        "ragIndexedCount": "{count} geïndexeerde documenten"
+        "ragIndexedCount": "{count} geïndexeerde documenten",
+        "wikiUpdating": "Georganiseerd, bijgewerkt",
+        "wikiUnorganized": "Nog niet georganiseerd",
+        "wikiLoading": "Bezig met lezen van Wiki status",
+        "wikiUnknown": "Wiki status niet beschikbaar",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {Geordend: {count}} other {Geordend}}",
+          "stale": "{kind, select, folder {Wacht op update: {count}} other {Wacht op update}}",
+          "pending": "{kind, select, folder {Wacht op verwerking: {count}} other {Wacht op verwerking}}",
+          "failed": "{kind, select, folder {Verwerking mislukt: {count}} other {Verwerking mislukt}}",
+          "updateFailed": "{kind, select, folder {Update mislukt: {count}} other {Update mislukt}}",
+          "unavailable": "{kind, select, folder {Bron niet beschikbaar: {count}} other {Bron niet beschikbaar}}",
+          "archived": "{kind, select, folder {Gearchiveerd: {count}} other {Gearchiveerd}}"
+        }
       },
       "syncStatus": {
         "loading": "Synchroniseren",
@@ -5816,7 +6318,11 @@
         "autoCalcEnabled": "Auto vectorberekening ingeschakeld",
         "autoCalcDisabled": "Auto vectorberekening uitgeschakeld",
         "settingFailed": "Instellingen mislukt",
-        "confirmDeleteVectors": "Weet u zeker dat u vectoren wilt verwijderen voor {count} bestanden?"
+        "confirmDeleteVectors": "Weet u zeker dat u vectoren wilt verwijderen voor {count} bestanden?",
+        "copyPath": "Pad kopiëren",
+        "copyRelativePath": "Relatief pad kopiëren",
+        "pathCopied": "Pad gekopieerd",
+        "copyPathFailed": "Kopiëren van pad is mislukt"
       },
       "folderView": {
         "vectorDbNotEnabled": "Vectordatabase is niet ingeschakeld",
@@ -6148,6 +6654,35 @@
       "builtinDesc": "Gratis, real-time erkenning",
       "model": "AI-modelerkenning",
       "modelDesc": "Vereist STT model, nauwkeuriger"
+    },
+    "voiceInput": "Spraakinvoer",
+    "partialTranscriptSaved": "Transcriptie gestopt. Bekijk het gedeeltelijke transcript in je ontwerp voordat je het verstuurt.",
+    "voiceGesture": "Tik op om op te nemen of vast te houden om te praten",
+    "openingMic": "Microfoon starten...",
+    "releaseTranscribe": "Release to transcribe, dia up to cancel",
+    "releaseCancel": "Release om te annuleren, schuif terug om opname te houden",
+    "transcribeAndSend": "Transcriberen en verzenden",
+    "pauseRecording": "Pauze-opname",
+    "resumeRecording": "Opname hervatten",
+    "finishRecording": "Stoppen en transcriberen",
+    "readSelection": "Selectie hardop lezen",
+    "readDocument": "Lees selectie of het hele document hardop",
+    "nothingToRead": "Geen tekst om hardop te lezen",
+    "transcriptionLimit": "NoteGen STT limiet bereikt. Probeer het later nog eens of gebruik je eigen model.",
+    "transcriptionTooLarge": "NoteGen STT ondersteunt audiobestanden tot 25 MB.",
+    "playback": {
+      "label": "Afspelen wordt opgenomen",
+      "play": "Opname afspelen",
+      "pause": "Pauze-opname",
+      "progress": "Positie afspelen",
+      "elapsed": "{time} verlopen",
+      "skipBackward": "Terug {seconds} seconden",
+      "skipForward": "Vooruit {seconds} seconden",
+      "options": "Afspeelopties, {rate} ×",
+      "currentSpeed": "Afspeelsnelheid, {rate} ×",
+      "loading": "Opname laden...",
+      "unavailable": "Kon de opname niet afspelen",
+      "retry": "Opname herladen"
     }
   },
   "quickRecord": {
@@ -6301,7 +6836,7 @@
       "translate": "Vertalen",
       "translateSubtitle": "Vertalen naar",
       "quoteToChat": "Citeren naar chat",
-      "link": "Verband",
+      "link": "Link",
       "linkText": "Tekst tonen",
       "linkTextPlaceholder": "Verwijzingstekst invoeren",
       "linkUrl": "Linkadres",
@@ -6480,7 +7015,7 @@
       "imageUpload": {
         "success": "Upload succesvol",
         "saveSuccess": "Succesvol opslaan",
-        "savePath": "Opgeslagen in: {path}",
+        "savePath": "Opslagpad: __PATH__",
         "failed": "Kon afbeelding niet invoegen"
       },
       "fileInsert": {
@@ -6491,6 +7026,26 @@
         "placeholder": "Voer AI instructie in",
         "submit": "Uitvoeren"
       }
+    },
+    "diskReload": {
+      "action": "Herladen vanaf schijf",
+      "changed": "Dit bestand is veranderd op schijf. Uw bewerkingen moeten worden opgeslagen voordat u opnieuw wordt geladen.",
+      "changedAgain": "Het bestand is weer veranderd. Bevestig de nieuwe versie.",
+      "copy": "Uw bewerkingen worden opgeslagen in {fileName}.",
+      "empty": "Het bestand op schijf is leeg. Bij opnieuw laden wordt de weergegeven tekst gewist.",
+      "keep": "Huidige bewerkingen behouden",
+      "reload": "Herladen",
+      "unchanged": "Het bestand op de schijf is niet gewijzigd.",
+      "reloaded": "Herladen van schijf.",
+      "busy": "Een bewerking of opslaan is nog bezig. Uw tekst is ongewijzigd. Probeer het binnenkort nog eens.",
+      "collaborating": "Sync beheert dit document tijdens live samenwerking. Herladen van schijf is niet beschikbaar.",
+      "copyUnavailable": "Kon de opgeslagen kopie van uw bewerkingen niet verifiëren. Herladen geannuleerd.",
+      "failed": "Kon het bestand niet lezen. Uw tekst is ongewijzigd. Controleer of het bestand bestaat en bevat UTF-8 tekst."
+    },
+    "externalSave": {
+      "title": "Deze noot is veranderd op schijf",
+      "description": "Uw bewerkingen werden apart opgeslagen in {fileName}.",
+      "failed": "Kon deze notitie niet opslaan. Uw bewerkingen blijven open. Controleer schrijf toegang en opnieuw proberen."
     }
   },
   "editorWindow": {
@@ -6532,7 +7087,7 @@
     "closeGroup": "Editor-groep sluiten",
     "groupActions": "Editor Group-acties",
     "newTab": "Nieuw tabblad",
-    "newNote": "Nieuwe opmerking",
+    "newNote": "Nieuwe notitie",
     "newRecord": "Nieuw record",
     "newCanvas": "Nieuwe canvas",
     "newBrowser": "Browser",
@@ -6647,8 +7202,8 @@
       "sessionExpiredHint": "Automatische synchronisatie wordt gepauzeerd. Meld je opnieuw aan om de wijzigingen die op dit apparaat zijn opgeslagen te blijven synchroniseren.",
       "confirmationRequired": "Synchronisatie van de setup moet bevestigd worden",
       "confirmationHint": "Bevestig de verbinding tussen server en werkruimte voordat u begint met synchroniseren.",
-      "offline": "Wachten op de server",
-      "offlineHint": "De server is tijdelijk onbereikbaar. Wijzigingen die op dit apparaat zijn opgeslagen, blijven synchroniseren wanneer de verbinding terugkeert.",
+      "offline": "Apparaat offline",
+      "offlineHint": "Dit apparaat is offline. Opgeslagen wijzigingen zullen synchroniseren wanneer het opnieuw verbinding maakt.",
       "statusUnavailable": "Synchronisatiestatus is niet beschikbaar",
       "statusUnavailableHint": "We kunnen niet bevestigen dat alle wijzigingen zijn gesynchroniseerd. Probeer de verbinding in synchrone instellingen opnieuw of controleer.",
       "attentionRequired": "Sommige synchronisatie-items hebben aandacht nodig",
@@ -6667,8 +7222,15 @@
       "signInAgain": "Weer aanmelden",
       "viewStatus": "Synchronisatiestatus weergeven",
       "syncNow": "Nu synchroniseren",
-      "preparing": "Synchronisatie voorbereiden"
-    }
+      "preparing": "Synchronisatie voorbereiden",
+      "serverInstanceChanged": "Server-instantie gewijzigd",
+      "serverInstanceChangedHint": "Synchronisatie-instellingen openen, bevestigen of de server opnieuw is ingesteld of vervangen, dan opnieuw verbinden.",
+      "protocolMismatch": "Oncompatibel sync-protocol",
+      "protocolMismatchHint": "Update NoteGen of uw server naar een compatibele versie, voer dan de controle opnieuw uit.",
+      "realtimeFallback": "Het real-time verbindingsadres is ongeldig. Synchronisatie gaat door met periodieke controles."
+    },
+    "enableSync": "Synchronisatie instellen",
+    "details": "Details synchroniseren"
   },
   "quickRecordWindow": {
     "loadError": "Kon de opname-instellingen niet laden. Probeer het opnieuw.",
@@ -6676,25 +7238,35 @@
     "retry": "Opnieuw proberen"
   },
   "editorImage": {
-    "changedOnDisk": "De afbeelding is gesynchroniseerd of een andere bewerking. Open deze opnieuw voordat u ze bewerkt en weer opslaat."
+    "changedOnDisk": "De afbeelding is gesynchroniseerd of een andere bewerking. Open deze opnieuw voordat u ze bewerkt en weer opslaat.",
+    "crop": "Bijsnijden",
+    "applyCrop": "Bijsnijden toepassen",
+    "moreTools": "Meer afbeeldingstools",
+    "rotate": "Draaien",
+    "flipHorizontal": "Horizontaal spiegelen",
+    "flipVertical": "Verticaal spiegelen",
+    "reset": "Opnieuw instellen",
+    "preview": "Afbeeldingsvoorbeeld",
+    "loadError": "Kon de afbeelding niet laden",
+    "saveError": "Kon de afbeelding niet opslaan"
   },
   "wiki": {
     "title": "Kennisbasis",
-    "description": "Organiseer materiaal in Markdown bestanden met LLM Wiki. Schakel RAG semantische zoekopdracht apart in wanneer uw collectie groeit.",
+    "description": "Organiseer notities in Markdown bestanden met LLM Wiki. Schakel RAG semantische zoekopdracht apart in wanneer uw collectie groeit.",
     "open": "Wiki-map openen",
     "enabled": "LLM Wiki inschakelen",
     "model": "Organisatiemodel",
     "modelDescription": "Gebruik het primaire model standaard, of kies een speciaal model.",
     "inheritModel": "Primair model gebruiken",
     "scopeTitle": "Scope van bron",
-    "scopeDescription": "Kies materiaal voor AI om te organiseren. Eenmaal gestart, nieuwe inhoud en bewerken de Wiki automatisch bijwerken.",
+    "scopeDescription": "Kies notities of mappen om te organiseren. Eenmaal gestart, nieuwe en bewerkte notities update de Wiki automatisch.",
     "scopeKind": "Brontype",
     "scopeItem": "Materiaal kiezen",
     "scopeSearch": "Filtermateriaal",
     "addScope": "Toevoegen aan toepassingsgebied",
     "removeScope": "Verwijderen uit het toepassingsgebied",
     "scopeEmpty": "Geen materiaal geselecteerd",
-    "scopeEmptyDescription": "Mappen, notities, tags of doeken toevoegen en dan beginnen met organiseren.",
+    "scopeEmptyDescription": "Voeg notities of mappen toe en begin dan met organiseren.",
     "start": "Organiseren starten",
     "refreshEstimate": "Schatting vernieuwen",
     "estimate": "{count} bronnen, ongeveer {tokens} input tokens",
@@ -6758,7 +7330,7 @@
       "WIKI_INVALID_RESPONSE": "Het model gaf een ongeldig formaat terug. Probeer het opnieuw of kies een ander model.",
       "WIKI_MODEL_NOT_CONFIGURED": "Stel eerst een primair of organisatiemodel in.",
       "WIKI_OUTPUT_TRUNCATED": "De uitvoer van het model werd afgekapt. Probeer of pas de outputlimiet aan.",
-      "WIKI_EMPTY_SOURCE": "De bron bevat geen tekst om te organiseren.",
+      "WIKI_EMPTY_SOURCE": "Deze bron overgeslagen omdat het geen tekst bevat.",
       "WIKI_SOURCE_CHANGED": "De bron veranderde en wacht op reorganisatie.",
       "WIKI_SUMMARY_TOO_LARGE": "De bronsamenvatting is te groot. Pas het model aan en probeer het opnieuw.",
       "WIKI_TOPIC_TOO_LARGE": "Het onderwerp overschrijdt de modelcapaciteit. Pas het model aan en probeer het opnieuw.",
@@ -6767,28 +7339,34 @@
       "WIKI_FILE_EDITED": "Dit Wiki-bestand is handmatig bewerkt. Automatische organisatie heeft uw wijzigingen behouden. Om het opnieuw te genereren, klikt u met de rechtermuisknop op het Wiki-bestand en kiest u Reorganize. Het bestaande bestand wordt eerst gebackupt.",
       "WIKI_FILE_DELETED": "Dit Wiki-bestand is verwijderd, dus organisatie is gestopt. Selecteer de bron opnieuw of gebruik Reorganize om het opnieuw te genereren.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "De apparaatidentificatie is niet beschikbaar. Open de app opnieuw en probeer het opnieuw.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "De brongegevens of sectiemarkeringen in dit Wiki-bestand zijn gewijzigd. Het oorspronkelijke bestand is bewaard. Gebruik Reorganiseren in het bestandsmenu om een back-up te maken van de huidige inhoud en deze opnieuw aan te maken."
+      "WIKI_INVALID_MARKDOWN_METADATA": "De brongegevens of sectiemarkeringen in dit Wiki-bestand zijn gewijzigd. Het oorspronkelijke bestand is bewaard. Gebruik Reorganiseren in het bestandsmenu om een back-up te maken van de huidige inhoud en deze opnieuw aan te maken.",
+      "WIKI_UNSUPPORTED_SCOPE": "Kies notities of mappen als Wiki bronnen.",
+      "WIKI_SYNC_INCOMPLETE": "Wacht tot Wiki gesynchroniseerd is voordat u bronnen organiseert.",
+      "WIKI_SYNC_FILE_CONFLICT": "De lokale en verre kopieën verschillen. Oplossen van de vermelde notities in bestandssynchronisatie, dan opnieuw proberen.",
+      "WIKI_SYNC_TRANSFER_FAILED": "Sommige Wiki bestanden konden niet worden gesynchroniseerd.",
+      "WIKI_SYNC_ACCESS_REVOKED": "Uw account heeft geen toegang meer tot deze werkruimte.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "De sync protocollen zijn niet compatibel. Controleer de versies van NoteGen en de sync service."
     },
-    "syncFailed": "Wiki-bestanden konden niet worden opgeslagen",
-    "retrySync": "Opslaan opnieuw proberen",
+    "syncFailed": "Wiki synchroniseren mislukt",
+    "retrySync": "Synchronisatie opnieuw proberen",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "Standaardbenadering",
     "optionalMode": "Facultatieve verbetering",
     "sharedMode": "Gedeelde instellingen",
-    "wikiDescription": "Gebruik je chatmodel om materiaal te ordenen in Markdown samenvattingen en topic notes, bijgewerkt naarmate het materiaal verandert. Er is geen inbeddingsmodel nodig.",
+    "wikiDescription": "Gebruik je chatmodel om notities te organiseren in Markdown samenvattingen en onderwerp notities die worden bijgewerkt met de originelen. Er is geen inbeddingsmodel vereist.",
     "folderManagementHint": "Open een map in de bestandsboom om Wiki organisatie te beheren in zijn details.",
     "wikiAdvanced": "Wiki geavanceerde instellingen en taken",
     "outputLanguage": "Wiki-taal",
     "outputLanguageDescription": "Standaardinstellingen voor de interfacetaal bij het opstarten van de organisatie. Het wijzigen ervan reorganiseert het geselecteerde materiaal.",
     "failedTasks": "{count} taken mislukt. Vergroot geavanceerde instellingen om te zien waarom.",
     "chatSettingsTitle": "Materiaal en gesprek",
-    "chatSettingsDescription": "Brontypes en uitsluitingen beïnvloeden zowel Wiki organisatie als RAG ophalen. Automatisch gebruik van materiaal in de chat wordt afzonderlijk gecontroleerd.",
+    "chatSettingsDescription": "Wiki organisatie maakt gebruik van ingeschakelde notities en respecteert pad uitsluitingen. RAG kan actieve notities, verslagen en doeken ophalen. Het automatisch gebruik van materiaal in de chat wordt apart geregeld.",
     "chatAdvanced": "Terugwinningsstrategie en uitsluitingen",
     "topicTask": "Onderwerporganisatie",
     "sourceTask": "Bronorganisatie",
     "folder": {
       "title": "Wiki-kennisruimte",
-      "description": "AI organiseert geselecteerd materiaal in gekoppelde Markdown notities. Beheer de bron scope in de oorspronkelijke mappen.",
+      "description": "Blader door samenvattingen en onderwerpen, kies bronnen en volg de voortgang van de compilatie.",
       "outputLabel": "AI-georganiseerde kennis",
       "overviewTitle": "Wiki-ruimteoverzicht",
       "overviewDescription": "Deze counts hebben betrekking op de gehele Wiki. Bronsamenvattingen behouden belangrijke punten, terwijl topic notes kennis uit meerdere bronnen samen brengen. Beide blijven gewone Markdown bestanden.",
@@ -6808,8 +7386,109 @@
       "pendingTasks": "In afwachting en verwerking",
       "failedTasks": "Mislukte taken",
       "scopeTitle": "Bronnen beheren in hun mappen",
-      "scopeDescription": "Origineel materiaal van Wiki opnemen of uitsluiten in de mapdetails. Deze map slaat georganiseerde resultaten op en wordt nooit meer als bron gebruikt."
-    }
+      "scopeDescription": "Origineel materiaal van Wiki opnemen of uitsluiten in de mapdetails. Deze map slaat georganiseerde resultaten op en wordt nooit meer als bron gebruikt.",
+      "maintenanceSettings": "Onderhoudsinstellingen",
+      "graph": {
+        "title": "Kennisgraaf",
+        "topics": "Onderwerpen",
+        "sources": "Bronnen",
+        "topic": "Onderwerp",
+        "source": "Bron",
+        "relatedSources": "Aangehaalde bronnen ({count})",
+        "relatedTopics": "Gerelateerde onderwerpen ({count})",
+        "summaryHeading": "Samenvatting",
+        "summaryLoading": "Samenvatting wordt geladen...",
+        "noSummary": "Geen samenvatting beschikbaar.",
+        "summaryError": "Kon de samenvatting niet laden.",
+        "expandSummary": "Volledige samenvatting tonen",
+        "collapseSummary": "Samenvatting invouwen",
+        "noRelatedSources": "Dit onderwerp heeft geen geciteerde bronnen.",
+        "noRelatedTopics": "Deze bron wordt nog niet genoemd.",
+        "previousNode": "Terug naar vorige knooppunt",
+        "chooseTopic": "Kies een onderwerp",
+        "selectedTopic": "Geselecteerd onderwerp: {title}",
+        "allTopics": "Alle onderwerpen",
+        "searchTopics": "Onderwerpen zoeken op titel of pad",
+        "showMore": "Meer tonen",
+        "noTopicsFound": "Geen onderwerpen gevonden",
+        "links": "Verbindingen: {count, number}",
+        "openTopic": "Onderwerp lezen",
+        "openSummary": "Samenvatting lezen",
+        "fit": "Volledige grafiek tonen",
+        "fitView": "Passend om te bekijken",
+        "zoomIn": "Inzoomen",
+        "zoomOut": "Uitzoomen",
+        "close": "Knoopdetails sluiten",
+        "empty": "Organiseer uw bronnen om te zien hoe ze verbinding maken met onderwerpen.",
+        "loading": "Kennisgrafiek wordt geladen...",
+        "loadError": "Kon de grafiek niet laden",
+        "retry": "Opnieuw proberen"
+      },
+      "sync": {
+        "label": "Status synchroniseren",
+        "local": "Alleen lokaal",
+        "localDescription": "Deze Wiki wordt opgeslagen in de lokale werkruimte.",
+        "unknown": "Nog geen synchronisatiestatus",
+        "idle": "Onactief synchroniseren",
+        "manual": "Handmatig synchroniseren",
+        "waiting": "Wacht om te synchroniseren",
+        "syncing": "Synchroniseren",
+        "failed": "Synchroniseren mislukt",
+        "synced": "Gesynchroniseerd",
+        "lastCheck": "Laatst gecontroleerd {time}"
+      },
+      "player": {
+        "disabled": "Automatisch onderhoud is uitgeschakeld",
+        "ready": "Klaar om te beginnen",
+        "paused": "Onderhoud onderbroken",
+        "idle": "Wachten op bronwijzigingen",
+        "completed": "Organiseren voltooid",
+        "needsAttention": "Taken die aandacht vereisen: {count, number}",
+        "retryResumesQueue": "Het opnieuw proberen of herbouwen van een taak hervat automatisch onderhoud.",
+        "queued": "Wachten om te organiseren",
+        "configure": "Onderhoud configureren",
+        "queue": "Wachtrij",
+        "issues": "Problemen",
+        "clear": "Geen problemen op te lossen"
+      },
+      "openIndex": "Index openen",
+      "selectSources": "Kies bronnen",
+      "noMatchingSources": "Geen overeenkomende bronnen",
+      "emptySelection": "Deze selectie bevat nog geen in aanmerking komende bronnen.",
+      "files": "Mapinhoud",
+      "backups": "Back-ups",
+      "upFolder": "Bovenliggende map",
+      "emptyFolder": "Deze map is leeg",
+      "emptyResults": "Nog geen items te tonen",
+      "progress": "Geordende bronnen: {ready, number} · In afwachting: {pending, number} · Mislukt: {failed, number}",
+      "workingOn": "Werkzaamheden op {title}",
+      "issues": "Heeft aandacht nodig.",
+      "showMore": "Meer tonen"
+    },
+    "retryAll": "Alles opnieuw proberen",
+    "originalEvidence": "Oorspronkelijke bron",
+    "compiledAt": "Wiki bijgewerkt {date}",
+    "sourceUpdatedAt": "Bron bijgewerkt {date}",
+    "syncProgress": "Bekeken {checked} van {total} bestanden",
+    "syncInProgress": "Synchronisatie Wiki...",
+    "syncWaiting": "Wacht op Wiki sync",
+    "syncMissingPages": "Sommige Wiki bestanden ontbreken of zijn onleesbaar. Probeer het opnieuw als de bestanden beschikbaar zijn.",
+    "syncManual": "Automatische Wiki downloads zijn uitgeschakeld.",
+    "syncNow": "Wiki synchroniseren",
+    "includeAndOrganize": "Includeren en organiseren",
+    "showingLastResult": "De laatste gecompileerde versie is nog beschikbaar.",
+    "backupAndRebuild": "Back-up en reorganiseren",
+    "folderManagementMobileHint": "In Schrijven, open een bronmap en tik op LLM Wiki naast het zoekveld om het op te nemen en te beginnen met organiseren.",
+    "relatedEmpty": "Er zijn nog geen Wiki bestanden gekoppeld aan deze bron.",
+    "relatedPending": "Deze bron staat in de wachtrij. De Wiki bestanden zullen hier verschijnen als ze klaar zijn.",
+    "relatedFailed": "Deze bron kon niet worden georganiseerd. Open Knowledge Base instellingen om de reden te zien en opnieuw te proberen.",
+    "citation": {
+      "title": "Citaat [ {number} ]",
+      "excerpts": "Uittreksels uit deze bron over dit onderwerp",
+      "unavailable": "Er zijn geen ondersteunende fragmenten beschikbaar.",
+      "openSummary": "Overzicht van open bron"
+    },
+    "waitingForSource": "Wachten op “{source}” om de organisatie af te ronden."
   },
   "common": {
     "noteGenFree": "Vrij",
@@ -6868,5 +7547,129 @@
     "warning": "Waarschuwing",
     "info": "Informatie",
     "configureSync": "Synchronisatie instellen"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "Het model voor deze taak is niet beschikbaar. Bewerk de taak om een ander model te kiezen.",
+    "webUnavailable": "Webzoeker is niet geschikt voor dit model. Controleer de modelinstellingen.",
+    "invalidOutput": "De map of sjabloon is niet beschikbaar. Controleer de uitvoerinstellingen van de taak.",
+    "noSearch": "Web zoeken is niet gelukt. Er is geen briefje aangemaakt.",
+    "noteFailed": "Ik kon het briefje niet opslaan. Het verslag is nog in gesprek.",
+    "autoPaused": "Taak gepauzeerd na drie opeenvolgende mislukkingen.",
+    "scheduled": "Automatisch uitvoeren",
+    "preview": "Proefdraaien",
+    "manual": "Handmatig uitvoeren",
+    "previewDone": "Preview voltooid. Geen notitie werd automatisch opgeslagen.",
+    "goalReached": "Voldoen aan stopconditie",
+    "completed": "Voltooid",
+    "empty": "Geen updates",
+    "running": "Bezig",
+    "stopped": "Gestopt",
+    "interrupted": "De laatste ronde werd onderbroken. Kies Nu uitvoeren vanuit het taakmenu om het opnieuw te proberen.",
+    "failed": "Uitvoering mislukt",
+    "range": "{first} – {last}",
+    "emptyRuns": "Uitvoeringen zonder updates: {count, number}",
+    "openChat": "Chat bekijken",
+    "openNote": "Notitie openen",
+    "useHistory": "Check de chatgeschiedenis later voor de taakresultaten.",
+    "saved": "Opgeslagen naar {path}",
+    "saveAs": "Voorbeeld opslaan naar {path}"
+  },
+  "scheduleSettings": {
+    "title": "Standaardinstellingen voor taken",
+    "description": "Geldt voor nieuwe taken op dit apparaat. Bestaande taken behouden hun instellingen.",
+    "saveFailed": "Kon de standaardtaken niet opslaan. Probeer het nog eens.",
+    "summary": "Afgelopen 30 dagen · Uitvoeringen: {runs, number} · Geslaagd: {successful, number} · Aangemaakte notities: {notes, number}",
+    "tokens": "Gemelde tokens: {count, number}",
+    "statsFailed": "Uitvoeren statistieken voor de laatste 30 dagen zijn niet beschikbaar."
+  },
+  "initialSetup": {
+    "back": "Terug",
+    "steps": {
+      "workspace": "Werkruimte",
+      "model": "AI-model",
+      "knowledge": "Kennisbank",
+      "sync": "Synchronisatiemethode"
+    },
+    "welcome": {
+      "title": "Eerst vangen, later organiseren",
+      "description": "Maak een idee en gebruik AI om er een briefje van te maken.",
+      "capture": "Een record starten",
+      "practice": "Probeer de gids",
+      "continuePractice": "Hervatten van de gids",
+      "viewPractice": "Voortgang bekijken",
+      "enterApp": "De app openen",
+      "enter": "Werkblad openen",
+      "close": "Hulplijn sluiten",
+      "preferences": "Optionele instellingen",
+      "defaultFolder": "Standaardmap",
+      "noModel": "Geen model geselecteerd"
+    },
+    "workspace": {
+      "title": "Waar moeten je notities heen?",
+      "description": "NoteGen slaat Markdown bestanden hier op. Gebruik de standaardlocatie of open een map die al uw notities bevat.",
+      "default": "Standaardwerkblad gebruiken",
+      "defaultDescription": "Beginnen met schrijven in een map NoteGen stelt voor u.",
+      "custom": "Een lokale map openen",
+      "customDescription": "Gebruik een map en notities die je al hebt.",
+      "location": "Waar uw notities worden opgeslagen",
+      "notSelected": "Geen map geselecteerd",
+      "browse": "Map kiezen",
+      "chooseFolder": "Kies een werkbladmap",
+      "unsupportedDirectory": "Deze map kan niet direct gebruikt worden. Kies een toegankelijke lokale map of gebruik de standaardwerkruimte.",
+      "invalidDirectory": "Een geldige map kiezen. Symbolische koppelingsmappen worden niet ondersteund.",
+      "failed": "Kon deze werkruimte niet gebruiken. Probeer het opnieuw of kies de standaardwerkruimte.",
+      "changeFolder": "Verschil",
+      "apply": "Gebruik deze werkruimte"
+    },
+    "model": {
+      "title": "Kies een chatmodel",
+      "description": "Gebruik dit model voor gesprekken en voor het omzetten van je opnames in notities.",
+      "chatHint": "Kies een AI-model om te beginnen met chatten.",
+      "chatAction": "Kies een model",
+      "save": "Gebruik dit model",
+      "choose": "Kies hoe u een model kunt configureren",
+      "free": "Ingebouwd model NoteGen",
+      "freeDescription": "Nr. API sleutel nodig. Als de dagvergoeding opraakt, schakelt NoteGen over op een terugvalmodel.",
+      "custom": "Verbind uw eigen model",
+      "customDescription": "Kies een provider of sluit een lokaal model aan.",
+      "settingsSavedFocusedHint": "De instellingen van de provider slaan automatisch op. Kies een chatmodel en selecteer Gebruik dit model.",
+      "saveFailed": "Kon de modelconfiguratie niet opslaan. Probeer het alsjeblieft opnieuw."
+    },
+    "knowledge": {
+      "title": "Kies kennisbasisfuncties",
+      "description": "U kunt deze opties op elk moment wijzigen in de aan de slag gids.",
+      "ragDescription": "Gebruikt een inbedding model om uw bronnen te indexeren en gerelateerde materiaal te vinden door betekenis.",
+      "save": "Instellingen opslaan",
+      "loadFailed": "Kon kennisbasisinstellingen niet laden.",
+      "saveFailed": "Kon de instellingen van de kennisbasis niet opslaan. Probeer het alsjeblieft opnieuw.",
+      "retry": "Opnieuw proberen",
+      "disabled": "Uitgeschakeld"
+    },
+    "sync": {
+      "title": "Hoe wil je synchroniseren?",
+      "description": "Houd uw notities op dit apparaat of sluit een dienst aan om verder te schrijven op een ander apparaat.",
+      "remoteTitle": "Synchroniseren over apparaten",
+      "remoteDescription": "Gebruik cloudopslag of sluit uw eigen service aan.",
+      "done": "Klaar",
+      "settingsSavedHint": "De verbinding instellen en vervolgens bevestigen om synchroniseren in te schakelen.",
+      "loadFailed": "Kon synchronisatie-instellingen niet laden. Wilt u deze stap heropenen?",
+      "connectionFailed": "Kon geen verbinding maken. Controleer het adres, de referenties en het netwerk.",
+      "activationFailed": "Synchronisatie is nog niet ingeschakeld. Open de synchronisatietaak om het te bekijken.",
+      "selfHostedSetupLaterHint": "Uw synchronisatie-instellingen worden opgeslagen. U kunt nu NoteGen invoeren en later verder gaan met Synchroniseren.",
+      "cloudWorkspaceRequired": "Verplaats of schakel de huidige werkruimte naar de geselecteerde cloudmap voordat u synchroniseert.",
+      "taskHint": "Een synchronisatietaak wordt uitgevoerd of wacht op uw invoer. U kunt de setup verlaten en later terugkeren naar de voortgang.",
+      "categories": {
+        "local": {
+          "title": "Notities over dit apparaat bewaren",
+          "description": "Notities opslaan in uw huidige werkblad."
+        }
+      },
+      "useLocal": "Alleen naar lokaal wisselen"
+    },
+    "reopen": {
+      "title": "Aan de slag",
+      "description": "Oefenen met het vastleggen en organiseren van notities, of aanpassen van uw werkruimte, chat model, kennisbasis, en synchroniseren instellingen.",
+      "action": "Handleiding openen"
+    }
   }
 }

@@ -44,7 +44,7 @@ release tooling.
 | [Dynamic Templates](plugins/templates) | `top.notegen.templates` | Markdown templates and custom fields |
 | [NoteGen Themes](plugins/themes) | `top.notegen.themes` | Three themes with light and dark palettes |
 
-Document Preview, Iconize, Dynamic Templates and NoteGen Themes require NoteGen 0.37.1 or later. WeChat Article Formatter requires NoteGen 0.38.0 or later. Korean Language Pack 0.1.2 requires NoteGen 0.40.0 or later. For NoteGen 0.39.x, use an existing compatible version of the pack. Every plugin also requires its declared plugin API version.
+Document Preview, Iconize, Dynamic Templates and NoteGen Themes require NoteGen 0.37.1 or later. WeChat Article Formatter requires NoteGen 0.38.0 or later. All 17 language packs target NoteGen 0.41.0 on desktop and require 0.40.0 or later. For 0.39.x, use a compatible historical release where available. Every plugin also requires its declared plugin API version.
 
 These are independent plugins. They use only the public host contract
 from

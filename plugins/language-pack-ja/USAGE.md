@@ -2,14 +2,10 @@
 
 1. Install and enable the pack in the current workspace.
 2. Open Settings → General Settings → Interface Settings → Language.
-3. Choose **日本語**. NoteGen refreshes the interface messages.
+3. Choose **日本語** to refresh the interface.
 
-Simplified Chinese and English are built in. Hosts after the migration use packs for other languages; older hosts retain their built-in languages. Desktop only; no extra permissions are required. This pack does not read or translate note content.
+Version `0.1.2` targets NoteGen 0.41.0 on desktop and requires 0.40.0 or later. Use a compatible historical release for NoteGen 0.39.x. This update covers scheduled tasks, chat archiving, sync and Wiki. The pack supplies 6,055 messages and inherits two Mermaid ER code templates from NoteGen.
 
-Select another language to switch away. Disabling or uninstalling retains any built-in language or other provider; otherwise it temporarily restores Simplified Chinese while saving your language preference for re-enablement.
+If the language is missing, check that the pack is enabled in this workspace. If no provider remains after disabling or uninstalling, NoteGen temporarily uses Simplified Chinese and restores your preference when you enable the pack again.
 
-If the language is missing, check activation in the current workspace. This version requires NoteGen 0.40.0 or later on desktop. For NoteGen 0.39.x, use an existing compatible version of the pack. See the [README](README.en.md) for details. Source preparation is not packaging, signing or publication.
-
-The translation baseline has 5,340 fields. The pack supplies 5,338 messages and inherits two ER code templates. Future missing fields follow host fallback rules. Code, paths and product names may remain literal. Other plugins maintain their own translations. The 2026-11-03 update adds Wiki, folder activity and Agent change navigation translations and revises RAG wording. Automated checks and builds have not been run for this revision; desktop UI acceptance and native review remain pending.
-
-In version `0.1.1`, the onboarding Agent example names the practice note. This version has yet to be published.
+No extra permissions are needed. Note content is not translated. See the [README](README.en.md).

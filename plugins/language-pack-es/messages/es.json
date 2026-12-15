@@ -7,7 +7,18 @@
     "jump": "Ir a cambiar {index}",
     "inserted": "Añadido",
     "removed": "Suprimidos",
-    "replaced": "Sustitución"
+    "replaced": "Sustitución",
+    "attributes": "Atributos de cambios",
+    "before": "Antes",
+    "after": "Después",
+    "imageLoading": "Cargando imagen...",
+    "imageError": "Imagen no disponible. Revise su ruta de origen.",
+    "linkUrl": "Dirección de enlace",
+    "imageSource": "Fuente de imagen",
+    "imageDescription": "Descripción de la imagen",
+    "title": "Título",
+    "reviewing": "Revisando los cambios del agente. El documento se lee temporalmente.",
+    "returnToEditing": "Cancelar y volver a editar"
   },
   "screenshotPin": {
     "title": "Imagen de pantallas grabadas",
@@ -1782,10 +1793,10 @@
       "tts": {
         "title": "Texto a texto (TTS)",
         "desc": "Configurar la funcionalidad de lectura en voz alta para proporcionar reproducción de voz para el contenido del chat.",
-        "modeDesc": "Preferir las voces del navegador y el sistema por defecto, y utilizar un modelo sólo cuando sea necesario para una mejor experiencia.",
+        "modeDesc": "El modo Auto utiliza el modelo seleccionado primero y vuelve a la voz del sistema.",
         "model": {
           "title": "Modelo TTS",
-          "desc": "Opcional. Configurar un modelo para mejorar el modo auto o para potenciar el modo solo modelo."
+          "desc": "Su propio modelo configurado tiene prioridad por defecto. De lo contrario, NoteGen TTS envía el texto a la nube para la síntesis del discurso."
         },
         "speed": {
           "title": "Tasa de habla",
@@ -1798,24 +1809,32 @@
         "modeDesc": "Preferir el reconocimiento del navegador nativo por defecto, y volver a un modelo cuando el soporte local no está disponible.",
         "model": {
           "title": "Modelo STT",
-          "desc": "Opcional. Configure un modelo para el retroceso automático o para el modo solo modelo."
+          "desc": "Su modelo configurado tiene prioridad. De lo contrario, NoteGen STT carga grabaciones a la nube para la transcripción."
+        },
+        "dictation": {
+          "title": "El dictado de chat",
+          "desc": "Transmisiones automáticas con modelos reconocidos en tiempo real y transcribe otras grabaciones después de parar. La detección de la pausa sube un clip por frase, cada uno contando como solicitud. Cancelación no puede retraer el audio ya enviado en modo en vivo.",
+          "auto": "Automático",
+          "realtime": "OpenAI Realtime",
+          "segmented": "Dividir en pausas",
+          "file": "Después de grabar"
         }
       }
     },
     "readAloud": {
       "title": "Lea Aloud",
-      "desc": "Configurar el comportamiento de lectura en voz alta. Las voces del sistema son preferidas por defecto, con el discurso modelo como una mejora.",
+      "desc": "Elija un modelo de voz y modo de reproducción.",
       "options": {
         "mode": {
           "title": "Modo",
-          "desc": "El modo automático prefiere las voces del sistema y sólo intenta un modelo cuando el discurso local no está disponible.",
+          "desc": "El modo Auto utiliza el modelo seleccionado primero y vuelve a la voz del sistema.",
           "auto": "Auto (Recomendado)",
           "local": "Local solamente",
           "model": "Modelo únicamente"
         },
         "audioModel": {
           "title": "Lea el modelo Aloud",
-          "desc": "Opcional. Configurar un modelo para mejorar el modo auto o para potenciar el modo solo modelo."
+          "desc": "Su propio modelo configurado tiene prioridad por defecto. De lo contrario, NoteGen TTS envía el texto a la nube para la síntesis del discurso."
         },
         "speed": {
           "title": "Velocidad",
@@ -1895,11 +1914,11 @@
         "description": "Notas, registros y ajustes se mantienen en este dispositivo. Los ajustes remotos existentes se guardan para que pueda cambiar de nuevo en cualquier momento."
       },
       "selfHosted": {
-        "title": "Autoanfitriona",
-        "experimentalWarningTitle": "Sincronización auto-anfitriona es experimental",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen sincronización es experimental",
         "experimentalWarningDescription": "Esta característica puede contener defectos desconocidos. La seguridad de los datos durante la sincronización o en el almacenamiento remoto no se puede garantizar actualmente.",
         "experimentalBackupTitle": "Retroceder sus datos antes de continuar",
-        "experimentalBackupDescription": "Cree una copia de seguridad completa de su espacio de trabajo antes de habilitar esta función y mantenga copias recuperables mientras la use. No utilice sincronización auto-alojada como la única copia de seguridad para datos importantes.",
+        "experimentalBackupDescription": "Haga una copia de seguridad separada de su espacio de trabajo antes de habilitar la sincronización, y mantenga copias recuperables mientras la use.",
         "experimentalAcknowledge": "Entiendo los riesgos y quiero continuar",
         "deploymentGuide": "Ver guía de implementación del servidor",
         "transferTarget": "Elija un espacio de trabajo de propiedad",
@@ -1912,7 +1931,6 @@
         "instanceChangeDescription": "La identidad de la instancia en {server} ha cambiado. Continuar sólo después de confirmar que usted reajusta o sustituyó el servidor. Después de la entrada exitosa, se retirarán antiguas uniones de sincronización, credenciales y claves de sincronización. Se conservan las notas locales, y debe revisar las diferencias de datos antes de sincronizar.",
         "instanceChangeConfirm": "Confirmar y reconectar",
         "instanceChangeCancel": "Cancelar",
-        "connectedToast": "Autorizado. Confirme sus datos para iniciar la sincronización.",
         "connectionFailed": "La conexión falló",
         "disconnectedToast": "Sincronización auto hospedada desconectada",
         "connectionTitle": "Conéctese a la sincronización auto-anfitriona",
@@ -1923,16 +1941,16 @@
         "insecureDescription": "Esta es una dirección HTTP no local. El acceso y el tráfico de sincronización pueden ser visibles en la red.",
         "login": "Cuenta",
         "password": "Contraseña",
-        "totp": "Código de dos factores (opcional)",
+        "totp": "Código de dos factores",
         "connected": "Conectado",
-        "browserAuthorization": "Autorizar en el navegador",
-        "passwordLogin": "Inicie sesión con contraseña",
-        "usePassword": "Usar contraseña o TOTP",
+        "browserAuthorization": "Iniciar sesión con el navegador",
+        "passwordLogin": "Iniciar sesión",
+        "usePassword": "Inicie sesión con nombre de usuario y contraseña",
         "disconnectTitle": "Desconectar servidor",
         "disconnectDescription": "Las credenciales y las teclas del espacio de trabajo se eliminan del almacenamiento seguro; los archivos locales descargados se guardan.",
         "disconnect": "Desconexión",
         "reauthenticationTitle": "Autorización caducada",
-        "reauthenticationDescription": "Autorizar de nuevo en su navegador. Se conservarán los datos locales existentes y las asociaciones del espacio de trabajo.",
+        "reauthenticationDescription": "Inicie sesión en su cuenta actual para reanudar la sincronización.",
         "personalDataTitle": "Datos personales",
         "personalDataDescription": "Elige qué dominios personales-espacio sincronizan. Senderos, secretos, caches, índices y opciones de hardware siempre permanecen locales.",
         "domains": {
@@ -2059,7 +2077,77 @@
           "viewer": "Visor",
           "editor": "Editor",
           "manager": "Gestor"
-        }
+        },
+        "accountUnavailable": "Detalles de la cuenta no disponibles",
+        "currentSyncAccount": "Actualmente sincronización con {login}",
+        "currentLinkedAccount": "Cuenta vinculada actualmente · {login}",
+        "pendingAccount": "Cuenta pendiente · {login}",
+        "signInAgain": "Volver a iniciar sesión",
+        "reauthenticationAccountHint": "Inicie sesión de nuevo como {login} para continuar. Si el navegador está firmado en otra cuenta, cambie las cuentas allí primero.",
+        "reauthenticationAccountMismatch": "Autorizó una cuenta diferente. Cambiar a la cuenta que se muestra aquí en su navegador y comenzar la autorización de nuevo.",
+        "initializeServer": "Configuración del servidor abierto",
+        "serverCheckFailedHint": "Compruebe su red y la dirección del servidor, y luego ejecute el cheque de nuevo.",
+        "serverNotReadyHint": "El servidor es accesible pero aún no puede sincronizarse. Compruebe el despliegue o ponerse en contacto con su administrador, a continuación, intente de nuevo.",
+        "serverProtocolMismatchHint": "Actualizar NoteGen o su servidor a una versión compatible, luego ejecutar el cheque de nuevo.",
+        "serviceUnavailableHint": "Asegúrese de que el servidor está funcionando y este dispositivo puede llegar a él, luego volver a entrar. Los cambios guardados se sincronizarán cuando la conexión regrese.",
+        "editServerAddress": "Editar dirección del servidor",
+        "cancelSetup": "Discard pendiente de conexión",
+        "cancelSetupDescription": "Esto termina con la configuración pendiente. Puede seguir utilizando su cuenta vinculada y datos locales.",
+        "cancelSetupConfirm": "Configuración de disco",
+        "setupCancelledToast": "Sincronización descartada",
+        "keepConnection": "Mantenga la conexión",
+        "initialLibraryChoose": "Seleccione un espacio de trabajo en la nube",
+        "initialLibraryRequired": "Elija un espacio de trabajo en la nube para continuar.",
+        "initialLibraryAutomaticExisting": "Use {name} automáticamente",
+        "initialLibraryAutomaticNew": "Crear un espacio de trabajo en la nube después de la confirmación",
+        "initialLibraryBoundToOtherAccount": "{name} (enlazado a otra cuenta de sincronización en este dispositivo)",
+        "personalDataLoading": "Cargando opciones de datos personales...",
+        "personalDataLoadFailed": "No podía cargar opciones de datos personales. Inténtalo de nuevo.",
+        "personalDataEnabledCount": "{enabled} de {total} habilitados",
+        "officialSource": "Sincronización oficial (Beta)",
+        "customSource": "Servidor auto hospedado",
+        "serviceSource": "Elija un servicio de sincronización",
+        "changeConnection": "Servicio de cambio o cuenta",
+        "officialDescription": "Sincronizar las bibliotecas y los datos personales a través de dispositivos con el servicio oficial NoteGen beta.",
+        "officialServiceDetails": "Acerca del servicio beta",
+        "checkServer": "servidor de cheques",
+        "serverCheckPassed": "Servidor disponible",
+        "serverCheckFailed": "El cheque del servidor falló",
+        "serverNotReady": "Servidor no listo",
+        "serverProtocolMismatch": "Protocolo de sincronización incompatible",
+        "serverSetupRequired": "Configuración del servidor requerido",
+        "openAccountPage": "Página de cuenta abierta",
+        "registerInBrowser": "Registrarse",
+        "invitationRegistrationHint": "Abra el enlace de invitación de su administrador en un navegador. Después de registrarse, vuelva a NoteGen para iniciar sesión.",
+        "closedRegistrationHint": "El registro está cerrado. Los usuarios existentes pueden iniciar sesión.",
+        "associatedAccount": "Cuenta conectada {login}",
+        "manageDevices": "Administrar dispositivos",
+        "waitingForBrowser": "Confirme este dispositivo en su navegador",
+        "deviceCode": "Código {code}. Quedan {seconds} segundos.",
+        "reopenBrowser": "Navegador reabierto",
+        "copyDeviceCode": "Copiar el código del dispositivo",
+        "copyRequestId": "Solicitud de copia ID {id}",
+        "copied": "Copiado",
+        "authorizationDenied": "Este dispositivo fue rechazado en el navegador.",
+        "authorizationExpired": "La autorización del dispositivo caducó. Comience una nueva conexión del navegador.",
+        "authorizationInProgress": "Ya está en marcha un intento de inscripción.",
+        "credentialsInvalid": "El nombre de usuario o contraseña es incorrecto.",
+        "totpRequired": "Introduzca el código de seis dígitos de su autenticador.",
+        "officialOriginMismatch": "El servicio oficial de sincronización devolvió una dirección inesperada. La conexión se detuvo.",
+        "browserUnavailable": "Este servidor tiene autorización del navegador apagado. Conéctate con tu nombre de usuario y contraseña.",
+        "dismissExperimentalNotice": "Desestimar el aviso de sincronización experimental",
+        "recentAccounts": "Cuentas usadas recientemente",
+        "initialLibraryTitle": "Espacio de trabajo en la nube para la primera sincronización",
+        "initialLibraryDescription": "Elija un espacio de trabajo en la nube que usted posee para conectar con la carpeta local actual. Su elección tiene efecto después de confirmar la sincronización.",
+        "initialLibraryLocalRoot": "Carpeta local",
+        "initialLibraryAutomatic": "Elija automáticamente",
+        "initialLibraryLoading": "Cargando espacios de trabajo en la nube...",
+        "initialLibraryUnavailable": "Espacio de trabajo seleccionado no disponible",
+        "initialLibraryLoadFailed": "No podía cargar espacios de trabajo en la nube.",
+        "initialLibrarySaveFailed": "No podía guardar la selección del espacio de trabajo. Inténtalo de nuevo.",
+        "initialLibraryRetry": "Recargar espacios de trabajo",
+        "setupDialogTitle": "Terminar la configuración de sincronización",
+        "setupLater": "Configurar más tarde"
       },
       "connectionTab": "Conexión",
       "syncOptionsTab": "Opciones de sincronización",
@@ -2326,7 +2414,11 @@
         "statusConnectedDescription": "La cuenta y el espacio de trabajo del espejo local están listos para sincronizar.",
         "statusDisconnectingTitle": "Desconectar OneDrive",
         "statusDisconnectingDescription": "Eliminar de forma segura las credenciales de Microsoft almacenadas en este dispositivo.",
-        "statusErrorTitle": "La operación OneDrive falló"
+        "statusErrorTitle": "La operación OneDrive falló",
+        "statusSignInRequiredTitle": "Inicie sesión en OneDrive de nuevo",
+        "statusSignInRequiredDescription": "Iniciar sesión con la misma cuenta de Microsoft para reanudar la sincronización de su espacio de trabajo.",
+        "credentialStorageUnavailable": "NoteGen no pudo acceder a las credenciales OneDrive guardadas en este dispositivo. Desbloquea tu dispositivo e intenta de nuevo.",
+        "signInAgain": "Volver a iniciar sesión"
       },
       "iCloud": {
         "title": "iCloud",
@@ -2648,7 +2740,7 @@
         "invalidJsonFile": "Datos remotos “{path}” contiene inválido o truncado JSON. Sincronizado. Reparar el archivo y reingresar; el contenido corrupto no será tratado como datos vacíos.",
         "selfHostedInvalidResponse": "El auto hospedado API devolvió una respuesta vacía o inválida ({path}). Compruebe que el servidor está funcionando y la dirección apunta al servicio API, luego reingrese.",
         "selfHostedAuthenticationRequired": "Su sesión de auto-auspicio ha expirado ({path}). Autorizar nuevamente en entornos auto-anfitrionos, luego volver a entrar.",
-        "selfHostedSecureStorageUnavailable": "No se puede acceder a la tienda credencial del sistema. Se pausa el sincronizado automático. Haga clic en \"Retry\" para autorizar el acceso de nuevo.",
+        "selfHostedSecureStorageUnavailable": "Las credenciales locales de sincronización no están disponibles. Se detiene la sincronización automática. Retrocede la acción actual.",
         "emptyJsonFile": "Datos remotos “{path}” devolvieron contenido vacío. Sincronización parada. Revisar el archivo o la respuesta de red y reingresar.",
         "invalidSchemaFile": "Los datos remotos “{path}” tienen una estructura inválida. Sincronizado. Reparar el archivo y reingresar; los datos locales no serán aclarados.",
         "conditionalUnsupported": "Esta versión de proveedor o archivo no puede soportar escritos condicionales confiables. La operación se detuvo. Elija \"Use remoto\" para leer solamente, o utilizar un proveedor con condiciones de la versión.",
@@ -2741,7 +2833,48 @@
         "nativeBootstrapIncomplete": "{path} objetos de instantánea no se pueden aplicar localmente. La inicialización sigue siendo incompleta y los elementos fallidos serán retrigados.",
         "nativeLocalSnapshotPending": "El servidor aceptó los cambios locales, pero la copia local todavía necesita restauración. Se retirará; conservará las copias de seguridad existentes.",
         "nativeTagIdentityMissing": "Esta etiqueta no tiene identidad de sincronización local. Reiniciar NoteGen para terminar la inicialización de datos locales, luego volver a entrar.",
-        "nativeStorageBudgetExceeded": "El presupuesto de almacenamiento de cuenta o instancia está agotado. Pídale al administrador que lo ajuste o deje claro los datos retenidos antes de volver a iniciar el proceso."
+        "nativeStorageBudgetExceeded": "El presupuesto de almacenamiento de cuenta o instancia está agotado. Pídale al administrador que lo ajuste o deje claro los datos retenidos antes de volver a iniciar el proceso.",
+        "targetAccount": "Cuenta de destino",
+        "targetService": "Servicio de destino",
+        "editSyncScope": "Cambio de alcance de sincronización",
+        "returnToSetup": "Volver a la configuración de sincronización",
+        "returnToConnection": "Ajustes de conexión de verificación",
+        "signInToContinue": "Inicie sesión de nuevo para continuar",
+        "searchDifferences": "Diferencias de búsqueda",
+        "noMatchingDifferences": "No hay diferencias coincidentes",
+        "showMoreDifferences": "Mostrar más diferencias",
+        "differenceSearchCount": "Mostrando {shown} de {matched} partidos ({total} diferencias totales)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "Subir el contenido local y permitir la sincronización",
+            "description": "El servidor no tiene notas u otros contenidos. Confirme para cargar contenido dentro del alcance de sincronización actual."
+          },
+          "download": {
+            "action": "Descargar contenido y habilitar sincronización",
+            "description": "Este dispositivo no tiene notas u otros contenidos. Confirme para sincronizar el contenido del servidor a este dispositivo."
+          },
+          "merge": {
+            "action": "Combina el contenido y habilita la sincronización",
+            "description": "Ambos lados tienen contenido. Sync mantendrá el contenido único a ambos lados y utilizará versiones de sincronización para procesar elementos compartidos y eliminaciones."
+          },
+          "enable": {
+            "action": "Activar sincronización bidireccional",
+            "description": "Ninguna de las partes tiene notas u otro contenido. Nuevo contenido se sincronizará automáticamente, y las preferencias seguirán sus ajustes de sincronización."
+          }
+        },
+        "officialMergeRequired": "NoteGen Oficial Sync utiliza dos vías de fusión. Revise los datos de nuevo y confirme continuar.",
+        "localLibraryFolder": "Carpeta local",
+        "remoteLibrary": "Espacio de trabajo de nube de destino",
+        "newRemoteLibrary": "Crear un espacio de trabajo en la nube después de la confirmación",
+        "initialLibraryInvalid": "El espacio de trabajo en la nube seleccionado ya no está disponible para esta carpeta. Volver a la configuración oficial de Sync, elegir un espacio de trabajo, y escanear de nuevo.",
+        "nativeEpochReviewRequired": "La versión de sincronización del servicio oficial cambió. Sincronización para este espacio de trabajo se detiene. Se conservan los archivos locales y los cambios pendientes. Contacto NoteGen soporte para revisar las opciones de recuperación.",
+        "nativeWorkspaceProfileMismatch": "Esta biblioteca ya está vinculada a otra cuenta de sincronización. Seleccione una biblioteca diferente.",
+        "nativeRateLimited": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
+        "nativeMaintenance": "El servidor está bajo mantenimiento. Sus cambios locales se guardan y pueden sincronizar cuando el servicio regrese.",
+        "nativeAccountQuota": "Su cuenta se ha quedado sin almacenamiento de sincronización. Libera espacio en tu cuenta web, y luego vuelve a intentarlo.",
+        "nativeServerQuota": "El servidor se ha quedado sin almacenamiento de sincronización. Póngase en contacto con su administrador o inténtelo de nuevo más tarde.",
+        "nativeAttachmentTooLarge": "Un accesorio supera el límite de tamaño del archivo del servidor. Reduzca su tamaño, luego intente de nuevo.",
+        "selfHostedSessionRequired": "Inicie sesión en su cuenta de sincronización para continuar."
       }
     },
     "imageHosting": {
@@ -2866,7 +2999,7 @@
         "endpointRequired": "Punto final requerido",
         "endpointAutomaticDesc": "Dejar vacío para usar {endpoint}; introducir un valor anula el punto final generado.",
         "endpointRequiredDetails": {
-          "cloudflare-r2": "Necesario. Uso https://<ACCOUNT_ID>.r2.cloudflarestorage.com.",
+          "cloudflare-r2": "Obligatorio. Usa https://'<ACCOUNT_ID>'.r2.cloudflarestorage.com",
           "minio": "Necesario. Ingrese la dirección y el puerto de MinIO API, como http://127.0.0.1:9000.",
           "custom": "Se requiere. Introduzca la URL completa de la S3-compatible API."
         },
@@ -2924,7 +3057,7 @@
         "title": "HTTP personalizado",
         "description": "Conectar cualquier servicio que proporcione un punto final de carga POST o PUT",
         "url": "Subir URL",
-        "urlDesc": "La URL puede contener ’{filename}’ y ’{originalName}’ marcadores de posición.",
+        "urlDesc": "La URL admite los marcadores '{filename}' y '{originalName}'.",
         "method": "Método de solicitud",
         "fileField": "Campo de archivo",
         "headers": "Solicitud de encabezados",
@@ -3169,7 +3302,7 @@
       "clearFilesConfirm": "Esto elimina permanentemente las imágenes locales, los artículos y los archivos temporales. Esta acción no puede ser deshecha. ¿Continúe?",
       "filesCleared": "Archivos aclarados",
       "dataClearedRestartTitle": "Requerimientos de reinicio",
-      "dataClearedRestartDesc": "Los datos han sido despejados y la aplicación se cerrará ahora. Por favor, comience de nuevo.",
+      "dataClearedRestartDesc": "El próximo lanzamiento limpiará los ajustes y la base de datos y mostrará la guía de arranque.",
       "cancelButton": "Cancelar",
       "confirmClearButton": "Despejado permanentemente",
       "clearButton": "Despejado",
@@ -3181,21 +3314,22 @@
       "importConfigSuccessMobile": "Config descargado con éxito, por favor reinicie la aplicación manualmente",
       "exportConfigSuccess": "Exportación con éxito",
       "importButton": "Importación",
-      "exportButton": "Exportación"
+      "exportButton": "Exportación",
+      "clearDataFailed": "No se puede iniciar la limpieza de datos"
     },
     "localMcp": {
       "title": "Permitir acceso a la IA NoteGen",
-      "desc": "Permitir que otras herramientas locales de IA tengan acceso al espacio de trabajo actual a través de MCP.",
+      "desc": "Permitir que las herramientas de IA tengan acceso al espacio de trabajo actual a través de MCP. El acceso es local por defecto.",
       "serviceTitle": "Servidor NoteGen MCP",
       "running": "Corriendo",
       "stopped": "Detenido",
-      "error": "Error de puerto",
+      "error": "Se desvaneció para empezar",
       "portErrorTitle": "No se puede iniciar el servidor local MCP",
       "permissionDesc": "La IA externa puede administrar cada archivo Markdown en el espacio de trabajo actual ({workspace}) y automáticamente sigue los cambios del espacio de trabajo.",
       "defaultWorkspace": "Espacio de trabajo predeterminado",
       "defaultConnectionName": "NoteGen",
       "portTitle": "Puerto de servicio",
-      "portDesc": "Escucha sólo en este dispositivo y tiene efecto inmediatamente. Los agentes existentes deben actualizar su dirección de conexión.",
+      "portDesc": "Efectúa inmediatamente. Los agentes existentes deben actualizar su dirección de conexión.",
       "save": "Guardar",
       "portInvalid": "El puerto debe ser un entero entre 1024 y 65535",
       "portSaved": "Puerto de servicio actualizado",
@@ -3215,7 +3349,22 @@
       "done": "Hecho",
       "loadFailed": "No se puede cargar la configuración Local MCP",
       "updateFailed": "No podía actualizar el servidor local MCP",
-      "actionFailed": "La acción de conexión falló"
+      "actionFailed": "La acción de conexión falló",
+      "hostTitle": "Escucha.",
+      "hostDesc": "El acceso local utiliza 127.0.0.1. Para otros dispositivos, utilice el LAN IP de esta computadora.",
+      "localOnly": "Este dispositivo solo",
+      "unsavedHost": "Cambios insalvados. La dirección guardada es {host}.",
+      "allIpv4": "Todas las interfaces IPv4 (0.0.0.0)",
+      "customHost": "IP personalizada",
+      "hostInvalid": "Introduzca una dirección válida IPv4 o IPv6",
+      "hostSaved": "Dirección de escucha actualizada",
+      "hostUpdateFailed": "No podía actualizar la dirección de escucha",
+      "confirmTitle": "Permitir el acceso de la red a MCP ?",
+      "confirmDesc": "El servidor escuchará en {host}. 0.0.0.0 y :: abarcan todas las interfaces IPv4 e IPv6, respectivamente. HTTP envía la clave y las notas sin cifrar. Cualquier persona con la clave puede leer, editar y eliminar notas. Usa una red de confianza y vuelve al acceso local antes de cambiar de red.",
+      "enableServer": "Servidor",
+      "exposedTitle": "Acceso a la red",
+      "exposedDesc": "Escuchando en {host}. HTTP envía la clave y las notas sin cifrar. Usa solo redes de confianza.",
+      "wildcardHint": "La configuración copiada utiliza el local URL {endpoint}. En otros dispositivos, sustitúyase la dirección de vuelta con el LAN IP de esta computadora."
     },
     "chat": {
       "title": "Configuración de chat",
@@ -3448,7 +3597,32 @@
       "addModel": "Agregar modelo",
       "newModel": "Nuevo modelo",
       "checkConnection": "Probar conexión",
-      "model": "Modelo"
+      "model": "Modelo",
+      "speech": {
+        "convertRecordingToWav": "Convertir grabaciones en WAV antes de subir",
+        "connected": "El punto final de la transcripción respondió. La muestra silenciosa no mide la precisión.",
+        "auto": "Automático",
+        "playback": "Entrega de discursos",
+        "pcm": "Corriente PCM (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "Carretera de transmisión (stream=true)",
+        "file": "Archivo de audio",
+        "format": "Formato de audio",
+        "formatHint": "Auto prueba 24 kHz mono PCM primero en modo de reproducción automática. Elegir un formato de archivo permite la reproducción por segmento.",
+        "omitVoice": "Omit voz y utilizar el servidor predeterminado",
+        "omitSpeed": "Velocidad de emisión",
+        "inherit": "Usar configuración del discurso",
+        "handshake": "Parámetros de conexión en tiempo real",
+        "intent": "OpenAI (intención)",
+        "model": "Puerta (intent + modelo)",
+        "language": "Lenguaje de transcripción",
+        "languageHint": "Auto-detecto si está vacío, por ejemplo. zh o en",
+        "prompt": "Traducido por:",
+        "temperature": "Temperatura de transcripción de archivos (0–1)",
+        "parameters": "Parámetros de solicitud extra (JSON)",
+        "parametersHint": "Agregue campos específicos para proveedores. Omitir credenciales y campos ya configurados anteriormente.",
+        "invalid": "Introduzca un objeto JSON sin modelo, audio u otros campos reservados."
+      }
     },
     "file": {
       "title": "Ajustes de archivos",
@@ -3759,7 +3933,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "Gestionar etiquetas",
+      "manage": "Editar etiquetas",
       "help": "Seleccione múltiples etiquetas. Uso / para anidar, como Ideas/Music. La etiqueta principal sigue siendo el destino de ahorro; utilice Move Tag para cambiarlo. Los cambios se aplican en guardar.",
       "primary": "Primaria",
       "search": "Buscar o crear etiquetas",
@@ -3904,8 +4078,38 @@
         "moreActions": "Más acciones",
         "tag": "Etiqueta",
         "discardTitle": "¿Discutir cambios sin salvar?",
-        "discardDescription": "Sus cambios no se mantendrán después de salir de esta página.",
-        "discard": "Cambios en la discordia"
+        "discardDescription": "Puedes seguir editando o descartando este borrador.",
+        "discard": "Cambios en la discordia",
+        "bodyTools": "Herramientas de contenido",
+        "copyBody": "Copiar el contenido",
+        "exportBody": "Contenido de exportación",
+        "openOriginalPage": "Abrir página original",
+        "recognizeText": "Texto de reconocimiento",
+        "recognitionChanged": "El registro cambió durante el reconocimiento. Reviselo e inténtelo de nuevo.",
+        "regeneratingDescription": "Descripción regeneradora...",
+        "imageBody": "Texto",
+        "imageView": "Imagen",
+        "imageViewMode": "Vista grabada",
+        "showImageDescription": "Mostrar descripción de la imagen",
+        "hideImageDescription": "Ocultar descripción de la imagen",
+        "editImageConflict": "La imagen ha cambiado. Abra este registro para cargar la última imagen.",
+        "editImageProcessing": "La imagen sigue siendo procesada. Intenta salvar de nuevo en un momento.",
+        "editDescription": "Editar descripción",
+        "descriptionHelp": "La descripción aparece en listas de registros y pestañas.",
+        "descriptionLoadFailed": "No podía cargar la descripción del registro.",
+        "descriptionChanged": "La descripción puede haber cambiado. Abra el editor para cargar la última versión.",
+        "backToTop": "Volver arriba",
+        "classification": "Etiquetas",
+        "copySource": "Copiar ruta",
+        "todoTitle": "Título",
+        "todoNotes": "Notas",
+        "todoNotesPlaceholder": "Añada notas...",
+        "linkUrl": "URL",
+        "readOnly": "Solo lectura",
+        "emptyContent": "No hay contenido",
+        "saveFailed": "No se puede salvar",
+        "retrySave": "Salvar la entrada",
+        "previewImage": "Imagen previa"
       },
       "type": {
         "scan": "Escáneos",
@@ -3986,7 +4190,10 @@
         "cancel": "Cancelar",
         "selectTag": "Seleccione la etiqueta",
         "completed": "Completado",
-        "uncompleted": "No se ha completado"
+        "uncompleted": "Incompleto",
+        "status": "Situación",
+        "markCompleted": "Marcar como completada",
+        "markUncompleted": "Marcar como pendiente"
       },
       "clipboard": {
         "detectedImage": "Imagen de panel de mando detectada",
@@ -4262,11 +4469,10 @@
         "noPrompt": "No se ha fijado ningún aviso.",
         "configureModel": "Modelo de configuración",
         "recentConversations": "Conversaciones recientes",
-        "deleteConversation": "Suprímase la conversación",
         "conversationHistory": "Historia",
         "viewMore": "Ver más",
         "messages": "mensajes",
-        "searchPlaceholder": "Buscar conversaciones...",
+        "searchPlaceholder": "Títulos o mensajes de búsqueda",
         "noMatchingConversations": "No hay conversaciones coincidentes encontradas",
         "noConversationHistory": "No hay historia de conversación todavía",
         "quickPrompts": {
@@ -4377,13 +4583,19 @@
         "unlockContext": "Contexto de bloqueo",
         "removeContext": "Eliminar el contexto",
         "placeholder": {
-          "default": "Escribe un mensaje...",
+          "default": "Haga una pregunta o convierta sus notas en un artículo...",
           "pending": "Escriba un mensaje, luego ajustarlo en la lista pendiente...",
           "approval": "Introduzca instrucciones revisadas para reemplazar la acción pendiente...",
           "noApiKey": "No API Key configurado, no puede usar chat AI...",
           "on": "Recomendaciones de la AI",
           "off": "Sugerencias de inteligencia artificial",
-          "noPrimaryModel": "Ningún modelo primario configurado, no puede usar chat de IA..."
+          "noPrimaryModel": "Ningún modelo primario configurado, no puede usar chat de IA...",
+          "chat": "¿De qué te gustaría charlar?",
+          "write": "¿Qué te gustaría escribir hoy?",
+          "create": "Haga una pregunta, organice sus notas, o escriba un artículo...",
+          "task": "Haga una pregunta o describa una tarea...",
+          "help": "¿Cómo puedo ayudar?",
+          "shortcuts": "Haga una pregunta, escriba @ al contenido de referencia o / para utilizar una habilidad"
         },
         "translate": {
           "tooltip": "Traducir",
@@ -4467,6 +4679,14 @@
           "clipboard": {
             "title": "Monitoreo de tableros",
             "description": "Contenido de portapapeles leído automáticamente"
+          },
+          "autoTitle": {
+            "title": "Generar títulos de chat con AI",
+            "description": "Los nuevos chats hacen una solicitud extra al modelo actual utilizando el primer mensaje de texto. Se excluyen los chats temporales."
+          },
+          "autoLink": {
+            "title": "Contenido abierto de enlace automático",
+            "description": "Incluye la nota actual, registro, lienzo o página web en chat."
           }
         },
         "addAttachment": {
@@ -4751,6 +4971,26 @@
               "install_skill_node_dependencies": {
                 "title": "Instalar paquetes Skill Node.js",
                 "description": "Descargue los paquetes npm listados en el propio entorno de Skill sin ejecutar scripts de instalación de paquete."
+              },
+              "conversation_archive": {
+                "title": "Conversación de archivos",
+                "description": "El asistente moverá este chat a Archivado y guardará todos los mensajes. Cualquier carrera actual continuará, pero las futuras carreras automáticas se detendrán."
+              },
+              "conversation_restore": {
+                "title": "Restaurar la conversación",
+                "description": "El asistente llevará este chat de nuevo a tu lista de chat. Necesitarás reanudar manualmente cualquier tarea vinculada."
+              },
+              "conversation_create": {
+                "title": "Crear una conversación",
+                "description": "El asistente seguirá estas instrucciones en un nuevo chat. Puede rastrear su progreso aquí.",
+                "handoff": "El asistente guardará este mensaje en un nuevo chat sin ejecutarlo.",
+                "conversationTitle": "Título de conversación",
+                "content": "Primer mensaje"
+              },
+              "conversation_rename": {
+                "title": "Renombrar conversación",
+                "description": "La AI actualizará el título de esta conversación.",
+                "id": "Conversación ID"
               }
             },
             "previewBefore": "Antes de los cambios",
@@ -4779,6 +5019,61 @@
             "retry": "Retrocedimiento",
             "submitError": "No se puede presentar, intente de nuevo.",
             "expiredDescription": "Esta interacción ha terminado, inicia una nueva en el chat actual."
+          },
+          "editorProposedDiff": "Ver cambios propuestos",
+          "editorEditSkipped": "Edición no aplicada",
+          "changes": {
+            "diff": "Ver diff",
+            "proposedDiff": "Diff propuesto",
+            "addedCount": "{count} líneas añadidas",
+            "removedCount": "Se eliminaron {count} líneas",
+            "wrap": "Líneas de envolvimiento",
+            "unchanged": "El contenido no cambia.",
+            "diffRegion": "Cambios de archivos, desplazamiento a revisión",
+            "before": "Antes",
+            "after": "Después",
+            "content": "Índice",
+            "showContext": "Mostrar {count} líneas sin cambios",
+            "hideContext": "Contexto de colapso",
+            "addedLine": "Añadido",
+            "removedLine": "Retirado",
+            "contextLine": "Contexto",
+            "hunkCount": "Secciones con cambios: {count}",
+            "hunkPosition": "Cambio {current} de {total}",
+            "previous": "Anterior",
+            "next": "Siguiente",
+            "showMoreChanges": "Mostrar las restantes {count} líneas",
+            "noNewline": "No hay nueva línea al final",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "Cambios de archivos",
+            "fileCount": "Archivos en esta carrera: {count}",
+            "operationCount": "Cambios: {count}, más reciente primero",
+            "applied": "Aplicadas",
+            "not-applied": "Cambios no aplicados",
+            "cancelled": "Cancelado; este cambio no se aplicó",
+            "stale": "El contenido original cambió; esta edición no fue aplicada",
+            "unverified": "El resultado necesita verificación. Comprueba el archivo actual.",
+            "unverifiedShort": "Sin verificar",
+            "actualDiff": "Diferencias de contenido reales",
+            "inlineUnavailable": "La vista previa del editor no está disponible. Revise el diff abajo.",
+            "reverted": "Revertido",
+            "created": "Archivo creado",
+            "deleted": "El archivo eliminado",
+            "updated": "Contenido actualizado",
+            "undo": "Revertir este cambio",
+            "undoLatestFirst": "Revertir los cambios más recientes en este archivo primero.",
+            "undoHistoryUnsaved": "El contenido fue restaurado, pero el registro de revertir no ha sido guardado.",
+            "undoContentUnsaved": "El contenido del editor fue restaurado pero no se ha guardado en el archivo. Guárdalo antes de cerrar.",
+            "undoRefreshIncomplete": "El contenido fue restaurado, pero la interfaz no ha terminado de refrescarse. Reabrir el archivo para verificarlo.",
+            "undoReason": {
+              "changed": "El archivo tiene cambios más recientes, así que nada fue revertido.",
+              "workspace": "Regrese al espacio de trabajo original para revertir este cambio.",
+              "unavailable": "Este cambio no puede ser restaurado ahora mismo.",
+              "failed": "El revertido no terminó. Inténtalo de nuevo más tarde.",
+              "busy": "Espere a que la tarea actual termine antes de revertir."
+            },
+            "stalePreview": "El modo de contenido o editor cambió. Cancela esta propuesta y genera un nuevo diff."
           }
         },
         "fileLink": {
@@ -4883,7 +5178,9 @@
         "loading": "Cargando",
         "stop": "Deja de jugar",
         "copy": "Copiado",
-        "copied": "Copiado"
+        "copied": "Copiado",
+        "speechFallback": "Usando una voz del sistema para esta lectura.",
+        "speechFailed": "Incapaz de leer en voz alta. Compruebe la configuración del discurso o intente de nuevo más tarde."
       },
       "ragSources": {
         "label": "Referencia {sources}",
@@ -4902,7 +5199,9 @@
         "tagLabel": "Etiqueta {id}",
         "skillsUsed": "{count, plural, one {Se usó # habilidad} other {Se usaron # habilidades}}",
         "expandDescription": "Ampliar descripción",
-        "collapseDescription": "Descripción del colapso"
+        "collapseDescription": "Descripción del colapso",
+        "recordUnavailable": "Registro original no disponible en este dispositivo",
+        "sourceUnavailable": "Fuente original no disponible en este dispositivo"
       },
       "preview": {
         "close": "Cerca",
@@ -4952,6 +5251,197 @@
           "UNSUPPORTED_PLATFORM": "Abrir o guardar archivos generados en la aplicación de escritorio.",
           "OPEN_FAILED": "El sistema no puede abrir este archivo. Compruebe que una aplicación compatible está instalada.",
           "SAVE_FAILED": "Incapaz de copiar el archivo a la ubicación seleccionada. Por favor, inténtelo de nuevo."
+        }
+      },
+      "schedule": {
+        "tab": "Tareas",
+        "empty": "Aún no hay tareas.",
+        "emptyHint": "Trate de preguntar en un chat, \"Cada día a las 9 AM, busque noticias de Mito Negro y guarde un resumen como nota.\"",
+        "create": "Crear tarea",
+        "edit": "Editar tarea",
+        "manage": "Gestionar tarea",
+        "running": "En curso",
+        "paused": "En pausa",
+        "ended": "Finalizada",
+        "scheduled": "Activada",
+        "next": "Siguiente carrera {time}",
+        "last": "Última ejecución {time} · {status}",
+        "status": {
+          "completed": "Completada",
+          "empty": "Sin novedades",
+          "failed": "Fallida",
+          "stopped": "Detenida"
+        },
+        "autoPaused": "Pausa después de tres fracasos consecutivos. Compruebe la configuración antes de reanudar.",
+        "run": "Ejecutar ahora",
+        "preview": "Prueba",
+        "pause": "Pausar tarea",
+        "resume": "Reanudar tarea",
+        "skip": "Omitir próxima ejecución",
+        "remove": "Quitar tarea",
+        "confirm": {
+          "run": "Corre “{title}” ahora? Esto utiliza las instrucciones, modelo y permisos guardados y guarda notas configuradas.",
+          "preview": "Prueba las instrucciones guardadas para “{title}”. Esto utiliza el modelo y permisos seleccionados. El resultado se mantiene en el chat sin crear una nota.",
+          "skip": "Saltear la próxima carrera para “{title}”. Si esta es la última carrera, la tarea terminará.",
+          "remove": "¿Quitar la tarea «{title}»? Se conservarán el chat y las notas guardadas."
+        },
+        "done": {
+          "pause": "Se detuvo la tarea",
+          "resume": "Continuación de la labor",
+          "skip": "Se omitió la próxima ejecución",
+          "remove": "Se retira la tarea"
+        },
+        "repeat": "Repito",
+        "frequency": {
+          "once": "Una vez",
+          "interval": "Intervalo por hora",
+          "daily": "Todos los días",
+          "weekdays": "Lun–Vie",
+          "weekly": "Semanal",
+          "monthly": "mensual"
+        },
+        "time": "Hora local",
+        "date": "Fecha de ejecución",
+        "pickTime": "Elija tiempo",
+        "pickDate": "Elige la fecha",
+        "hour": "Hora",
+        "minute": "Minuto",
+        "clearDate": "Fecha clara",
+        "hours": "Horas entre carreras",
+        "everyHours": "{count, plural, one {Cada hora} other {Cada # horas}}",
+        "days": "Días de la semana",
+        "monthDay": "Día del mes",
+        "lastDay": "Último día de cada mes",
+        "monthlyDay": "Mensual el día {day}",
+        "shortMonth": "Meses sin esta fecha serán saltados.",
+        "prompt": "Instrucciones para cada carrera",
+        "example": "Encuentre noticias recientes de Black Myth, resumir cada historia con enlaces de fuente y saltar artículos reportados anteriormente.",
+        "access": "Permisos",
+        "none": "Ninguno",
+        "requireWeb": "Búsqueda web",
+        "requireWebHint": "Permitir que las consultas sean enviadas a un proveedor de búsqueda. Permite la búsqueda web para el modelo seleccionado. Las búsquedas fallidas saltarán la creación de notas.",
+        "readWorkspace": "Leer el espacio de trabajo",
+        "readWorkspaceHint": "Grant solo tiene acceso a notas y registros. El contenido pertinente se enviará al modelo seleccionado.",
+        "saveTo": "Guardar",
+        "chatOnly": "Chat sólo",
+        "rootFolder": "Carpeta de raíz",
+        "noteIn": "Nota · {folder}",
+        "note": "Guardar como nota Markdown",
+        "folder": "Carpeta del espacio de trabajo",
+        "createFolderTitle": "¿Crear la carpeta y habilitar la tarea?",
+        "createFolderDescription": "“{folder}” no existe en este espacio de trabajo. Esto lo creará y cualquier carpeta madre desaparecida.",
+        "createFolderAndSave": "Crear y habilitar",
+        "createFolderFailed": "No podía crear la carpeta. Compruebe el camino y el espacio de trabajo escriba permisos.",
+        "root": "Deja en blanco para root",
+        "fileName": "Nombre del archivo",
+        "insertToken": "Insertar el nombre de archivo variable {token}",
+        "path": "Vista previa {path}. Los nombres duplicados tienen un número.",
+        "template": "Elija una plantilla Markdown (opcional)",
+        "clearTemplate": "Eliminar la plantilla",
+        "templateHint": "La plantilla se enviará al modelo seleccionado como referencia de formato.",
+        "advanced": "Más configuraciones",
+        "optionsHint": "Modelo, alertas y carreras perdidas",
+        "until": "Hasta {date}",
+        "model": "Modelo de chat",
+        "primary": "Use el modelo primario",
+        "notifications": "Notificaciones",
+        "notify": {
+          "new": "Resultados o fracasos",
+          "always": "Cada carrera.",
+          "errors": "Los fracasos sólo",
+          "silent": "Desactivado"
+        },
+        "missedRuns": "Corridas perdidas",
+        "missed": {
+          "once": "Atrapate una vez.",
+          "skip": "Pasar después de 5 minutos",
+          "merge": "Períodos perdidos combinados"
+        },
+        "endDate": "Fecha final, inclusiva (opcional)",
+        "stopWhen": "Parar la condición (opcional)",
+        "stopHint": "Por ejemplo, para cuando la fecha de liberación sea oficial",
+        "runtimeInfo": "Cómo funcionan las tareas",
+        "local": "Las tareas se ejecutan en este dispositivo en el espacio de trabajo actual. Mantener NoteGen abierto y en primer plano en el móvil. Las carreras perdidas siguen tu configuración. Tres fracasos consecutivos detienen la tarea.",
+        "checkEndDate": "La próxima pasada es la fecha final. Cambialo en Más configuraciones.",
+        "noNext": "Elija un tiempo de ejecución futuro",
+        "confirmSave": "Guardar y habilitar",
+        "saved": "Tarea salvada y habilitada",
+        "busy": "Puedes editar la tarea cuando termine esta carrera.",
+        "invalid": "Compruebe las fechas, hora e instrucciones. Las instrucciones pueden contener hasta 32,000 caracteres.",
+        "invalidPath": "Compruebe la carpeta y el nombre de archivo. Utilice sólo las variables mostradas anteriormente.",
+        "invalidFolder": "Elija una carpeta de espacio de trabajo accesible. Evite archivos y enlaces simbólicos.",
+        "invalidTemplate": "Elija un archivo no vacío Markdown en este espacio de trabajo con hasta 16,000 caracteres.",
+        "noModel": "Elija un modelo de chat disponible en la configuración del modelo.",
+        "noWeb": "Activar la búsqueda web para el modelo seleccionado o apagarlo bajo Permisos.",
+        "changed": "El chat o espacio de trabajo ha cambiado. Reabrir los ajustes de tarea.",
+        "actionFailed": "No podía completar la acción. Compruebe la configuración de la tarea e inténtelo de nuevo."
+      },
+      "history": {
+        "viewAll": "Ver todo",
+        "current": "Corriente",
+        "activeCount": "Chats en curso: {count, number}",
+        "unreadCount": "Resultados nuevos: {count, number}",
+        "queued": "{count} reinado",
+        "messageCount": "Mensajes: {count, number}",
+        "actions": "Administrar “{title}”",
+        "rename": "Renombrar conversación",
+        "suggest": "Sugerir título",
+        "suggestHint": "Pida al modelo actual que sugiera un título del primer mensaje de texto. Guardar para aplicarlo.",
+        "suggestFailed": "No podía sugerir un título. Revise su modelo y contenido de chat, o introduzca un título manualmente.",
+        "historyTab": "Chats",
+        "archivedTab": "Archivados",
+        "showChats": "Ver chats ({count})",
+        "showArchive": "Ver los chats archivados ({count})",
+        "archive": "Archivar",
+        "restore": "Restaurar",
+        "undo": "Deshacer",
+        "archived": "Conversación archivada",
+        "archivedNamed": "Archivado “{title}”",
+        "archivedSchedule": "Archivado “{title}” y detuvo su tarea",
+        "restoredSchedule": "Chat restaurado. La tarea vinculada no se reanudará automáticamente. Puedes gestionarla en la parte superior del chat.",
+        "archivedAt": "Archivado {time}",
+        "restoreNamed": "Restaurar “{title}”",
+        "restored": "Restaurado a chats",
+        "deletePermanently": "Eliminar definitivamente",
+        "deleteTitle": "¿Eliminar «{title}» definitivamente?",
+        "deleteDescription": "Se eliminarán para siempre el chat, todos sus mensajes y la tarea vinculada. No se puede deshacer esta acción. Se conservarán las notas guardadas.",
+        "deleted": "Chat eliminado permanentemente",
+        "deleteBusy": "Esta charla todavía está en progreso. Pare la carrera actual o espere a que termine antes de borrar el chat.",
+        "deleteFailed": "No pude borrar el chat. Inténtalo de nuevo.",
+        "noArchive": "No hay conversaciones archivadas",
+        "archiveHint": "Elija Archivo de un menú de chat. Usted puede entonces abrir, restaurar, o eliminarlo permanentemente aquí.",
+        "archiveNotice": "Este chat está archivado. Restaurarla para continuar.",
+        "runSavedTask": "Ejecute las instrucciones arriba",
+        "taskNotStarted": "Las instrucciones aún no han corrido. Abre esta charla para ejecutarlos.",
+        "actionFailed": "No pude actualizar la conversación. Inténtalo de nuevo.",
+        "openFailed": "No podía abrir la conversación. Inténtalo de nuevo.",
+        "openCreated": "Abierto",
+        "previewFailed": "Los mensajes no están disponibles. Aún puedes buscar por título.",
+        "emptyHint": "Los chats guardados aparecen aquí después de enviar su primer mensaje.",
+        "leaveTemporary": "¿Dejar este chat temporal?",
+        "switch": "Cambiar de chat",
+        "groups": {
+          "attention": "Necesita tu entrada",
+          "running": "En curso",
+          "unread": "Nuevos resultados",
+          "pinned": "Fijados",
+          "week": "Últimos 7 días",
+          "earlier": "Anteriormente"
+        },
+        "status": {
+          "idle": "Inactivo",
+          "analyzing_images": "Leer imágenes",
+          "preparing_context": "Preparación",
+          "thinking": "Pensando",
+          "calling_tool": "Uso de herramientas",
+          "waiting_approval": "Necesidades de aprobación",
+          "waiting_answer": "Necesidades de respuesta",
+          "applying_change": "Edición",
+          "recovering": "Recuperando",
+          "steering": "Ajuste",
+          "completed": "Completada",
+          "stopped": "Detenida",
+          "failed": "Fallida"
         }
       }
     },
@@ -5041,7 +5531,12 @@
       "fileType": "Archivo de canvas",
       "defaultTitle": "lienzo importado",
       "success": "Canvas importadas",
-      "error": "Este archivo no puede ser importado"
+      "error": "Este archivo no puede ser importado",
+      "mermaid": {
+        "header": "Comience el diagrama Mermaid con flowchart o graph seguido de una dirección, como flowchart TD.",
+        "syntax": "La línea {line} contiene sintaxis Mermaid no compatible o inválida.",
+        "empty": "El diagrama Mermaid contiene nodos."
+      }
     },
     "untitled": "lienzo sin título",
     "more": "Más acciones",
@@ -5483,7 +5978,7 @@
         "menuLabel": "Mostrar y reordenar",
         "dragHandle": "Arrastre a reorden: {section}",
         "reset": "Restaurar predeterminados",
-        "resetOnboarding": "reiniciar a bordo",
+        "resetOnboarding": "Guía de descanso",
         "sections": {
           "actions": "Medidas rápidas",
           "onboarding": "Comenzar",
@@ -5511,73 +6006,68 @@
         }
       },
       "onboarding": {
-        "title": "A bordo",
-        "subtitle": "Camine por estas tres tareas para aprender el flujo de NoteGen núcleo.",
-        "start": "Comienzo",
-        "viewHint": "Mostrar la pista",
+        "title": "Primeros pasos",
+        "start": "Encontrar el botón de registro",
         "continue": "Continuar",
         "completed": "Hecho",
-        "allDone": "Todas las tareas que se inician están completas, ya has probado el flujo de trabajo del núcleo NoteGen.",
-        "stepLabel": "Tarea ({current}/{total})",
-        "stepCompletedLabel": "Tareas completas ({current}/{total})",
+        "allDone": "Guía completa. Guardaste un registro, organizó una nota, y lo editaste con el Agente.",
         "afterOrganizeDialog": {
-          "title": "Tareas completadas (2/3)",
-          "description": "Usted ha convertido el registro en una nota. ¿Quiere continuar y utilizar el Agente AI para convertir esta nota en una versión bilingüe?",
-          "confirm": "Continuar",
-          "cancel": "Ahora no."
+          "title": "Nota de práctica guardada",
+          "description": "A continuación, utilice el Agente para hacer esta nota bilingüe en chino e inglés.",
+          "confirm": "Probar traducción bilingüe",
+          "cancel": "Continuar más tarde"
         },
         "agentPrompt": {
-          "label": "Muestra Prompt",
-          "use": "Usar este problema",
-          "intro": "Por favor, revise directamente la nota que acabo de organizar en una versión bilingüe china-inglés.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "intro": "Convierte la nota de práctica «{path}» en una nota bilingüe en chino e inglés. Conserva el texto original y añade la traducción correspondiente después de cada párrafo. Edita solo esta nota.",
+          "unavailable": "Reabrir la nota de práctica de la lista de verificación de arranque.",
+          "retry": "El agente no terminó de editar la nota. Puedes enviar la muestra otra vez."
         },
         "steps": {
           "createRecord": {
-            "title": "Crea tu primer disco",
-            "desc": "Guardar un registro de muestras y aprender dónde capturar vidas rápidas."
+            "title": "Guardar un registro de texto",
+            "desc": "Pruebe la muestra o reemplacela con su propio texto.",
+            "shortTitle": "Captura"
           },
           "organizeNote": {
-            "title": "Organizarlo en una nota",
-            "desc": "Convierta ese registro en una nota estructurada."
+            "title": "Convierta el registro en una nota",
+            "desc": "Utilice AI para crear una nota Markdown del registro que acaba de guardar.",
+            "shortTitle": "Organizar"
           },
           "aiPolish": {
-            "title": "Agente de uso para la traducción bilingüe",
-            "desc": "Utilice el Agente AI para convertir la nota que acaba de organizar en una versión bilingüe."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "Tu primer disco se guarda",
-            "desc": "Ahora sabes dónde vive la captura rápida."
-          },
-          "organize-note": {
-            "title": "Tu historial es ahora una nota",
-            "desc": "A continuación, trate de usar AI para revisar la nota."
-          },
-          "ai-polish": {
-            "title": "Usaste el agente en la nota.",
-            "desc": "Has completado el flujo de captura a nota organización al procesamiento asistido por el Agente."
+            "title": "Haga la nota bilingüe",
+            "desc": "Envíe la muestra en chat para que el Agente pueda editar la nota que acaba de crear.",
+            "shortTitle": "Traducir"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "Esta es la entrada de registro rápido",
-            "desc": "Haga clic aquí para abrir la captura de texto. Precargaremos un registro de muestra para que pueda guardarlo inmediatamente."
+            "title": "Captura de texto abierta",
+            "desc": "Haga clic en Texto en la barra de título. Edita la muestra y luego guardala."
           },
           "organize-note": {
-            "title": "Este botón organiza los registros en una nota",
-            "desc": "Úsalo para convertir tu registro capturado en una nota completa Markdown."
+            "title": "Organiza tu disco con AI",
+            "desc": "Haga clic en Organizar Notas en la barra lateral izquierda. El registro que acabas de guardar será seleccionado para ti."
           },
           "ai-polish": {
-            "title": "Use el agente en la nota que acaba de crear aquí",
-            "desc": "Inserte el mensaje de muestra en chat y envíelo. El Agente generará una versión bilingüe basada en la nota actual."
+            "title": "Enviar la muestra en chat",
+            "desc": "La muestra aparece cuando la entrada de chat no tiene borrador, adjuntos o referencias. Revise y haga clic en Enviar."
           }
-        }
+        },
+        "progress": "{completed} de {total} completos",
+        "status": {
+          "current": "Siguiente",
+          "pending": "Pendiente"
+        },
+        "configureModel": "Elija un modelo de chat",
+        "modelRequired": "Elija un modelo de chat para continuar organizando o traduciendo.",
+        "recreateRecord": "Recorda otra vez",
+        "recreateNote": "Organizar de nuevo",
+        "artifactMissing": "Su contenido de práctica no está disponible. Repita este paso para continuar.",
+        "workspaceMismatch": "Su contenido de práctica está en otro espacio de trabajo. Cambia para continuar o empezar de nuevo aquí.",
+        "restartInWorkspace": "Empieza aquí.",
+        "openPracticeFailed": "No podía abrir este paso. Por favor, inténtalo de nuevo.",
+        "dismissHint": "Insinuación de despido",
+        "sampleRecord": "Esta semana quiero discutir ideas antes de que trate de escribirlas.\n\nCuando algo venga a la mente, guardaré una frase y la resolveré más tarde.\n\nEl viernes pasaré diez minutos leyendo a través de los registros de la semana, agrupando ideas relacionadas, y convirtiendo una de ellas en una nota corta."
       }
     },
     "unsupportedFile": {
@@ -5705,11 +6195,23 @@
         "rag": "Índice RAG",
         "sync": "Sincronización de archivos",
         "wikiWorking": "Contenido de la fuente",
-        "wikiIdle": "No hay compilación corriendo",
         "ragWorking": "Actualización del índice",
         "ragIndexed": "Índice disponible",
         "ragIdle": "Aún no hay índice.",
-        "ragIndexedCount": "{count} documentos indexados"
+        "ragIndexedCount": "{count} documentos indexados",
+        "wikiUpdating": "Organización, actualización",
+        "wikiUnorganized": "No organizado aún",
+        "wikiLoading": "Estado de lectura Wiki",
+        "wikiUnknown": "No se dispone de Wiki condiciones",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {Organizado: {count}} other {Organizado}}",
+          "stale": "{kind, select, folder {Actualización pendiente: {count}} other {Actualización pendiente}}",
+          "pending": "{kind, select, folder {Organización pendiente: {count}} other {Organización pendiente}}",
+          "failed": "{kind, select, folder {Error al organizar: {count}} other {Error al organizar}}",
+          "updateFailed": "{kind, select, folder {Error al actualizar: {count}} other {Error al actualizar}}",
+          "unavailable": "{kind, select, folder {Fuente no disponible: {count}} other {Fuente no disponible}}",
+          "archived": "{kind, select, folder {Archivado: {count}} other {Archivado}}"
+        }
       },
       "syncStatus": {
         "loading": "Sincronización",
@@ -5816,7 +6318,11 @@
         "autoCalcEnabled": "Calculo de vectores automáticos habilitado",
         "autoCalcDisabled": "Calculo de vectores automáticos deshabilitado",
         "settingFailed": "Fracasó la configuración",
-        "confirmDeleteVectors": "¿Estás seguro de que quieres eliminar vectores para los archivos {count}?"
+        "confirmDeleteVectors": "¿Estás seguro de que quieres eliminar vectores para los archivos {count}?",
+        "copyPath": "Copiar ruta",
+        "copyRelativePath": "Copia Sendero Relativo",
+        "pathCopied": "Patio copiado",
+        "copyPathFailed": "No se pudo copiar la ruta"
       },
       "folderView": {
         "vectorDbNotEnabled": "Base de datos vectorial no habilitada",
@@ -6148,6 +6654,35 @@
       "builtinDesc": "Reconocimiento gratuito en tiempo real",
       "model": "Reconocimiento del modelo AI",
       "modelDesc": "Requiere el modelo STT, más preciso"
+    },
+    "voiceInput": "Entrada de voz",
+    "partialTranscriptSaved": "La transcripción se detuvo. Revise la transcripción parcial en su borrador antes de enviar.",
+    "voiceGesture": "Pulsa para grabar o mantener la charla",
+    "openingMic": "Micrófono inicial...",
+    "releaseTranscribe": "Liberar para transcribe, deslizarse hacia arriba para cancelar",
+    "releaseCancel": "Suelta para cancelar, retrocede para mantener la grabación",
+    "transcribeAndSend": "Transcribe y envía",
+    "pauseRecording": "Grabación de pausas",
+    "resumeRecording": "Grabación de reanudos",
+    "finishRecording": "Para y transcribe",
+    "readSelection": "Leer la selección en voz alta",
+    "readDocument": "Leer selección o documento completo en voz alta",
+    "nothingToRead": "No hay texto que leer en voz alta",
+    "transcriptionLimit": "Límite NoteGen STT alcanzado. Pruebe de nuevo más tarde o utilice su propio modelo.",
+    "transcriptionTooLarge": "NoteGen STT admite archivos de audio hasta 25 MB.",
+    "playback": {
+      "label": "Grabación de reproducción",
+      "play": "Reproducción de grabación",
+      "pause": "Grabación de pausas",
+      "progress": "Posición de Playback",
+      "elapsed": "{time} transcurridos",
+      "skipBackward": "Atrás {seconds} segundos",
+      "skipForward": "Hacia {seconds} segundos",
+      "options": "Opciones de reproducción, {rate} ×",
+      "currentSpeed": "Velocidad de reproducción, {rate} ×",
+      "loading": "Grabación de carga...",
+      "unavailable": "No podía tocar la grabación.",
+      "retry": "Grabación de carga"
     }
   },
   "quickRecord": {
@@ -6480,7 +7015,7 @@
       "imageUpload": {
         "success": "Subir exitosamente",
         "saveSuccess": "Ahorra éxito",
-        "savePath": "Ahorrado a: {path}",
+        "savePath": "Ruta de guardado: __PATH__",
         "failed": "No se pudo insertar la imagen"
       },
       "fileInsert": {
@@ -6491,6 +7026,26 @@
         "placeholder": "Insértese en la instrucción AI",
         "submit": "Corre"
       }
+    },
+    "diskReload": {
+      "action": "Recarga desde el disco",
+      "changed": "Este archivo cambió en el disco. Sus ediciones deben ser guardadas antes de recargar.",
+      "changedAgain": "El archivo cambió de nuevo. Por favor, confirme la nueva versión.",
+      "copy": "Sus ediciones se guardan en {fileName}.",
+      "empty": "El archivo del disco está vacío. Al volver a cargarlo se borrará el texto visible.",
+      "keep": "Mantenga las ediciones actuales",
+      "reload": "Recarga",
+      "unchanged": "El archivo en el disco no ha cambiado.",
+      "reloaded": "Recargado del disco.",
+      "busy": "Aún está en curso una edición o un ahorro. Su texto no cambia. Inténtalo de nuevo en breve.",
+      "collaborating": "Sync gestiona este documento durante la colaboración en vivo. La recarga del disco no está disponible.",
+      "copyUnavailable": "No pudo verificar la copia guardada de sus ediciones. Recarga cancelada.",
+      "failed": "No podía leer el archivo. Su texto no cambia. Compruebe que el archivo existe y contiene UTF-8 texto."
+    },
+    "externalSave": {
+      "title": "Esta nota cambió en disco",
+      "description": "Sus ediciones fueron guardadas por separado en {fileName}.",
+      "failed": "Incapaz de guardar esta nota. Sus ediciones permanecen abiertas. Compruebe el acceso a la escritura y la reingresación."
     }
   },
   "editorWindow": {
@@ -6647,8 +7202,8 @@
       "sessionExpiredHint": "Se pausa la sincronización automática. Inicie sesión de nuevo para continuar sincronizando los cambios guardados en este dispositivo.",
       "confirmationRequired": "Configuración sincronizada necesita confirmación",
       "confirmationHint": "Confirmar el servidor y la conexión del espacio de trabajo antes de iniciar la sincronización.",
-      "offline": "Esperando al servidor",
-      "offlineHint": "El servidor es temporalmente inalcanzable. Los cambios guardados en este dispositivo continuarán sincronizando cuando la conexión regrese.",
+      "offline": "Dispositivo sin conexión",
+      "offlineHint": "Este dispositivo está fuera de línea. Los cambios guardados se sincronizarán cuando se reconecte.",
       "statusUnavailable": "El estado de Sync no está disponible",
       "statusUnavailableHint": "No podemos confirmar que todos los cambios se han sincronizado. Retrocede o compruebe la conexión en ajustes de sincronización.",
       "attentionRequired": "Algunos elementos de sincronización necesitan atención",
@@ -6667,8 +7222,15 @@
       "signInAgain": "Inicie sesión de nuevo",
       "viewStatus": "Ver estado de sincronización",
       "syncNow": "Sincronización ahora",
-      "preparing": "Preparación de sincronización"
-    }
+      "preparing": "Preparación de sincronización",
+      "serverInstanceChanged": "Caso del servidor cambiado",
+      "serverInstanceChangedHint": "Configuración Open Sync, confirme si el servidor fue restaurado o reemplazado, y luego vuelva a conectarse.",
+      "protocolMismatch": "Protocolo de sincronización incompatible",
+      "protocolMismatchHint": "Actualizar NoteGen o su servidor a una versión compatible, luego ejecutar el cheque de nuevo.",
+      "realtimeFallback": "La dirección de conexión en tiempo real es nula. Sincronización continúa a través de cheques periódicos."
+    },
+    "enableSync": "Configuración de sincronización",
+    "details": "Detalles sincronicos"
   },
   "quickRecordWindow": {
     "loadError": "No se puede cargar la configuración de captura. Por favor vuelva a entrar.",
@@ -6676,25 +7238,35 @@
     "retry": "Retrocedimiento"
   },
   "editorImage": {
-    "changedOnDisk": "La imagen fue actualizada por sincronización u otra operación. Reabrir antes de editar y guardar de nuevo."
+    "changedOnDisk": "La imagen fue actualizada por sincronización u otra operación. Reabrir antes de editar y guardar de nuevo.",
+    "crop": "Recortar",
+    "applyCrop": "Aplicar recorte",
+    "moreTools": "Más herramientas de imagen",
+    "rotate": "Girar",
+    "flipHorizontal": "Flip horizontalmente",
+    "flipVertical": "Flip verticalmente",
+    "reset": "Restablecer",
+    "preview": "Imagen previa",
+    "loadError": "No podía cargar la imagen",
+    "saveError": "No podía salvar la imagen"
   },
   "wiki": {
     "title": "Base de conocimientos",
-    "description": "Organizar material en Markdown archivos con LLM Wiki. Habilitar RAG búsqueda semántica por separado cuando su colección crece.",
+    "description": "Organizar notas en Markdown archivos con LLM Wiki. Habilitar RAG búsqueda semántica por separado cuando su colección crece.",
     "open": "Abrir carpeta Wiki",
     "enabled": "Habilitación LLM Wiki",
     "model": "Modelo de organización",
     "modelDescription": "Utilice el modelo primario por defecto, o elegir un modelo dedicado.",
     "inheritModel": "Utilizar modelo primario",
     "scopeTitle": "Ámbito fuente",
-    "scopeDescription": "Elige material para que AI se organice. Una vez iniciado, el contenido nuevo y las ediciones actualizan automáticamente el Wiki.",
+    "scopeDescription": "Elija notas o carpetas para organizar. Una vez iniciado, las notas nuevas y editadas actualizan el Wiki automáticamente.",
     "scopeKind": "Tipo de fuente",
     "scopeItem": "Elija material",
     "scopeSearch": "Material filtrante",
     "addScope": "Añádase al alcance",
     "removeScope": "Eliminar el alcance",
     "scopeEmpty": "No se ha seleccionado material",
-    "scopeEmptyDescription": "Agregue carpetas, notas, etiquetas de registro o lienzos, y luego comience a organizarse.",
+    "scopeEmptyDescription": "Añadir notas o carpetas, luego empezar a organizar.",
     "start": "Comienzo de organizar",
     "refreshEstimate": "Estimación de gastos",
     "estimate": "{count} fuentes, aproximadamente {tokens} fichas de entrada",
@@ -6758,7 +7330,7 @@
       "WIKI_INVALID_RESPONSE": "El modelo devolvió un formato inválido. Retrocede o elige otro modelo.",
       "WIKI_MODEL_NOT_CONFIGURED": "Configure un modelo primario o de organización primero.",
       "WIKI_OUTPUT_TRUNCATED": "La salida del modelo fue truncada. Reiniciar o ajustar su límite de salida.",
-      "WIKI_EMPTY_SOURCE": "La fuente no contiene ningún texto para organizarse.",
+      "WIKI_EMPTY_SOURCE": "Omitió esta fuente porque no contiene ningún texto.",
       "WIKI_SOURCE_CHANGED": "La fuente cambió y espera la reorganización.",
       "WIKI_SUMMARY_TOO_LARGE": "El resumen fuente es demasiado grande. Ajustar el modelo y la retry.",
       "WIKI_TOPIC_TOO_LARGE": "El tema supera la capacidad del modelo. Ajustar el modelo y reingresar.",
@@ -6767,28 +7339,34 @@
       "WIKI_FILE_EDITED": "Este archivo Wiki fue editado manualmente. La organización automática ha mantenido sus cambios. Para generarlo de nuevo, haga clic con el botón derecho en el archivo Wiki y seleccione Reorganizar. El archivo existente será respaldado primero.",
       "WIKI_FILE_DELETED": "Este archivo Wiki fue borrado, por lo que la organización ha detenido. Seleccione su fuente de nuevo o utilice Reorganizar para generarlo de nuevo.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "El identificador del dispositivo no está disponible. Abra la aplicación e inténtelo de nuevo.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "Los metadatos fuente o los marcadores de sección en este archivo Wiki han cambiado. El archivo original se ha mantenido. Utilice Reorganizar en el menú del archivo para respaldar el contenido actual y generarlo de nuevo."
+      "WIKI_INVALID_MARKDOWN_METADATA": "Los metadatos fuente o los marcadores de sección en este archivo Wiki han cambiado. El archivo original se ha mantenido. Utilice Reorganizar en el menú del archivo para respaldar el contenido actual y generarlo de nuevo.",
+      "WIKI_UNSUPPORTED_SCOPE": "Elija notas o carpetas como Wiki fuentes.",
+      "WIKI_SYNC_INCOMPLETE": "Espere a que la sincronización Wiki termine antes de organizar fuentes.",
+      "WIKI_SYNC_FILE_CONFLICT": "Las copias locales y remotas difieren. Resolver las notas listadas en la sincronización de archivos, luego reingresar.",
+      "WIKI_SYNC_TRANSFER_FAILED": "Algunos archivos Wiki no se pueden sincronizar.",
+      "WIKI_SYNC_ACCESS_REVOKED": "Su cuenta ya no tiene acceso a este espacio de trabajo.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "Los protocolos de sincronización son incompatibles. Compruebe las versiones de NoteGen y el servicio de sincronización."
     },
-    "syncFailed": "Los archivos de Wiki no pueden ser guardados",
-    "retrySync": "Salvamento de la entrada",
+    "syncFailed": "No ha fallado la sincronización Wiki",
+    "retrySync": "Sincronización de reingreso",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "Enfoque por defecto",
     "optionalMode": "Aumento de la capacidad",
     "sharedMode": "Ajustes compartidos",
-    "wikiDescription": "Utilice su modelo de chat para organizar material en Markdown resúmenes y notas tópicas, actualizados como los cambios materiales. No se requiere ningún modelo de embedding.",
+    "wikiDescription": "Utilice su modelo de chat para organizar notas en Markdown resúmenes y notas tópicas que se actualizan con los originales. No se requiere ningún modelo de incrustación.",
     "folderManagementHint": "Abra una carpeta en el árbol de archivos para gestionar la organización Wiki en sus detalles.",
     "wikiAdvanced": "Ajustes y tareas avanzados de Wiki",
     "outputLanguage": "Idioma de Wiki",
     "outputLanguageDescription": "Al iniciar la organización por primera vez se usa el idioma de la interfaz. Cambiarlo reorganiza el material seleccionado.",
     "failedTasks": "{count} tareas falló. Ampliar los ajustes avanzados para ver por qué.",
     "chatSettingsTitle": "Material y chat",
-    "chatSettingsDescription": "Los tipos de fuentes y las exclusiones afectan tanto a la organización Wiki como a la recuperación RAG. El uso automático del material en el chat se controla por separado.",
+    "chatSettingsDescription": "Wiki organización utiliza notas habilitadas y respeta las exclusiones de caminos. RAG puede recuperar notas, registros y lienzos habilitados. El uso automático del material en el chat se controla por separado.",
     "chatAdvanced": "Estrategia de recuperación y exclusiones",
     "topicTask": "Organización temática",
     "sourceTask": "Organización de fuentes",
     "folder": {
       "title": "Wiki espacio de conocimiento",
-      "description": "AI organiza material seleccionado en las notas vinculadas Markdown. Gestiona el alcance fuente en las carpetas originales.",
+      "description": "Examine resúmenes y temas, elija fuentes y siga el progreso de la compilación.",
       "outputLabel": "Conocimientos organizados por las Naciones Unidas",
       "overviewTitle": "Resumen del espacio de Wiki",
       "overviewDescription": "Estos recuentos cubren todo el Wiki. Los resúmenes de fuentes conservan puntos clave, mientras que las notas de temas reúnen los conocimientos de múltiples fuentes. Ambos permanecen archivos ordinarios Markdown.",
@@ -6808,8 +7386,109 @@
       "pendingTasks": "Pendiente y procesamiento",
       "failedTasks": "Tareas fallidas",
       "scopeTitle": "Gestionar fuentes en sus carpetas",
-      "scopeDescription": "Incluya o excluya el material original de Wiki en los detalles de su carpeta. Esta carpeta almacena resultados organizados y nunca se utiliza como fuente de nuevo."
-    }
+      "scopeDescription": "Incluya o excluya el material original de Wiki en los detalles de su carpeta. Esta carpeta almacena resultados organizados y nunca se utiliza como fuente de nuevo.",
+      "maintenanceSettings": "Ajustes de mantenimiento",
+      "graph": {
+        "title": "Grafo de conocimiento",
+        "topics": "Temas",
+        "sources": "Fuentes",
+        "topic": "Tema",
+        "source": "Fuente",
+        "relatedSources": "Fuentes citadas ({count})",
+        "relatedTopics": "Temas relacionados ({count})",
+        "summaryHeading": "Resumen",
+        "summaryLoading": "Carga resumen...",
+        "noSummary": "No hay resumen disponible.",
+        "summaryError": "No podía cargar el resumen.",
+        "expandSummary": "Mostrar resumen completo",
+        "collapseSummary": "Contraer resumen",
+        "noRelatedSources": "Este tema no tiene fuentes citadas.",
+        "noRelatedTopics": "Ningún tema cita esta fuente todavía.",
+        "previousNode": "Volver al nodo anterior",
+        "chooseTopic": "Elija un tema",
+        "selectedTopic": "Tema seleccionado: {title}",
+        "allTopics": "Todos los temas",
+        "searchTopics": "Buscar temas por título o camino",
+        "showMore": "Mostrar más",
+        "noTopicsFound": "No hay temas encontrados",
+        "links": "Conexiones: {count, number}",
+        "openTopic": "Lea el tema",
+        "openSummary": "Leer resumen",
+        "fit": "Mostrar gráfico completo",
+        "fitView": "Ajustar a la vista",
+        "zoomIn": "Zoom en",
+        "zoomOut": "Afuera.",
+        "close": "Cerrar los detalles del nodo",
+        "empty": "Organiza tus fuentes para ver cómo se conectan a temas.",
+        "loading": "Gráfico de conocimiento de carga...",
+        "loadError": "No podía cargar el gráfico.",
+        "retry": "Reintentar"
+      },
+      "sync": {
+        "label": "Estado sincronizado",
+        "local": "Local solamente",
+        "localDescription": "Este Wiki se almacena en el espacio de trabajo local.",
+        "unknown": "No hay estado de sincronización todavía",
+        "idle": "Sincronización inactiva",
+        "manual": "Sincronización manual",
+        "waiting": "Esperando a sincronizar",
+        "syncing": "Sincronizando",
+        "failed": "Sincronización fallida",
+        "synced": "Sincronizado",
+        "lastCheck": "Última comprobación {time}"
+      },
+      "player": {
+        "disabled": "Mantenimiento automático está apagado",
+        "ready": "Listo para empezar",
+        "paused": "Mantenimiento pausado",
+        "idle": "Esperando cambios en la fuente",
+        "completed": "Organización terminada",
+        "needsAttention": "Tareas que requieren atención: {count, number}",
+        "retryResumesQueue": "Reiniciar o reconstruir una tarea reanuda el mantenimiento automático.",
+        "queued": "Esperando a organizarse",
+        "configure": "Configurar mantenimiento",
+        "queue": "Cola",
+        "issues": "Problemas",
+        "clear": "No hay problemas para resolver"
+      },
+      "openIndex": "Índice abierto",
+      "selectSources": "Elija fuentes",
+      "noMatchingSources": "No hay fuentes iguales",
+      "emptySelection": "Aún no hay fuentes elegibles en esta selección.",
+      "files": "Contenido de la carpeta",
+      "backups": "Respaldos",
+      "upFolder": "Carpeta de permisos",
+      "emptyFolder": "Esta carpeta está vacía.",
+      "emptyResults": "Aún no hay elementos que mostrar",
+      "progress": "Fuentes organizadas: {ready, number} · Pendientes: {pending, number} · Errores: {failed, number}",
+      "workingOn": "Trabajando en el {title}",
+      "issues": "Necesita atención",
+      "showMore": "Mostrar más"
+    },
+    "retryAll": "Reintentar todo",
+    "originalEvidence": "Fuente original",
+    "compiledAt": "Wiki actualizado {date}",
+    "sourceUpdatedAt": "Fuente actualizada {date}",
+    "syncProgress": "Comprobado {checked} de {total} archivos",
+    "syncInProgress": "Sincronización Wiki...",
+    "syncWaiting": "Esperando a la sincronización Wiki",
+    "syncMissingPages": "Algunos archivos Wiki faltan o no se pueden leer. Retrocede cuando los archivos están disponibles.",
+    "syncManual": "Las descargas automáticas Wiki están apagadas.",
+    "syncNow": "Sincronizar Wiki",
+    "includeAndOrganize": "Incluir y organizar",
+    "showingLastResult": "La última versión compilada aún está disponible.",
+    "backupAndRebuild": "Retrocede y reorganiza",
+    "folderManagementMobileHint": "En Escribir, abrir una carpeta fuente y pulsar LLM Wiki junto al campo de búsqueda para incluirla y comenzar a organizarse.",
+    "relatedEmpty": "Aún no hay Wiki archivos vinculados a esta fuente.",
+    "relatedPending": "Esta fuente está en la cola. Sus archivos Wiki aparecerán aquí cuando estén listos.",
+    "relatedFailed": "Esta fuente no podría organizarse. Configuración de la Base de Conocimiento Abierto para ver la razón y volver a entrar.",
+    "citation": {
+      "title": "Citación [ {number}]",
+      "excerpts": "Extractos de esta fuente sobre este tema",
+      "unavailable": "No hay extractos de apoyo disponibles.",
+      "openSummary": "Resumen de código abierto"
+    },
+    "waitingForSource": "Esperando a que “{source}” termine de organizarse."
   },
   "common": {
     "noteGenFree": "Gratis",
@@ -6868,5 +7547,129 @@
     "warning": "Advertencia",
     "info": "Información",
     "configureSync": "Configurar sincronización"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "El modelo para esta tarea no está disponible. Editar la tarea de elegir otro modelo.",
+    "webUnavailable": "La búsqueda web está fuera de este modelo. Compruebe la configuración del modelo.",
+    "invalidOutput": "La carpeta o la plantilla no está disponible. Compruebe la configuración de salida de la tarea.",
+    "noSearch": "La búsqueda en la Web no tuvo éxito. No se creó ninguna nota.",
+    "noteFailed": "No pude guardar la nota. El informe sigue en la charla.",
+    "autoPaused": "La tarea se detuvo después de tres fracasos consecutivos.",
+    "scheduled": "Ejecución automática",
+    "preview": "Prueba",
+    "manual": "Ejecución manual",
+    "previewDone": "Vista previa terminada. No se guardó ninguna nota automáticamente.",
+    "goalReached": "Parar la condición.",
+    "completed": "Completada",
+    "empty": "Sin novedades",
+    "running": "En curso",
+    "stopped": "Detenida",
+    "interrupted": "La última carrera fue interrumpida. Elija Correr ahora desde el menú de tareas para probar de nuevo.",
+    "failed": "Error de ejecución",
+    "range": "{first} – {last}",
+    "emptyRuns": "Ejecuciones sin novedades: {count, number}",
+    "openChat": "Ver chat",
+    "openNote": "Abrir nota",
+    "useHistory": "Compruebe la historia del chat más tarde para los resultados de la tarea.",
+    "saved": "Guardado en {path}",
+    "saveAs": "Guardar vista previa a {path}"
+  },
+  "scheduleSettings": {
+    "title": "Valores predeterminados de tareas",
+    "description": "Se aplica a nuevas tareas en este dispositivo. Las tareas existentes mantienen su configuración.",
+    "saveFailed": "No podía guardar los defectos de tarea. Inténtalo de nuevo.",
+    "summary": "Últimos 30 días · Ejecuciones: {runs, number} · Correctas: {successful, number} · Notas creadas: {notes, number}",
+    "tokens": "Tokens registrados: {count, number}",
+    "statsFailed": "Ejecutar estadísticas durante los últimos 30 días no están disponibles."
+  },
+  "initialSetup": {
+    "back": "Atrás",
+    "steps": {
+      "workspace": "Espacio de trabajo",
+      "model": "Modelo AI",
+      "knowledge": "Base de conocimientos",
+      "sync": "Método sincrónico"
+    },
+    "welcome": {
+      "title": "Captura primero, organiza más tarde",
+      "description": "Anota una idea y luego usa IA para convertirla en una nota.",
+      "capture": "Iniciar un registro",
+      "practice": "Pruebe la guía",
+      "continuePractice": "Reanudar la guía",
+      "viewPractice": "Avances",
+      "enterApp": "Abra la aplicación",
+      "enter": "Espacio de trabajo abierto",
+      "close": "Cerrar guía",
+      "preferences": "Ajustes opcionales",
+      "defaultFolder": "Carpeta predeterminada",
+      "noModel": "No se ha seleccionado ningún modelo"
+    },
+    "workspace": {
+      "title": "¿Dónde deberían ir tus notas?",
+      "description": "NoteGen guarda Markdown archivos aquí. Utilice la ubicación predeterminada o abra una carpeta que ya contiene sus notas.",
+      "default": "Utilice el espacio de trabajo predeterminado",
+      "defaultDescription": "Comience a escribir en una carpeta NoteGen se establece para usted.",
+      "custom": "Abrir una carpeta local",
+      "customDescription": "Usa una carpeta y notas que ya tienes.",
+      "location": "Donde se guardan tus notas",
+      "notSelected": "No se ha seleccionado ninguna carpeta",
+      "browse": "Elija la carpeta",
+      "chooseFolder": "Elija una carpeta de espacio de trabajo",
+      "unsupportedDirectory": "Esta carpeta no se puede utilizar directamente. Elija una carpeta local accesible o utilice el espacio de trabajo predeterminado.",
+      "invalidDirectory": "Elige una carpeta válida. No se admiten carpetas de enlace simbólicas.",
+      "failed": "No podía usar este espacio de trabajo. Pruebe de nuevo o elija el espacio de trabajo predeterminado.",
+      "changeFolder": "Cambio",
+      "apply": "Use este espacio de trabajo"
+    },
+    "model": {
+      "title": "Elija un modelo de chat",
+      "description": "Usa este modelo para conversaciones y para convertir tus capturas en notas.",
+      "chatHint": "Elija un modelo AI para empezar a chatear.",
+      "chatAction": "Elija un modelo",
+      "save": "Use este modelo",
+      "choose": "Elija cómo configurar un modelo",
+      "free": "Modelo incorporado NoteGen",
+      "freeDescription": "No se necesita una llave de API. Cuando la asignación diaria se agota, NoteGen cambia a un modelo de retroceso.",
+      "custom": "Conecta tu propio modelo",
+      "customDescription": "Elija un proveedor o conecte un modelo local.",
+      "settingsSavedFocusedHint": "Ajustes del proveedor guardan automáticamente. Elija un modelo de chat, y luego seleccione Utilizar este modelo.",
+      "saveFailed": "No podía guardar la configuración del modelo. Por favor, inténtalo de nuevo."
+    },
+    "knowledge": {
+      "title": "Elija las características de base de conocimientos",
+      "description": "Puedes cambiar estas opciones en cualquier momento en la guía de inicio.",
+      "ragDescription": "Usa un modelo de incrustación para indexar sus fuentes y encontrar material relacionado por significado.",
+      "save": "Guardar configuración",
+      "loadFailed": "No podía cargar la configuración de base de conocimientos.",
+      "saveFailed": "No podía guardar los ajustes de base de conocimientos. Por favor, inténtalo de nuevo.",
+      "retry": "Reintentar",
+      "disabled": "Desactivado"
+    },
+    "sync": {
+      "title": "¿Te gustaría sincronizar?",
+      "description": "Mantenga sus notas en este dispositivo o conecte un servicio para seguir escribiendo en otro.",
+      "remoteTitle": "Sincronización en dispositivos",
+      "remoteDescription": "Utilice almacenamiento en la nube o conectar su propio servicio.",
+      "done": "Listo",
+      "settingsSavedHint": "Configurar la conexión, luego confirmar para habilitar la sincronización.",
+      "loadFailed": "No podía cargar la configuración de sincronización. Por favor vuelva a abrir este paso.",
+      "connectionFailed": "No podía conectarse. Compruebe la dirección, las credenciales y la red.",
+      "activationFailed": "Sincronización todavía no está habilitada. Abra la tarea de sincronización para revisarla.",
+      "selfHostedSetupLaterHint": "Su progreso de configuración de sincronización se salva. Ahora puede introducir NoteGen y continuar desde la configuración de Sync más tarde.",
+      "cloudWorkspaceRequired": "Mover o cambiar el espacio de trabajo actual en la carpeta de nube seleccionada antes de permitir la sincronización.",
+      "taskHint": "Una tarea de sincronización está corriendo o esperando su entrada. Puedes dejar la configuración y volver a su progreso más tarde.",
+      "categories": {
+        "local": {
+          "title": "Mantenga notas en este dispositivo",
+          "description": "Guarda notas en tu espacio de trabajo actual."
+        }
+      },
+      "useLocal": "Cambiar a local sólo"
+    },
+    "reopen": {
+      "title": "Primeros pasos",
+      "description": "Practica la captura y organización de notas, o ajusta tu espacio de trabajo, modelo de chat, base de conocimientos y configuración de sincronización.",
+      "action": "Abrir guía"
+    }
   }
 }

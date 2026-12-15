@@ -1,18 +1,18 @@
 {
   "locale": "zh-TW",
   "sourceRepository": "https://github.com/codexu/note-gen",
-  "sourceCommit": "5fe46234c17ded634e1affedea89f9e26a38c53b",
-  "snapshotDate": "2026-11-03",
-  "baselineAuthority": "messages/zh.json + messages/common/zh.json; English source at the same commit",
-  "sourceMessageCount": 5340,
-  "providedMessageCount": 5338,
+  "sourceCommit": "5247db20023fcdf1237ed26518f84238814fbed0",
+  "snapshotDate": "2026-12-15",
+  "baselineAuthority": "NoteGen 0.41.0 (messages/zh.json + messages/common/zh.json). English at the same tag supplies translation context.",
+  "sourceMessageCount": 6057,
+  "providedMessageCount": 6055,
   "fallbackMessageKeys": [
     "settings.editor.mermaid.templates.er",
     "editor.mermaid.templates.er"
   ],
   "sourceFileSha256": {
-    "messages/en.json": "0c11a0c145d78e74ea387fb5e2ae525d7a3d9cd594d5af248c7b278508f25614",
-    "messages/zh.json": "363b9e7a69e924dce10434b09e9fb25b2a7339fe726b2fc4e48f154611bed2b3",
+    "messages/en.json": "b46b6cbf4070641b642c8f074a57b4ff36e480a3b2c5726d8a608c727c610889",
+    "messages/zh.json": "48f3ed97e2254dcc93668dfb6c70dc401b689aeda48d8a1763abec038b4aef6c",
     "messages/common/en.json": "a8e3c1fe4af635ee2e64ead489e5d0d8c1d8343fa916150eec14f2f4e01ec6da",
     "messages/common/zh.json": "422de62bf9141bf80771127029e164ac5c8f8f17c0c7e38f712bc06878087d55"
   },
@@ -37,76 +37,52 @@
       "__PATH__"
     ]
   },
-  "translationMethod": "Migrated existing built-in translations; missing messages converted from Simplified Chinese with OpenCC s2twp and reviewed for interface wording. On 2026-11-03, authored translations for 172 new UI messages and revised 6 changed messages against the current host source.",
-  "reviewStatus": "Field coverage of the 2026-11-03 translation baseline was checked: no missing UI messages or extra fields; five empty values match the source; two ER code templates inherit host values. The 178 added/revised messages are translated except the preserved LLM Wiki feature name. The NoteGen 0.40.0 prompt correction and current local unsigned verification are recorded below. Manual desktop UI acceptance, signed upgrade verification, and native-language review remain pending.",
-  "verification": {
-    "status": "local-unsigned-passed",
-    "date": "2026-11-27",
-    "hostVersion": "0.40.0",
-    "sdkBuild": "passed",
-    "unsignedArchiveValidation": "passed",
-    "hostManifestAndLanguageResourceValidation": "passed",
-    "icuCatalogRegistrationAndPathInterpolation": "passed",
-    "newPackageRejectedOn": ["0.39.0", "0.39.1", "0.39.2"],
-    "signedHistoricalPackageVerifiedOn": ["0.39.2"],
-    "desktopUiAcceptance": "pending",
-    "signedUpgrade": "pending",
-    "nativeLanguageReview": "pending"
-  },
-  "fallbackReason": "Inherit the two unchanged Mermaid ER code templates from the host. Their literal o{ syntax is not valid ICU and NoteGen 0.39.1 parses both the override and its Chinese baseline; omitting these code examples preserves compatibility without losing translated UI messages.",
+  "translationMethod": "Prior translations retained. New and revised messages use OpenCC s2twp with wording adjustments.",
+  "fallbackReason": "Two Mermaid ER examples inherit the host code because the literal o{ is not ICU syntax.",
   "previousBaseline": {
-    "sourceCommit": "257f20dc6846aef72eb656d7d3c1cb280b0c3a28",
-    "snapshotDate": "2026-11-01",
-    "sourceMessageCount": 5168,
-    "providedMessageCount": 5166,
-    "sourceFileSha256": {
-      "messages/en.json": "57a1b38e67fb9697bf109e31741e266e4881d2fb8665056dc7413e476a817cf2",
-      "messages/zh.json": "8ff08a44b03eab781f6a637f851ed08990891d681622e7cd0fd10dc673aa871f",
-      "messages/common/en.json": "a8e3c1fe4af635ee2e64ead489e5d0d8c1d8343fa916150eec14f2f4e01ec6da",
-      "messages/common/zh.json": "422de62bf9141bf80771127029e164ac5c8f8f17c0c7e38f712bc06878087d55"
-    },
-    "reviewStatus": "Field coverage, ICU syntax/argument signatures, the released NoteGen 0.39.1 language override validator, current development host lifecycle/fallback logic, manifest validation, build and pack passed on 2026-11-01. Two raw ER code templates inherit host values. Desktop UI acceptance and native-language review remain pending.",
-    "verification": {
-      "date": "2026-11-01",
-      "releasedHostVersion": "0.39.1",
-      "releasedHostCommit": "d0c382a5f99ab56e9552a0d97ce8feaefc0fad4f",
-      "providedFields": 5166,
-      "inheritedCodeTemplates": 2,
-      "missingUiMessages": 0,
-      "extra": 0,
-      "icuErrors": 0,
-      "desktopUiAcceptance": "pending",
-      "nativeLanguageReview": "pending"
-    }
+    "sourceCommit": "5fe46234c17ded634e1affedea89f9e26a38c53b",
+    "snapshotDate": "2026-11-03",
+    "sourceMessageCount": 5340,
+    "providedMessageCount": 5338
   },
   "updateSummary": {
-    "addedUiMessages": 172,
-    "revisedUiMessages": 6,
+    "addedUiMessages": 737,
+    "changedSourceMessages": 57,
+    "removedSourceMessages": 20,
     "inheritedCodeTemplates": 2
   },
   "compatibilityUpdate": {
-    "hostVersion": "0.40.0",
-    "hostCommit": "e3e6b53d73f32e96bfe99d9bbbf0205c144d86d0",
+    "minAppVersion": "0.40.0",
     "messageKey": "article.emptyState.onboarding.agentPrompt.intro",
-    "icuArguments": ["path"],
-    "legacyHostPolicy": "Use an existing compatible package on NoteGen 0.39.x."
+    "icuArguments": [
+      "path"
+    ],
+    "literalExamples": [
+      "settings.imageHosting.customHttp.urlDesc",
+      "settings.imageHosting.s3.endpointRequiredDetails.cloudflare-r2"
+    ]
+  },
+  "verification": {
+    "status": "local-unsigned-passed",
+    "hostVersion": "0.41.0",
+    "desktopUiAcceptance": "partial",
+    "nativeLanguageReview": "pending",
+    "signedUpgrade": "pending",
+    "date": "2026-12-15",
+    "hostVersions": [
+      "0.40.0",
+      "0.40.1",
+      "0.41.0"
+    ],
+    "sdkBuild": "passed",
+    "unsignedArchiveValidation": "passed",
+    "fieldCoverage": "passed",
+    "icuCatalogRegistrationAndPathInterpolation": "passed",
+    "desktopLanguageSwitch": "passed on macOS with NoteGen 0.41.0 using the development package"
   },
   "releasePlan": {
-    "hostVersion": "0.40.0",
-    "status": "local-unsigned-verified",
-    "note": "This revision targets NoteGen 0.40.0 and later. The local unsigned package passed compatibility checks. Manual desktop acceptance, signed upgrade verification, and native-language review are pending.",
-    "pluginVersion": "0.1.1"
-  },
-  "coverageReview": {
-    "date": "2026-11-03",
-    "providedFields": 5338,
-    "missingUiMessages": 0,
-    "extra": 0,
-    "sourceEmptyFieldsRetained": 5,
-    "inheritedCodeTemplates": 2,
-    "addedOrRevisedMessagesStillInEnglish": [
-      "wiki.wikiTitle"
-    ],
-    "unchangedEnglishReason": "LLM Wiki is a product/feature name, preserved in all languages."
+    "hostVersion": "0.41.0",
+    "pluginVersion": "0.1.2",
+    "status": "local-unsigned-verified"
   }
 }

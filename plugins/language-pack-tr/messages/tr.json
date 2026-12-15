@@ -7,7 +7,18 @@
     "jump": "{index}’i değiştirmeye git",
     "inserted": "Eklenen eklenmiş eklenmiş eklenmiş eklendi.",
     "removed": "Silindi",
-    "replaced": "Değiştirilmiş"
+    "replaced": "Değiştirilmiş",
+    "attributes": "Attribute değişiklikleri",
+    "before": "Önce",
+    "after": "Sonra",
+    "imageLoading": "Yükleniyor görüntü...",
+    "imageError": "Görüntü mevcut değil. Kaynak yolunu gözden geçirin.",
+    "linkUrl": "Link adresi",
+    "imageSource": "Resim kaynağı",
+    "imageDescription": "Görsel açıklaması",
+    "title": "Başlık:",
+    "reviewing": "Ajan değişikliklerini gözden geçirin. Belge geçici olarak okunur.",
+    "returnToEditing": "İptal ve düzenlemeye geri dön"
   },
   "screenshotPin": {
     "title": "Pinned ekran görüntüsü",
@@ -111,11 +122,11 @@
     "moreRecord": "Daha Fazla Kayıt",
     "open": "Aç",
     "showMain": "Show Main Pencere",
-    "newNote": "Yeni Not",
+    "newNote": "Yeni not",
     "newFolder": "Yeni Kater",
     "settings": "Ayarlar",
     "window": "Pencere Pencere",
-    "pinToggle": "Sabitle veya sabitlemeyi kaldır",
+    "pinToggle": "Sabitle / Sabitlemeyi kaldır",
     "hideWindow": "Tepsiye gizleyin",
     "quit": "Oldukça NoteGen"
   },
@@ -205,7 +216,7 @@
           }
         },
         "language": {
-          "title": "Dil Dili",
+          "title": "Dil",
           "desc": "Uygulamanın görüntü dilini seçin",
           "findInPlugins": "Eklentilerdeki dilinizi bulun"
         },
@@ -924,7 +935,7 @@
           "diagrams": "Diyagramlar",
           "editor": "Editor Editor Editor",
           "journaling": "Gazetecilik",
-          "language": "Dil Dili",
+          "language": "Dil",
           "navigation": "Navigasyon",
           "productivity": "Verimlilik Verimliliği",
           "statistics": "İstatistikler İstatistik"
@@ -1501,7 +1512,7 @@
       "licenseText": "Açık kaynak · GitHub · GPL-3.0",
       "version": "NoteGen v{version}",
       "checkReleases": "Yayın tarihini kontrol edin",
-      "language": "Dil Dili",
+      "language": "Dil",
       "checkUpdate": "Updates için kontrol",
       "checkError": "Güncellemeler için kontrol etmek için başarısız oldu",
       "installError": "Güncellemeyi indirmek veya yüklemek için başarısız oldu",
@@ -1782,10 +1793,10 @@
       "tts": {
         "title": "Metinden konuşmaya (TTS)",
         "desc": "Ayarlama sohbet içeriği için ses oyunu geri vermek için aloud işlevselliğini okuyun.",
-        "modeDesc": "Tarayıcı ve sistem seslerini varsayılan olarak tercih edin ve daha iyi bir deneyim için gerekli olduğunda bir model kullanın.",
+        "modeDesc": "Auto modu ilk önce seçilmiş modeli kullanır ve bir sistem sesine geri döner.",
         "model": {
           "title": "Tts modeli",
-          "desc": "Seçmeli olarak. Otomatik modu geliştirmek veya güç model-sadece modunu güçlendirmek için bir model yapılandırın."
+          "desc": "Kendi yapısal modeliniz varsayılan olarak öncelik alır. Aksi takdirde NoteGen TTS metini konuşma sentezi için buluta gönderir."
         },
         "speed": {
           "title": "Konuşma Puanı",
@@ -1798,24 +1809,32 @@
         "modeDesc": "Varsayılan olarak yerli tarayıcı tanımayı tercih edin ve yerel destek kullanılamadığı bir modele geri dönün.",
         "model": {
           "title": "Stt modeli",
-          "desc": "Seçmeli. Otomatik geri çekilme veya model için bir model yapılandırın."
+          "desc": "yapılandırılmış modeliniz öncelik alır. Aksi takdirde NoteGen STT, transkript için buluta kaydeder."
+        },
+        "dictation": {
+          "title": "Sohbette dikte",
+          "desc": "Gerçek zamanlı modeller ile tanınan Auto akışları ve durmadan sonra diğer kayıtları yazar. Pause algılama cümle başına bir klip yükler, her biri bir istek olarak sayılır. Cancelling, canlı modda zaten gönderilen sesi geri çekemez.",
+          "auto": "Otomatik",
+          "realtime": "OpenAI Realtime",
+          "segmented": "Duraklarda Bölünmesi",
+          "file": "Kayıttan sonra kayıt olduktan sonra kayıt"
         }
       }
     },
     "readAloud": {
       "title": "Oku Aloud",
-      "desc": "Kombine okuma davranışı. Sistem sesleri varsayılan olarak tercih edilir, bir geliştirme olarak model konuşması ile.",
+      "desc": "Bir ses modeli seçin ve oyun gerileme modu seçin.",
       "options": {
         "mode": {
           "title": "Mode Mode",
-          "desc": "Auto modu sistem seslerini tercih eder ve sadece yerel konuşma mevcut olduğunda bir model çalışır.",
+          "desc": "Auto modu ilk önce seçilmiş modeli kullanır ve bir sistem sesine geri döner.",
           "auto": "Auto ( Tavsiye)",
           "local": "Yerel sadece yerel",
           "model": "Model yalnızca sadece Model Modeli"
         },
         "audioModel": {
           "title": "Aloud Modelini Oku",
-          "desc": "Seçmeli olarak. Otomatik modu geliştirmek veya güç model-sadece modunu güçlendirmek için bir model yapılandırın."
+          "desc": "Kendi yapısal modeliniz varsayılan olarak öncelik alır. Aksi takdirde NoteGen TTS metini konuşma sentezi için buluta gönderir."
         },
         "speed": {
           "title": "Hız Hız Hız Hız",
@@ -1895,11 +1914,11 @@
         "description": "Notlar, kayıtlar ve ayarlar bu cihazda kalır. Uzak ayarlar tutulur, böylece herhangi bir zamanda geri dönebilirsiniz."
       },
       "selfHosted": {
-        "title": "Kendi kendine ev sahipliği yaptı",
-        "experimentalWarningTitle": "Kendi barındırılan senkronizasyon deneyseldir",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen eşitleme deneyseldir",
         "experimentalWarningDescription": "Bu özellik bilinmeyen kusurları içerebilir. senkronizasyon sırasında veya uzaktan depolamada verilerin güvenliği şu anda garanti edilemez.",
         "experimentalBackupTitle": "Devam etmeden önce verilerinize geri dönün",
-        "experimentalBackupDescription": "Bu özelliğin izin vermeden önce çalışma alanınızın tam bir yedek oluşturun ve onu kullanırken iyi kopyalar tutar. Önemli veriler için tek yedekleme olarak kendini barındırmış senkronizasyonu kullanmayın.",
+        "experimentalBackupDescription": "İş alanınızın ayrı bir yedekini senkronize etmeden önce yapın ve onu kullanırken kurtarılabilir kopyaları tut.",
         "experimentalAcknowledge": "Riskleri anlıyorum ve devam etmek istiyorum",
         "deploymentGuide": "Sunucu kurulum kılavuzunu görüntüle",
         "transferTarget": "Sahip değerli bir iş alanı seçin",
@@ -1912,7 +1931,6 @@
         "instanceChangeDescription": "{server}’deki örnek kimlik değişti, sadece sunucuyu sıfırlamanızı veya değiştirmenizi onaylamadan sonra devam edin. Başarılı bir işaret-in, eski senkronizasyon bağlayıcılarından sonra, bilgi ve senkronizasyon anahtarları emekli olacaktır. Yerel notlar korunmuştur ve senkronize etmeden önce veri farklılıkları gözden geçirmek zorundasınız.",
         "instanceChangeConfirm": "Onay ve yeniden bağlantı",
         "instanceChangeCancel": "Cancel Cancel Cancel Cancel",
-        "connectedToast": "Yetkili. Verilerinizi senkronize etmeye başlamanızı onaylayın.",
         "connectionFailed": "Bağlantı başarısız oldu",
         "disconnectedToast": "Kendi kendine evlenmiş senkronizasyon",
         "connectionTitle": "Kendi kendine ev sahipliği yapan senkronizasyona bağlanın",
@@ -1923,16 +1941,16 @@
         "insecureDescription": "Bu, yerel olmayan bir HTTP adresidir. Giriş ve senkronizasyon trafiği ağda görülebilir olabilir.",
         "login": "Hesap Hesabı",
         "password": "Şifre şifresi",
-        "totp": "İki faktörlü kod (isteğen)",
+        "totp": "İki faktör kodu",
         "connected": "Bağlantılı",
-        "browserAuthorization": "Tarayıcıda Authorize in browser",
-        "passwordLogin": "Şifre ile oturum açın",
-        "usePassword": "Şifre veya TOTP kullanın",
+        "browserAuthorization": "Tarayıcı ile oturum açın",
+        "passwordLogin": "Oturum aç",
+        "usePassword": "Kullanıcı ve şifre ile oturum açın",
         "disconnectTitle": "Bağlantı sunucusu",
         "disconnectDescription": "Credentials ve çalışma alanı anahtarları güvenli depolamadan kaldırıldı; yerel dosyaları indirilir.",
         "disconnect": "Disconnect bağlantı",
         "reauthenticationTitle": "İzin süresi sona erdi",
-        "reauthenticationDescription": "Tarayıcınızda tekrar bilgi edin. Yerel veriler ve çalışma alanı dernekleri korunacaktır.",
+        "reauthenticationDescription": "Mevcut hesabınıza tekrar oturum açın senkronize etmek için.",
         "personalDataTitle": "Kişisel veriler",
         "personalDataDescription": "Hangi kişisel uzay domaininin senkronize edildiğini seçin. Paths, sırlar, önbellekler, indeksler ve donanım seçenekleri her zaman yerel kalır.",
         "domains": {
@@ -2059,7 +2077,77 @@
           "viewer": "Görüntüleyici",
           "editor": "Editor Editor Editor",
           "manager": "Yönetici Yöneticisi"
-        }
+        },
+        "accountUnavailable": "Hesap detayları kullanılamaz",
+        "currentSyncAccount": "Şu anda {login} ile senkronize etmek",
+        "currentLinkedAccount": "Şu anda bağlantılı hesap · {login}",
+        "pendingAccount": "Bekleyen hesap · {login}",
+        "signInAgain": "Yeniden oturum aç",
+        "reauthenticationAccountHint": "Devam etmek için {login} olarak tekrar oturum açın. Tarayıcı başka bir hesaba imzalanırsa, ilk önce hesapları değiştirin.",
+        "reauthenticationAccountMismatch": "Farklı bir hesaba izin verdin. Burada tarayıcınızda gösterilen hesapa geçiş ve tekrar yetkiye başlayın.",
+        "initializeServer": "Sunucu kurulumunu aç",
+        "serverCheckFailedHint": "Ağunuzu ve sunucu adresinizi kontrol edin, sonra tekrar kontrol edin.",
+        "serverNotReadyHint": "Sunucu erişilebilir ancak henüz senkronize edilemez. Dağıtımı kontrol edin veya yöneticisiyle iletişime geçin, sonra tekrar deneyin.",
+        "serverProtocolMismatchHint": "NoteGen veya sunucunuz uyumlu bir sürüme, sonra tekrar kontrol çalıştırın.",
+        "serviceUnavailableHint": "Sunucu çalıştırdığından emin olun ve bu cihaz ona ulaşabilir, sonra yeniden deneme. Kaydetilen değişiklikler bağlantı geri döndüğünde senkronize edilir.",
+        "editServerAddress": "Sunucu adresini düzenle",
+        "cancelSetup": "Discard, bağlantı bekleyen",
+        "cancelSetupDescription": "Bu, bekleyen kurulumu sona erdirir. Bağlantı hesabınızı ve yerel verileri kullanmaya devam edebilirsiniz.",
+        "cancelSetupConfirm": "Discard kurulumu",
+        "setupCancelledToast": "Pending eşitleme kurulum discarded",
+        "keepConnection": "Bağlantıyı tutun",
+        "initialLibraryChoose": "Bir bulut iş alanı seçin",
+        "initialLibraryRequired": "Devam etmek için bir bulut iş alanı seçin.",
+        "initialLibraryAutomaticExisting": "{name} otomatik olarak kullanın",
+        "initialLibraryAutomaticNew": "Onaylandıktan sonra bir bulut iş alanı oluşturun",
+        "initialLibraryBoundToOtherAccount": "{name} (bu cihazda başka bir eşitleme hesabına bağlandı)",
+        "personalDataLoading": "Kişisel veri seçenekleri Yükleniyor...",
+        "personalDataLoadFailed": "Kişisel veri seçenekleri yükleyemez. Tekrar deneyin.",
+        "personalDataEnabledCount": "{total} {enabled} etkinleştirildi",
+        "officialSource": "Resmi Sen (Beta)",
+        "customSource": "Kendi sunucunuz",
+        "serviceSource": "Bir eşitleme servisi seçin",
+        "changeConnection": "Değişim servisi veya hesabı",
+        "officialDescription": "Resmi NoteGen beta hizmeti ile cihazlardaki afor kütüphaneleri ve kişisel veriler.",
+        "officialServiceDetails": "beta hizmeti hakkında",
+        "checkServer": "Sunucuyu denetle",
+        "serverCheckPassed": "Sunucu kullanılabilir",
+        "serverCheckFailed": "Server check başarısız oldu",
+        "serverNotReady": "Server hazır değil",
+        "serverProtocolMismatch": "Uyumlu eşitleme protokolü",
+        "serverSetupRequired": "Sunucu kurulumu gerekli",
+        "openAccountPage": "Hesap sayfasını aç",
+        "registerInBrowser": "Kaydol",
+        "invitationRegistrationHint": "Bir tarayıcıdaki yöneticinizden gelen davet bağlantısını açın. Kayıttan sonra, NoteGen'ye işaret etmek için geri dönün.",
+        "closedRegistrationHint": "Kayıt kapalıdır. Mevcut kullanıcılar oturum açabilir.",
+        "associatedAccount": "Bağlı hesap {login}",
+        "manageDevices": "Cihazları yönetin",
+        "waitingForBrowser": "Bu cihazı tarayıcınızda Onaylayın",
+        "deviceCode": "Kod {code}. {seconds} saniye kaldı.",
+        "reopenBrowser": "Tarayıcıyı yeniden aç",
+        "copyDeviceCode": "Kopyalama cihazı kodu",
+        "copyRequestId": "ID {id}",
+        "copied": "Kopyalandı",
+        "authorizationDenied": "Bu cihaz tarayıcıda azalmıştı.",
+        "authorizationExpired": "Cihazın izni sona erdi. Yeni bir tarayıcı bağlantısına başlayın.",
+        "authorizationInProgress": "Bir işaret denemesi zaten ilerlemede.",
+        "credentialsInvalid": "Kullanıcı veya şifre yanlış.",
+        "totpRequired": "Gerçekleyicinizden altı dijital kod girin.",
+        "officialOriginMismatch": "Resmi eşitleme servisi beklenmedik bir adrese geri döndü. Bağlantı durduruldu.",
+        "browserUnavailable": "Bu sunucu, tarayıcı iznini kapatmıştır. Kullanıcı ve şifrenizle bağlantı kurun.",
+        "dismissExperimentalNotice": "Deney eşitlemeu izin ver",
+        "recentAccounts": "Son zamanlarda kullanılan hesaplar",
+        "initialLibraryTitle": "İlk eşitleme için Bulut İş Alanı",
+        "initialLibraryDescription": "Mevcut yerel klasörle bağlantı kurmak için sahip olduğunuz bir bulut iş alanı seçin. Seçiminiz senkronize ettikten sonra etki alır.",
+        "initialLibraryLocalRoot": "Yerel klasör",
+        "initialLibraryAutomatic": "Otomatik olarak otomatik olarak seçin",
+        "initialLibraryLoading": "Bulut iş alanları yükleniyor...",
+        "initialLibraryUnavailable": "Seçilmiş çalışma alanı kullanılamaz",
+        "initialLibraryLoadFailed": "Bulut iş alanları yükleyemez.",
+        "initialLibrarySaveFailed": "İş alanı seçiminden tasarruf edemez. Tekrar deneyin.",
+        "initialLibraryRetry": "Çalışma alanlarını yeniden yükle",
+        "setupDialogTitle": "Bit eşitleme kurulumu",
+        "setupLater": "Daha sonra Set up later"
       },
       "connectionTab": "Bağlantı Bağlantısı",
       "syncOptionsTab": "You Options Seçenekleri",
@@ -2326,7 +2414,11 @@
         "statusConnectedDescription": "Hesap ve yerel ayna çalışma alanı senkronize için hazır.",
         "statusDisconnectingTitle": "OneDrive",
         "statusDisconnectingDescription": "Microsoft kimliklerini bu cihazda depolayarak güvenli bir şekilde ortadan kaldırın.",
-        "statusErrorTitle": "OneDrive Operasyon başarısız oldu"
+        "statusErrorTitle": "OneDrive Operasyon başarısız oldu",
+        "statusSignInRequiredTitle": "OneDrive'a tekrar kayıt olun",
+        "statusSignInRequiredDescription": "İş alanınızı senkronize etmek için aynı Microsoft hesabıyla oturum açın.",
+        "credentialStorageUnavailable": "NoteGen, bu cihazda kaydedilen OneDrive kimliklere erişemedi. Cihazınızı açın ve tekrar deneyin.",
+        "signInAgain": "Yeniden oturum aç"
       },
       "iCloud": {
         "title": "WEB",
@@ -2648,7 +2740,7 @@
         "invalidJsonFile": "Uzaktan veriler “{path}” geçersiz veya kodlanmış JSON.You durduruldu. Dosyayı tamir ve yeniden deneme; yozlaşmış içerik boş veri olarak tedavi edilmez.",
         "selfHostedInvalidResponse": "Kendi kendine ev sahipliği API boş veya geçersiz bir yanıt ({path}). sunucunun çalıştırıldığı ve adresin API hizmetine tekrar giriş yaptığını kontrol edin.",
         "selfHostedAuthenticationRequired": "Kendi ev sahipliği seansınız ({path}) Daha sonra kendini barındırmış ayarlarda tekrar yazar.",
-        "selfHostedSecureStorageUnavailable": "Sistem credential store’a erişemez. Otomatik senkronizasyon tekrar erişmek için \"Retry\" tıklayın.",
+        "selfHostedSecureStorageUnavailable": "Yerel senkronize kimlikleri mevcut değildir. Otomatik senkronize edilir. Mevcut eylemi yeniden deneyin.",
         "emptyJsonFile": "Uzaktan veriler “{path}” boş içeriğe geri döndü.You durdu. Dosyayı veya ağ yanıtını ve yeniden denemeyi kontrol edin.",
         "invalidSchemaFile": "Uzaktan veriler “{path}” geçersiz bir yapıya sahiptir.You durduruldu. Dosyayı ve yeniden denemeyi tamir; yerel veriler temizlenmeyecek.",
         "conditionalUnsupported": "Bu sağlayıcı veya dosya versiyonu güvenilir koşullu yazar destekleyemez. Operasyon durduruldu. Sadece okumak için “ uzak kullanın” veya sürüm koşulları ile bir sağlayıcı kullanabilir.",
@@ -2741,7 +2833,48 @@
         "nativeBootstrapIncomplete": "{path} snapshot nesneleri yerel olarak uygulanmadı. Başlangıçlama eksik kalır ve başarısız maddeler yeniden beslenecektir.",
         "nativeLocalSnapshotPending": "Sunucu yerel değişiklikleri kabul etti, ancak yerel kopya hala restorasyona ihtiyaç duyuyor. Yeniden beslenmeli; mevcut yedekleri koruyacaktır.",
         "nativeTagIdentityMissing": "Bu etiket yerel senkronizasyonu bitirmek için NoteGen’i yeniden başlatmıyor, sonra tekrar deneme.",
-        "nativeStorageBudgetExceeded": "Hesap veya örnek depolama bütçesi tükenmiştir. Yöneticiye yeniden denemeden önce verileri ayarlamasını ya da açık tutmasını isteyin."
+        "nativeStorageBudgetExceeded": "Hesap veya örnek depolama bütçesi tükenmiştir. Yöneticiye yeniden denemeden önce verileri ayarlamasını ya da açık tutmasını isteyin.",
+        "targetAccount": "Hedef hesabı",
+        "targetService": "Hedef hizmet",
+        "editSyncScope": "Change eşitleme kapsamı",
+        "returnToSetup": "eşitlemea dön",
+        "returnToConnection": "Kontrollü bağlantı ayarları",
+        "signInToContinue": "Devam etmek için yeniden oturum açın",
+        "searchDifferences": "Arama farklılıkları",
+        "noMatchingDifferences": "Eşleştirme farklılıkları yok",
+        "showMoreDifferences": "Daha fazla farklılık göster",
+        "differenceSearchCount": "{matched} maç {shown} ({total} toplam fark)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "Yerel içerik yükleyin ve eşitleme etkinleştirin",
+            "description": "Sunucunun notları veya diğer içerikleri yoktur. Mevcut eşitleme kapsamı içinde içeriği yüklemeyi onaylayın."
+          },
+          "download": {
+            "action": "İndirin içeriği indirin ve eşitlemeu etkinleştirin",
+            "description": "Bu cihazın notları veya diğer içerikleri yoktur. Sunucunun içeriğini bu cihaza senkronize etmeyi onaylayın."
+          },
+          "merge": {
+            "action": "Merge içeriği ve eşitlemeu etkinleştirin",
+            "description": "İki tarafta da içerik var. Yalnızca tek tarafta bulunan içerikler korunur. Ortak öğeler ve silme işlemleri eşitleme sürümlerine göre işlenir."
+          },
+          "enable": {
+            "action": "İki yönlü eşitlemeyi etkinleştir",
+            "description": "Ne tarafta notlar veya diğer içerik vardır. Yeni içerik otomatik olarak senkronize edilecek ve tercihler eşitleme ayarlarını takip edecektir."
+          }
+        },
+        "officialMergeRequired": "NoteGen Resmi Sen iki yönlü bir birleşme kullanır. Tekrar verileri gözden geçirin ve devam etmeyi onaylayın.",
+        "localLibraryFolder": "Yerel klasör",
+        "remoteLibrary": "Hedef bulut iş alanı",
+        "newRemoteLibrary": "Onaylandıktan sonra bir bulut iş alanı oluşturun",
+        "initialLibraryInvalid": "Seçilen bulut çalışma alanı bu klasör için artık kullanılamıyor. Resmî eşitleme ayarlarına dönün, bir çalışma alanı seçin ve tekrar tarayın.",
+        "nativeEpochReviewRequired": "Resmi hizmetin eşitleme versiyonu değişti. Bu çalışma alanı için senkronize edilir. Yerel dosyalar ve bekleyen değişiklikler korunmuştur. NoteGen kurtarma seçeneklerini gözden geçirmek için destek.",
+        "nativeWorkspaceProfileMismatch": "Bu kütüphane zaten başka bir eşitleme hesabı ile bağlantılıdır. Farklı bir kütüphane seçin.",
+        "nativeRateLimited": "Çok fazla talep. Daha sonra tekrar deneyin.",
+        "nativeMaintenance": "Sunucu bakımdan geçiyor. Yerel değişiklikler kurtarılır ve servis geri döndüğünde senkronize edilebilir.",
+        "nativeAccountQuota": "Hesabınız senkronize eşitleme depolamadan çıktı. Web hesabınızdaki Free up space, sonra tekrar deneyin.",
+        "nativeServerQuota": "Sunucu senkronize eşitleme depolamadan çıktı. Yöneticinize ulaşın veya daha sonra tekrar deneyin.",
+        "nativeAttachmentTooLarge": "Bir ek, sunucunun dosya boyutunu limitini aşıyor. Boyutunu azaltın, sonra tekrar deneyin.",
+        "selfHostedSessionRequired": "Devam etmek için eşitleme hesabınıza oturum açın."
       }
     },
     "imageHosting": {
@@ -2866,7 +2999,7 @@
         "endpointRequired": "Endpoint gerekli",
         "endpointAutomaticDesc": "{endpoint}’i kullanmak için boş bırakın; Oluşturulan son noktaya bir değer girin.",
         "endpointRequiredDetails": {
-          "cloudflare-r2": "Gerekli. https://<ACCOUNT_ID>.r2.cloudflarestorage.com. kullanın",
+          "cloudflare-r2": "Gerekli adres biçimi https://'<ACCOUNT_ID>'.r2.cloudflarestorage.com",
           "minio": "Gerekli. MinIO API adresi ve port’a girin, örneğin http://127.0.0.1:9000.",
           "custom": "Gerekli. S3- uyumlu API’in tam URL’sini girin."
         },
@@ -2924,7 +3057,7 @@
         "title": "Özel HTTP",
         "description": "POST veya PUT yükleme uç noktası sağlayan herhangi bir hizmet",
         "url": "Link URL URL",
-        "urlDesc": "URL ‘{filename}’ ve ’{originalName} yer sahipleri içerebilir.",
+        "urlDesc": "URL, '{filename}' ve '{originalName}' yer tutucularını içerebilir.",
         "method": "İstek Yöntemi",
         "fileField": "Dosya alanı",
         "headers": "İstek Headers",
@@ -3169,7 +3302,7 @@
       "clearFilesConfirm": "Bu kalıcı olarak yerel görüntüleri, makaleleri ve geçici dosyaları silir. Bu eylem geri alınamaz mı?",
       "filesCleared": "Dosyalar temizlendi",
       "dataClearedRestartTitle": "Yeniden başlatma gerekli",
-      "dataClearedRestartDesc": "Veriler temizlendi ve uygulama şimdi yakın olacak. Lütfen tekrar başlayın.",
+      "dataClearedRestartDesc": "Bir sonraki başlangıç ayarları ve veritabanını açıklayacak ve başlangıçlı kılavuzu gösterecektir.",
       "cancelButton": "Cancel Cancel Cancel Cancel",
       "confirmClearButton": "Sürekli olarak temiz kalıcı olarak açık",
       "clearButton": "Clear Clear Clear Clear",
@@ -3181,21 +3314,22 @@
       "importConfigSuccessMobile": "Config başarıyla indirildi, lütfen uygulamayı manuel olarak yeniden başlatın",
       "exportConfigSuccess": "Başarılı İhracat başarılı",
       "importButton": "İthalat",
-      "exportButton": "İhracat İhracatı"
+      "exportButton": "İhracat İhracatı",
+      "clearDataFailed": "Veri temizlemeye başlamayabilir"
     },
     "localMcp": {
       "title": "AI’ya NoteGen erişmesine izin verin",
-      "desc": "Mevcut iş alanına MCP aracılığıyla erişmek için diğer yerel AI araçlarına izin verin.",
+      "desc": "AI araçlarının MCP aracılığıyla mevcut iş alanına erişmesine izin verin. Access is local by default.",
       "serviceTitle": "NoteGen MCP sunucusu",
       "running": "Koşu Koşu Koşu Koşu",
       "stopped": "Durdu",
-      "error": "Port hatası",
+      "error": "Başlamak için başarısız oldu",
       "portErrorTitle": "Yerel MCP Server’a başlamayabilir",
       "permissionDesc": "Dış AI, mevcut çalışma alanında her Markdown dosyasını yönetebilir ({workspace}) ve otomatik olarak iş alanı değişiklikleri takip edebilir.",
       "defaultWorkspace": "Varsayılan çalışma alanı",
       "defaultConnectionName": "NoteGen",
       "portTitle": "Servis limanı",
-      "portDesc": "Sadece bu cihazda dinler ve hemen etki alır. Mevcut ajanlar bağlantı adresini güncellemelidir.",
+      "portDesc": "Hemen etki alın. Mevcut ajanlar bağlantı adresini güncellemelidir.",
       "save": "Save Kaydet",
       "portInvalid": "Liman 1024 ve 65535 arasında tam bir tamsa olmalıdır",
       "portSaved": "Service port güncellendi",
@@ -3215,7 +3349,22 @@
       "done": "Yap",
       "loadFailed": "Yerel MCP ayarlarını yükleyemez",
       "updateFailed": "Yerel MCP Server’ı güncellemeyebilir",
-      "actionFailed": "Bağlantı eylemi başarısız oldu"
+      "actionFailed": "Bağlantı eylemi başarısız oldu",
+      "hostTitle": "Dinle",
+      "hostDesc": "Yerel erişim 127.0.0.1 kullanır. Diğer cihazlar için, bu bilgisayarı LAN IP kullanın.",
+      "localOnly": "Bu cihaz sadece bu cihaz",
+      "unsavedHost": "Yanlış olmayan değişiklikler. Kurtarılan adres {host}'dir.",
+      "allIpv4": "IPv4 arayüzü (0.0.0.0)",
+      "customHost": "Özel IP",
+      "hostInvalid": "Geçerli IPv4 veya IPv6 adresi girin",
+      "hostSaved": "Dinle adresi güncellendi",
+      "hostUpdateFailed": "Dinleme adresini güncelleyemez",
+      "confirmTitle": "ağ MCP'ye erişim sağlar mı?",
+      "confirmDesc": "Sunucu {host} adresinde bağlantı bekleyecek. 0.0.0.0 tüm IPv4, :: ise tüm IPv6 arabirimlerini kapsar. HTTP, anahtarı ve notları şifrelemeden gönderir. Anahtarı olan herkes notları okuyabilir, düzenleyebilir ve silebilir. Güvenilir bir ağ kullanın ve ağ değiştirmeden önce yerel erişime geri dönün.",
+      "enableServer": "Sunucuyu etkinleştir",
+      "exposedTitle": "Ağ erişim etkinleştirdi",
+      "exposedDesc": "{host} adresinde bağlantı bekleniyor. HTTP, anahtarı ve notları şifrelemeden gönderir. Yalnızca güvenilir ağlarda kullanın.",
+      "wildcardHint": "Kopyalanan yapılandırma yerel URL {endpoint} kullanır. Diğer cihazlarda, bu bilgisayarın LAN IP ile geri dönüş adresini değiştirin."
     },
     "chat": {
       "title": "Chat Ayarları",
@@ -3448,7 +3597,32 @@
       "addModel": "Model ekle",
       "newModel": "Yeni Model",
       "checkConnection": "Test Bağlantısı",
-      "model": "Model"
+      "model": "Model",
+      "speech": {
+        "convertRecordingToWav": "Yükleme kayıtları WAV'ye yüklemeden önce",
+        "connected": "Transcription endpoint yanıt verdi. Sessiz örnek doğruluğu ölçmez.",
+        "auto": "Otomatik",
+        "playback": "Konuşma teslimatı",
+        "pcm": "PCM akış (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "Akışkanlık (stream=true)",
+        "file": "Ses dosyası",
+        "format": "Ses formatı",
+        "formatHint": "Auto, 24 kHz mono PCM ilk önce otomatik oyun geri modda çalışır. Bir dosya formatı seçmek segment tarafından oyun geri yükleme sağlar.",
+        "omitVoice": "Ses seçimini atla ve sunucu varsayılanını kullan",
+        "omitSpeed": "Hız ayarını atla",
+        "inherit": "Konuşma ayarlarını kullanın",
+        "handshake": "Gerçek zamanlı bağlantı parametreleri",
+        "intent": "OpenAI (amaç)",
+        "model": "Ağ geçidi (amaç + model)",
+        "language": "Deşifre dili",
+        "languageHint": "Auto-detect if empty, e.g. zh veya en çok",
+        "prompt": "Transcription quick",
+        "temperature": "Dosya transkripsiyon sıcaklığı (0–1)",
+        "parameters": "Ekstra istek parametreleri (JSON)",
+        "parametersHint": "Sağlayıcıya özgü alanları ekleyin. Omit kimlikleri ve alanları zaten yukarıda yapılandırıldı.",
+        "invalid": "Model, ses veya diğer ayırt edici alanlarda JSON nesne girin."
+      }
     },
     "file": {
       "title": "Dosya Ayarları",
@@ -3759,7 +3933,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "Yöneylemleri Yönetin",
+      "manage": "Etiketleri düzenle",
       "help": "Birden fazla etiket seçin. Use / for nesting, such as Fikir/Müzik. birincil etiket kurtarma hedefi kalır; Move Tag’ı değiştirmek için kullanın. Değişiklikleri kurtarmak için geçerlidir.",
       "primary": "İlk önce birincil birincil birincil birincil",
       "search": "Arama veya etiketleri oluşturun",
@@ -3904,8 +4078,38 @@
         "moreActions": "Daha fazla eylem",
         "tag": "Tag Tag",
         "discardTitle": "Kartsız olmayan değişiklikler?",
-        "discardDescription": "Değişiklikleriniz bu sayfadan ayrıldıktan sonra tutulacaktır.",
-        "discard": "Discard değişiklikleri"
+        "discardDescription": "Bu taslak düzenlemeyi veya kartı tutabilirsiniz.",
+        "discard": "Discard değişiklikleri",
+        "bodyTools": "İçerik araçları",
+        "copyBody": "Kopyalama içeriği",
+        "exportBody": "İhracat içeriği",
+        "openOriginalPage": "Özgün sayfayı aç",
+        "recognizeText": "Metni tanı",
+        "recognitionChanged": "Kayıt tanıma sırasında değişti. Tekrar gözden geçirin ve tekrar deneyin.",
+        "regeneratingDescription": "Açıklamayı yeniden tanımlamak...",
+        "imageBody": "Metin",
+        "imageView": "Görsel",
+        "imageViewMode": "Kayıt görünümü",
+        "showImageDescription": "Görsel açıklamasını göster",
+        "hideImageDescription": "Hide image Açıklama",
+        "editImageConflict": "Görüntü değişti. Bu rekoru en son görüntüyü yüklemek için yeniden açın.",
+        "editImageProcessing": "Görüntü hala işleniyor. Bir anda tekrar tasarruf etmeye çalışın.",
+        "editDescription": "Açıklamayı düzenle",
+        "descriptionHelp": "Açıklama rekor listelerde ve sekmelerde görünür.",
+        "descriptionLoadFailed": "Kayıt açıklamasını yükleyemez.",
+        "descriptionChanged": "Açıklama değişmiş olabilir. editörü en son sürümü yüklemek için yeniden açın.",
+        "backToTop": "Başa dön",
+        "classification": "Etiketler",
+        "copySource": "Yolu kopyala",
+        "todoTitle": "Başlık:",
+        "todoNotes": "Notlar",
+        "todoNotesPlaceholder": "Notlar ekleyin...",
+        "linkUrl": "URL",
+        "readOnly": "Salt okunur",
+        "emptyContent": "Hiçbir içerik yok",
+        "saveFailed": "Kurtarılamaz",
+        "retrySave": "Kaydetmeyi yeniden dene",
+        "previewImage": "Görseli önizle"
       },
       "type": {
         "scan": "Scan Scan",
@@ -3914,7 +4118,7 @@
         "text": "Text Text Text",
         "recording": "Kayıt Kaydı",
         "file": "Dosya",
-        "link": "Link Link",
+        "link": "Bağlantı",
         "todo": "Yapılacak",
         "pdf": "PDF",
         "upload": "Upload Record Record Record",
@@ -3986,7 +4190,10 @@
         "cancel": "Cancel Cancel Cancel Cancel",
         "selectTag": "Seçilmiş etiket",
         "completed": "Tamamlandı",
-        "uncompleted": "Tamamlanmamış değil"
+        "uncompleted": "Tamamlanmamış",
+        "status": "Durum",
+        "markCompleted": "Tamamlandı olarak işaretle",
+        "markUncompleted": "Tamamlanmadı olarak işaretle"
       },
       "clipboard": {
         "detectedImage": "Clipboard görüntü tespit edildi",
@@ -4262,11 +4469,10 @@
         "noPrompt": "Hiçbir hızlı set",
         "configureModel": "Yapılandırma modeli",
         "recentConversations": "Son Konuşmalar",
-        "deleteConversation": "Delete",
         "conversationHistory": "Tarih Tarihi",
         "viewMore": "Daha Fazlasını Görüntüle",
         "messages": "Mesaj mesajları",
-        "searchPlaceholder": "Arama konuşmaları...",
+        "searchPlaceholder": "Arama başlıkları veya mesajları",
         "noMatchingConversations": "Tanık konuşmalar bulunamadı",
         "noConversationHistory": "Henüz konuşma tarihi yok",
         "quickPrompts": {
@@ -4377,13 +4583,19 @@
         "unlockContext": "Açık bağlam",
         "removeContext": "Kaldır bağlamı kaldır",
         "placeholder": {
-          "default": "Bir mesaj yazın...",
+          "default": "Bir soru sorun ya da notlarınızı bir makaleye dönüştürmeye sorun...",
           "pending": "Bir mesaj yazın, sonra bekleme listesinde ayarlayın...",
           "approval": "Planlanan eylemi değiştirmek için Tip revize edilmiş talimatlar...",
           "noApiKey": "API Key yapılandırılmış, AI sohbetini kullanamaz ...",
           "on": "AI önerileri üzerinde",
           "off": "AI önerileri kapalı",
-          "noPrimaryModel": "Birincil model yapılandırılamaz, AI sohbetini kullanamaz..."
+          "noPrimaryModel": "Birincil model yapılandırılamaz, AI sohbetini kullanamaz...",
+          "chat": "Ne hakkında sohbet etmek istersiniz?",
+          "write": "Bugün yazmak ister misiniz?",
+          "create": "Bir soru sorun, notlarınızı organize edin veya bir makale yazın...",
+          "task": "Bir soru sor veya bir görevi tarif edin...",
+          "help": "Nasıl yardımcı olabilirim?",
+          "shortcuts": "Bir soru sormak, @ türü bir yetenek kullanmak için içerik veya / 'ü referans etmek"
         },
         "translate": {
           "tooltip": "çeviri çevirisi",
@@ -4467,6 +4679,14 @@
           "clipboard": {
             "title": "Clipboard izleme",
             "description": "Tipik olarak oku panboard content"
+          },
+          "autoTitle": {
+            "title": "AI ile sohbet başlıkları",
+            "description": "Yeni sohbetler, ilk metin mesajı kullanarak mevcut modele ekstra bir istek yapar. Geçici sohbetler dışlanır."
+          },
+          "autoLink": {
+            "title": "Auto-link açık içerik",
+            "description": "Mevcut not, kayıt, tuval veya sohbette web sayfasını ekleyin."
           }
         },
         "addAttachment": {
@@ -4650,7 +4870,7 @@
               "has_scripts": "Scriptler içerir",
               "skipped_symlinks": "Kayaklı sembolik bağlantılar",
               "replaceExisting": "Mevcut Skill Değiştirin",
-              "language": "Dil Dili",
+              "language": "Dil",
               "code": "Tamam kodu",
               "args": "Tartışmalar",
               "packages": "Paketler",
@@ -4751,6 +4971,26 @@
               "install_skill_node_dependencies": {
                 "title": "Yükleme Skill Node.js paketler",
                 "description": "Listelenen npm paketlerini bu Skill’un kendi ortamına paketleme senaryoları olmadan indirin."
+              },
+              "conversation_archive": {
+                "title": "Archive Konuşma Sohbeti",
+                "description": "Asistan bu sohbeti Archived'a taşıyacak ve tüm mesajları koruyacaktır. Herhangi bir mevcut koşu devam edecek, ancak gelecekte otomatik çalışır duraklayacak."
+              },
+              "conversation_restore": {
+                "title": "Konuşma sohbeti geri yükleme",
+                "description": "Asistan bu sohbeti sohbet listesine geri taşıyacaktır. Herhangi bir bağlantılı görevi manuel olarak özgeçmiş etmeniz gerekecek."
+              },
+              "conversation_create": {
+                "title": "Bir konuşma oluşturun",
+                "description": "Asistan bu talimatları yeni bir sohbette takip edecektir. Burada ilerlemesini takip edebilirsiniz.",
+                "handoff": "Asistan bu mesajı, onu çalıştırmadan yeni bir sohbette kurtaracak.",
+                "conversationTitle": "Konuşma başlığı",
+                "content": "İlk mesaj"
+              },
+              "conversation_rename": {
+                "title": "Sohbeti yeniden adlandır",
+                "description": "AI bu konuşmanın başlığını güncelleyecek.",
+                "id": "Konuşma ID"
               }
             },
             "previewBefore": "Değişikliklerden önce değişiklikler",
@@ -4779,6 +5019,61 @@
             "retry": "Yeniden deneme",
             "submitError": "Tekrar göndermeyebilir.",
             "expiredDescription": "Bu etkileşim sona erdi. Mevcut sohbette yeni bir tane başlatın."
+          },
+          "editorProposedDiff": "Önerilen değişiklikleri göster",
+          "editorEditSkipped": "Düzenleme uygulanmadı",
+          "changes": {
+            "diff": "Farkları göster",
+            "proposedDiff": "Önerilen değişiklikler",
+            "addedCount": "{count} satır ekledi",
+            "removedCount": "{count} satır kaldırıldı",
+            "wrap": "Saç hatları",
+            "unchanged": "İçerik değişmemektedir.",
+            "diffRegion": "Dosya değişiklikleri, gözden geçirme",
+            "before": "Önce",
+            "after": "Sonra",
+            "content": "İçerik",
+            "showContext": "{count} değişmemiş çizgi",
+            "hideContext": "Colalt context",
+            "addedLine": "Eklendi",
+            "removedLine": "Kaldırıldı",
+            "contextLine": "Bağlam",
+            "hunkCount": "Diff bölgeleri: {count}",
+            "hunkPosition": "{current} {total}",
+            "previous": "Önceki",
+            "next": "Sonraki",
+            "showMoreChanges": "Kalan {count} çizgiyi göster",
+            "noNewline": "Sonunda yeni bir çizgi yok",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "Dosya değişiklikleri",
+            "fileCount": "Bu vadede dosyalar: {count}",
+            "operationCount": "Değişiklikler: {count}, en yeni ilk",
+            "applied": "Uygulandı",
+            "not-applied": "Uygulanma uygulanmaz",
+            "cancelled": "İptal edildi; bu değişiklik uygulanmadı",
+            "stale": "Orijinal içerik değişti; bu düzenleme uygulanmadı",
+            "unverified": "Sonuç doğrulamaya ihtiyaç duyar. Mevcut dosyayı kontrol edin.",
+            "unverifiedShort": "Doğrulanmadı",
+            "actualDiff": "Gerçek içerik farklılıkları",
+            "inlineUnavailable": "Editör önizlemesi mevcut değildir. Aşağıdaki diff'i gözden geçirin.",
+            "reverted": "Tereddüt Edildi",
+            "created": "Dosya yarattı",
+            "deleted": "Dosya silindi",
+            "updated": "Content güncellendi",
+            "undo": "Bu değişikliği yeniden finanse et",
+            "undoLatestFirst": "İlk önce bu dosyaya yenileyici değişiklikler.",
+            "undoHistoryUnsaved": "İçerik restore edildi, ancak geri dönüşümlü kayıt kurtarılmamıştı.",
+            "undoContentUnsaved": "Editör içeriği restore edildi, ancak dosyaya kaydedilmedi. kapatmadan önce tasarruf edin.",
+            "undoRefreshIncomplete": "İçerik restore edildi, ancak arayüz ferahlatıcı tamamlanmadı. Dosyayı doğrulamak için yeniden açın.",
+            "undoReason": {
+              "changed": "Dosyanın yeni değişiklikler var, bu yüzden hiçbir şey yeniden düşünülmedi.",
+              "workspace": "Bu değişikliği iptal etmek için orijinal çalışma alanına dön.",
+              "unavailable": "Bu değişiklik şu anda restore edilemez.",
+              "failed": "Revert tamamlanmadı. Daha sonra tekrar deneyin.",
+              "busy": "Yeniden denemeden önce bitirmek için mevcut görevi bekleyin."
+            },
+            "stalePreview": "İçerik veya editör modu değişti. Bu teklifi iptal edin ve yeni bir diff yaratır."
           }
         },
         "fileLink": {
@@ -4883,7 +5178,9 @@
         "loading": "Yükleniyor Yükleniyor",
         "stop": "oynamayı bırak",
         "copy": "Kopya kopya",
-        "copied": "Kopyalandı"
+        "copied": "Kopyalandı",
+        "speechFallback": "Bu okuma için bir sistem sesini kullanarak.",
+        "speechFailed": "Aloud'u okumak mümkün değil. Konuşma ayarlarını kontrol edin veya daha sonra tekrar deneyin."
       },
       "ragSources": {
         "label": "Referans {sources}",
@@ -4902,7 +5199,9 @@
         "tagLabel": "{id}",
         "skillsUsed": "{count, plural, other {# beceri kullanıldı}}",
         "expandDescription": "Genişleme",
-        "collapseDescription": "Colalt Açıklama Açıklama"
+        "collapseDescription": "Colalt Açıklama Açıklama",
+        "recordUnavailable": "Orijinal kayıt bu cihazda kullanılamaz",
+        "sourceUnavailable": "Orijinal kaynak bu cihazda kullanılamaz"
       },
       "preview": {
         "close": "Kapat",
@@ -4952,6 +5251,197 @@
           "UNSUPPORTED_PLATFORM": "masaüstü uygulamasında oluşturulan dosyaları açın veya tasarruf edin.",
           "OPEN_FAILED": "Sistem bu dosyayı açamadı. Uyumlu bir uygulamanın kurulduğunu kontrol edin.",
           "SAVE_FAILED": "Dosyayı seçilmiş yere kopyalamak için kullanılamaz. Lütfen tekrar deneyin."
+        }
+      },
+      "schedule": {
+        "tab": "Görevler",
+        "empty": "Henüz görev yok",
+        "emptyHint": "Bir sohbette sormaya çalışın, “Her gün 9 AM, Black Mit haberlerini arayın ve bir not olarak özetleyin.”",
+        "create": "Görev oluştur",
+        "edit": "Görevi düzenle",
+        "manage": "Görevi yönet",
+        "running": "Çalışıyor",
+        "paused": "Duraklatıldı",
+        "ended": "Sona erdi",
+        "scheduled": "Etkin",
+        "next": "Sonraki çalıştırma {time}",
+        "last": "Son çalıştırma {time} · {status}",
+        "status": {
+          "completed": "Tamamlandı",
+          "empty": "Güncelleme yok",
+          "failed": "Başarısız",
+          "stopped": "Durduruldu"
+        },
+        "autoPaused": "Üç ardışık başarısızlıktan sonra kullanılmış. Yeniden yüklemeden önce ayarları kontrol edin.",
+        "run": "Şimdi çalıştır",
+        "preview": "Deneme çalıştırması",
+        "pause": "Görevi duraklat",
+        "resume": "Görevi sürdür",
+        "skip": "Sonraki çalıştırmayı atla",
+        "remove": "Görevi kaldır",
+        "confirm": {
+          "run": "{title}”Şimdi mi? Bu, kurtarılan talimatları, modeli ve izinleri kullanır ve yapılandırılmış olarak notları kurtarır.",
+          "preview": "“{title}” için kaydedilen talimatları test edin. Bu, seçilmiş model ve izinleri kullanır. Sonuç bir not yaratmadan sohbette kalır.",
+          "skip": "“ {title}” için bir sonraki çalıştırın mı? Eğer bu son iş ise, görev sona erecek.",
+          "remove": "“{title}” görevi kaldırılsın mı? Sohbet ve kaydedilen notlar korunacak."
+        },
+        "done": {
+          "pause": "Görev durakladı",
+          "resume": "Görev yeniden başladı",
+          "skip": "Sonraki çalıştırma atlandı",
+          "remove": "Görev kaldırıldı"
+        },
+        "repeat": "Tekrarla",
+        "frequency": {
+          "once": "Bir kez",
+          "interval": "Saat aralığı",
+          "daily": "Günlük",
+          "weekdays": "Pazartesi–Cuma",
+          "weekly": "Haftalık",
+          "monthly": "Aylık"
+        },
+        "time": "Yerel zaman",
+        "date": "Çalıştırma tarihi",
+        "pickTime": "Zaman seçin",
+        "pickDate": "Select date",
+        "hour": "Saat",
+        "minute": "Dakika",
+        "clearDate": "Tarihi temizle",
+        "hours": "Çalışma saatleri arasında saatler",
+        "everyHours": "{count} saatte bir",
+        "days": "Haftalar haftanın",
+        "monthDay": "Ayın Günü",
+        "lastDay": "Her ayın son günü",
+        "monthlyDay": "Her ayın {day}. günü",
+        "shortMonth": "Bu tarih olmadan aylar atılacaktır.",
+        "prompt": "Her biri için talimatlar",
+        "example": "Son Siyah Mit haberini bulun, kaynak bağlantıları ile her hikayeyi özetleyin ve daha önce bildirilen eşyaları atlayın.",
+        "access": "İzinler",
+        "none": "Hiçbir şey yok",
+        "requireWeb": "Web arama",
+        "requireWebHint": "Sorguların arama sağlayıcısına gönderilmesine izin verin. Seçili modelde web aramasını etkinleştirin. Arama başarısız olursa not oluşturulmaz.",
+        "readWorkspace": "Çalışma alanını oku",
+        "readWorkspaceHint": "Grant sadece notlara ve kayıtlarına erişim. İlgili içerik seçilmiş modele gönderilir.",
+        "saveTo": "Kaydetme konumu",
+        "chatOnly": "Sadece Sohbet Sadece Sohbet",
+        "rootFolder": "Kök klasörü",
+        "noteIn": "Not · {folder}",
+        "note": "Markdown notu olarak kaydet",
+        "folder": "Çalışma alanı klasörü",
+        "createFolderTitle": "klasörü oluşturun ve görevi etkinleştirin mi?",
+        "createFolderDescription": "{folder}”Bu çalışma alanında mevcut değildir. Bu onu ve eksik ebeveyn klasörleri yaratacaktır.",
+        "createFolderAndSave": "Oluşturun ve etkinleştirin",
+        "createFolderFailed": "klasörü oluşturamaz. Yol ve çalışma alanı izinleri kontrol edin.",
+        "root": "Kök için boş bırak",
+        "fileName": "Dosya adı",
+        "insertToken": "Dosya adı değişken {token}",
+        "path": "Preview {path}. Açıklamalar bir numara alır.",
+        "template": "Markdown şablon (isteğen) seçin",
+        "clearTemplate": "Kaldır şablon",
+        "templateHint": "Şablon, seçilen modele bir format referans olarak gönderilir.",
+        "advanced": "Daha fazla ayarlar",
+        "optionsHint": "Model, uyarılar ve kaçırılmış koşular",
+        "until": "{date}'ye kadar",
+        "model": "Sohbet modeli",
+        "primary": "birincil model kullanın",
+        "notifications": "Bildirimler",
+        "notify": {
+          "new": "Sonuçlar veya başarısızlıklar",
+          "always": "Her çalıştırmada",
+          "errors": "Başarısızlık sadece Başarısızlık",
+          "silent": "Kapalı"
+        },
+        "missedRuns": "Missed çalışır",
+        "missed": {
+          "once": "Bir kez telafi et",
+          "skip": "5 dakika sonra atla",
+          "merge": "Bölünmüş dönemler"
+        },
+        "endDate": "Son tarih, kapsayıcı (isteğen)",
+        "stopWhen": "Acil durumu durdurun (isteğen)",
+        "stopHint": "Örneğin, çıkış tarihi resmen açıklandığında dur",
+        "runtimeInfo": "Nasıl görevler nasıl çalışır?",
+        "local": "Görevler mevcut iş alanında bu cihazda çalışır. NoteGen açık tutun ve foreground on mobile. Bayaned ayarlarınızı takip eder. Üç ardışık başarısızlık görevi durdurur.",
+        "checkEndDate": "Sonraki çalıştırma bitiş tarihini aşıyor. Diğer ayarlar bölümünden değiştirin.",
+        "noNext": "Bir gelecek koşu zamanı seçin",
+        "confirmSave": "Kaydet ve etkinleştirin",
+        "saved": "Görev kurtarıldı ve etkinleştirdi",
+        "busy": "Bu iş bittiği zaman görevi düzenleyebilirsiniz.",
+        "invalid": "Tarihleri, zamanı ve talimatları kontrol edin. Talimatlar 32,000 karaktere kadar içerebilir.",
+        "invalidPath": "klasörü ve dosya adını kontrol edin. Yukarıdaki sadece gösterilen değişkenler kullanın.",
+        "invalidFolder": "erişilebilir bir çalışma alanı klasörü seçin. dosyaları ve sembolik bağlantıları kaçının.",
+        "invalidTemplate": "16,000 karaktere kadar bu çalışma alanında boş olmayan Markdown dosya seçin.",
+        "noModel": "Model ayarlarında mevcut bir sohbet modelini seçin.",
+        "noWeb": "Seçilmiş model için enable web arama veya izinler altında kapatılabilir.",
+        "changed": "Sohbet veya çalışma alanı değişti. Görev ayarlarını yeniden açın.",
+        "actionFailed": "Eylemi tamamlayamayabilir. Görev ayarlarını kontrol edin ve tekrar deneyin."
+      },
+      "history": {
+        "viewAll": "Tüm manzarayı görüntüle",
+        "current": "Geçerli",
+        "activeCount": "Devam eden sohbetler: {count, number}",
+        "unreadCount": "Yeni sonuçlar: {count, number}",
+        "queued": "{count} kuyruk",
+        "messageCount": "Mesajlar: {count, number}",
+        "actions": "“{title}” sohbetini yönet",
+        "rename": "Sohbeti yeniden adlandır",
+        "suggest": "Öneri Adı",
+        "suggestHint": "Mevcut modele ilk metin mesajından bir başlık önermesini sorun. Bunu uygulamak için tasarruf edin.",
+        "suggestFailed": "Bir başlık önerebilir. Modelinizi kontrol edin ve sohbet içeriğinizi kontrol edin veya bir başlık manuel olarak girin.",
+        "historyTab": "Sohbetler",
+        "archivedTab": "Arşivlenenler",
+        "showChats": "Sohbetleri Görüntüle ({count})",
+        "showArchive": "Arşivlenen sohbetleri görüntüle ({count})",
+        "archive": "Arşivle",
+        "restore": "Geri yükle",
+        "undo": "Geri al",
+        "archived": "Sohbet arşivlendi",
+        "archivedNamed": "“{title}” arşivlendi",
+        "archivedSchedule": "“{title}” arşivlendi ve bağlı görev duraklatıldı",
+        "restoredSchedule": "Sohbet geri yüklendi. Bağlı görev otomatik olarak devam etmez. Görevi sohbetin üst kısmından yönetebilirsiniz.",
+        "archivedAt": "Arşivlenme zamanı {time}",
+        "restoreNamed": "“{title}” sohbetini geri yükle",
+        "restored": "sohbetlere geri yükleme",
+        "deletePermanently": "Kalıcı olarak sil",
+        "deleteTitle": "“{title}” kalıcı olarak silinsin mi?",
+        "deleteDescription": "Sohbet, tüm mesajlar ve bağlı görev kalıcı olarak silinecek. Bu işlem geri alınamaz. Kaydedilen notlar korunacak.",
+        "deleted": "Sohbet kalıcı olarak silindi",
+        "deleteBusy": "Bu sohbet hala devam ediyor. Mevcut koşmayı durdurun veya sohbetten önce bitirmek için bekleyin.",
+        "deleteFailed": "Sohbeti silemezdi. Tekrar deneyin.",
+        "noArchive": "Hiçbir arşivli konuşma",
+        "archiveHint": "Bir sohbet menüsünden Archive seçin. Daha sonra açık, restore edebilir veya burada kalıcı olarak silebilirsiniz.",
+        "archiveNotice": "Bu sohbet arşivlendi. Devam etmek için geri yükleme.",
+        "runSavedTask": "Yukarıdaki talimatları çalıştırın",
+        "taskNotStarted": "Talimatlar henüz koşmadı. Onları çalıştırmak için bu sohbet açın.",
+        "actionFailed": "Konuşmayı güncelleyemezdi. Tekrar deneyin.",
+        "openFailed": "Konuşmayı açamaz. Tekrar deneyin.",
+        "openCreated": "Aç",
+        "previewFailed": "Mesajlar mevcut değildir. Hala başlık tarafından arama yapabilirsiniz.",
+        "emptyHint": "Kurtarılan sohbetler ilk mesajınızı gönderdikten sonra burada görünür.",
+        "leaveTemporary": "Bu geçici sohbeti bırakın?",
+        "switch": "Anahtar sohbetleri",
+        "groups": {
+          "attention": "Girişinize ihtiyacınız var",
+          "running": "Çalışıyor",
+          "unread": "Yeni sonuçlar",
+          "pinned": "Sabitlenenler",
+          "week": "Son 7 gün",
+          "earlier": "Daha önce daha erken daha erken daha önceki daha erken"
+        },
+        "status": {
+          "idle": "Boşta",
+          "analyzing_images": "Okuma görüntüleri",
+          "preparing_context": "Hazırlanma Hazırlanması",
+          "thinking": "Düşünüyor",
+          "calling_tool": "araçları kullanarak araçları kullanmak",
+          "waiting_approval": "Onaya ihtiyaç var",
+          "waiting_answer": "Bir cevapa ihtiyaç var",
+          "applying_change": "Düzenleniyor",
+          "recovering": "Yeniden Keşfetmek",
+          "steering": "Adapting",
+          "completed": "Tamamlandı",
+          "stopped": "Durduruldu",
+          "failed": "Başarısız"
         }
       }
     },
@@ -5041,7 +5531,12 @@
       "fileType": "Canon dosya",
       "defaultTitle": "İthalatlanmış tuval",
       "success": "Blood ithal edildi",
-      "error": "Bu dosya ithal edilemez"
+      "error": "Bu dosya ithal edilemez",
+      "mermaid": {
+        "header": "Mermaid diyagramı flowchart veya graph ile başlayın, flowchart TD gibi bir yön.",
+        "syntax": "Line {line} desteklenmez veya Mermaid sözcülüğü içerir.",
+        "empty": "Mermaid diyagramı düğümleri içeriyor."
+      }
     },
     "untitled": "Untitled tuval",
     "more": "Daha fazla eylem",
@@ -5389,8 +5884,8 @@
     "view": "View View View",
     "logout": "Oturumu kapat",
     "setting": "Ayarlar",
-    "files": "Notlar Notlar Notlar",
-    "outline": "Özet",
+    "files": "Notlar",
+    "outline": "Belge ana hatları",
     "showLeftSidebar": "Sol kenar çubuğunu göster",
     "hideLeftSidebar": "Sol kenar çubuğunu gizleyin",
     "showCenterPanel": "Show editörü",
@@ -5483,7 +5978,7 @@
         "menuLabel": "Gösteri ve yeniden sipariş",
         "dragHandle": "Yeniden sipariş etmeye git: {section}",
         "reset": "Geri yükleme varsayılanleri geri yükleme",
-        "resetOnboarding": "Gemiye yeniden başlayın",
+        "resetOnboarding": "Yeniden başlatma kılavuzu",
         "sections": {
           "actions": "Hızlı eylemler",
           "onboarding": "Başlanmaya başladı",
@@ -5511,73 +6006,68 @@
         }
       },
       "onboarding": {
-        "title": "Gemide",
-        "subtitle": "Bu üç görevden sonra temel NoteGen akışını öğrenmek için yürüyün.",
-        "start": "Başlat",
-        "viewHint": "Show ipucu",
+        "title": "Başlangıç",
+        "start": "Kayıt butonunu bulun",
         "continue": "Devam etmeye devam et",
         "completed": "Yap",
-        "allDone": "Tüm başlayan görevler tamamlandı. Zaten NoteGen iş akışını denediniz.",
-        "stepLabel": "Görev ({current}/{total})",
-        "stepCompletedLabel": "Tamamlanan Görev ({current}/{total})",
+        "allDone": "Kılavuz tam olarak. Bir rekor kurtardınız, bir not düzenlediniz ve bunu Ajan ile düzenlediniz.",
         "afterOrganizeDialog": {
-          "title": "Tamamlanan Görev (2/3)",
-          "description": "Kayıtları bir nota dönüştürdüniz. AI Agent’ı bu notu yanlış bir sürüme dönüştürmek için sürdürmek ve kullanmak ister misiniz?",
-          "confirm": "Devam etmeye devam et",
-          "cancel": "Şimdi Değil"
+          "title": "Uygulama notu kurtarıldı",
+          "description": "Ardından, Agent'ı Çin ve İngilizce'de bu notu iki katına çıkarmak için kullanın.",
+          "confirm": "İki dilli çeviriyi dene",
+          "cancel": "Daha sonra devam et"
         },
         "agentPrompt": {
-          "label": "Örnek Prompt",
-          "use": "Bu Prompt kullanın",
-          "intro": "Lütfen sadece bir bilingual Çince-İngilizce versiyonuna yaptığım notu doğrudan gözden geçirin.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "intro": "“{path}” alıştırma notunu Çince ve İngilizce olarak iki dilli hâle getir. Özgün metni koru ve her paragrafın sonuna ilgili çeviriyi ekle. Yalnızca bu notu düzenle.",
+          "unavailable": "Uygulama notunu başlangıçlı kontrol listesini yeniden açın.",
+          "retry": "Ajan notu düzenlemeyi bitirmedi. Tekrar örnek gönderebilirsiniz."
         },
         "steps": {
           "createRecord": {
-            "title": "İlk kaydınızı oluşturun",
-            "desc": "Örnek bir kayıt kaydedin ve hızlı yakalamanın nerede yaşadığını öğrenin."
+            "title": "Metin kaydı oluştur",
+            "desc": "Örnek deneyin veya kendi metininizle değiştirin.",
+            "shortTitle": "Kaydet"
           },
           "organizeNote": {
-            "title": "Bunu bir nota içine organize edin",
-            "desc": "Bu kaydı yapısal bir nota dönüştürün."
+            "title": "Kaydı bir nota girin",
+            "desc": "Sadece kurtardığınız kayıttan Markdown not oluşturmak için AI kullanın.",
+            "shortTitle": "Düzenle"
           },
           "aiPolish": {
-            "title": "Eş zamanlı çeviri için Agent kullanın",
-            "desc": "AI Agent’ı sadece bir bilingual versiyonuna organize ettiğiniz notu dönüştürmek için kullanın."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "İlk kaydınız kurtarıldı",
-            "desc": "Şimdi hızlı yakalamanın nerede yaşadığını biliyorsunuz."
-          },
-          "organize-note": {
-            "title": "Kaydınız şimdi bir not",
-            "desc": "Ardından, notu revize etmek için AI kullanmaya çalışın."
-          },
-          "ai-polish": {
-            "title": "Ajanı nota üzerinde kullandın",
-            "desc": "Ajan destekli işlemeye dikkat etmek için akışı tamamladınız."
+            "title": "Notu iki dilli yap",
+            "desc": "Örnekleri sohbette gönderin, böylece Agent sadece yarattığınız notu düzenleyebilir.",
+            "shortTitle": "Çevir"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "Bu hızlı kayıt girişi",
-            "desc": "Açık metin yakalamasını sağlamak için buraya tıklayın. Bir örnek kaydı önceden yükleyeceğiz, böylece hemen kurtarabilirsiniz."
+            "title": "Metin kaydını aç",
+            "desc": "Başlık çubuğunda metin tıklayın. Örnekleri analiz edin, sonra onu kurtar."
           },
           "organize-note": {
-            "title": "Bu düğme rekorları bir not haline getirir",
-            "desc": "Yakalanan kaydınızı tam Markdown notuna dönüştürmek için kullanın."
+            "title": "kayıtlarınızı AI ile organize edin",
+            "desc": "Sol kenar çubuğunda Organize Notları tıklayın. Sadece kurtardığınız kayıt sizin için seçilir."
           },
           "ai-polish": {
-            "title": "Ajanı sadece burada yarattığınız notta kullanın",
-            "desc": "Örnek sohbete ve göndermeye hazır hale gelir. Ajan mevcut notaya dayanan bir bilingual versiyonu üretecektir."
+            "title": "sohbette örnek gönder",
+            "desc": "Sohbet kutusunda taslak, ek veya referans yoksa örnek görünür. Kontrol edip Gönder’e tıklayın."
           }
-        }
+        },
+        "progress": "{total}'ün {completed}'si tamamlandı",
+        "status": {
+          "current": "Sonraki",
+          "pending": "Bekliyor"
+        },
+        "configureModel": "Bir sohbet modeli seçin",
+        "modelRequired": "organize etmeye veya tercüme etmeye devam etmek için bir sohbet modeli seçin.",
+        "recreateRecord": "Tekrar kaydet",
+        "recreateNote": "Yeniden düzenle",
+        "artifactMissing": "Uygulama içeriğiniz mevcut değildir. Devam etmek için bu adımı tekrarlayın.",
+        "workspaceMismatch": "Uygulama içeriğiniz başka bir çalışma alanındadır. Buraya devam etmek veya başlamak için geri dön.",
+        "restartInWorkspace": "Buraya Başlayın",
+        "openPracticeFailed": "Bu adımı açamadı. Lütfen tekrar deneyin.",
+        "dismissHint": "İzinsiz ipucu",
+        "sampleRecord": "Bu hafta onları yazmaya çalıştığımdan önce fikirleri şaka yapmak istiyorum.\n\nBir şey akılda olduğunda, bir cümleyi kurtaracağım ve daha sonra sıralayacağım.\n\nCuma günü, haftanın kayıtları aracılığıyla on dakika okuma, ilgili fikirlerle gruplaşma ve bunlardan birini kısa bir nota dönüştüreceğim."
       }
     },
     "unsupportedFile": {
@@ -5618,7 +6108,7 @@
         "accessRepo": "Erişim havuzu",
         "loadingSync": "İndirmek için senkronize edin",
         "configSync": "Yapılandırma senkronizasyonu",
-        "newArticle": "Yeni Not",
+        "newArticle": "Yeni not",
         "newFolder": "Yeni Kater",
         "refresh": "Yeniden Yenileme",
         "toggleFolders": "Toggle klasörleri",
@@ -5705,11 +6195,23 @@
         "rag": "RAG indeksi",
         "sync": "Dosya senkronizasyonu",
         "wikiWorking": "Kaynak içeriği",
-        "wikiIdle": "Hiçbir derleme koşma",
         "ragWorking": "indekslemeyi hızlandırın",
         "ragIndexed": "Index available available",
         "ragIdle": "Henüz indeks yok",
-        "ragIndexedCount": "{count} belgeleri indekslendi"
+        "ragIndexedCount": "{count} belgeleri indekslendi",
+        "wikiUpdating": "Organize edildi, güncelleştirme",
+        "wikiUnorganized": "Henüz organize edilmedi",
+        "wikiLoading": "Wiki statüsünün oku",
+        "wikiUnknown": "Wiki statüsü kullanılamaz",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {Düzenlendi: {count}} other {Düzenlendi}}",
+          "stale": "{kind, select, folder {Güncelleme bekleniyor: {count}} other {Güncelleme bekleniyor}}",
+          "pending": "{kind, select, folder {Düzenleme bekleniyor: {count}} other {Düzenleme bekleniyor}}",
+          "failed": "{kind, select, folder {Düzenleme başarısız: {count}} other {Düzenleme başarısız}}",
+          "updateFailed": "{kind, select, folder {Güncelleme başarısız: {count}} other {Güncelleme başarısız}}",
+          "unavailable": "{kind, select, folder {Kaynak kullanılamıyor: {count}} other {Kaynak kullanılamıyor}}",
+          "archived": "{kind, select, folder {Arşivlendi: {count}} other {Arşivlendi}}"
+        }
       },
       "syncStatus": {
         "loading": "Sening",
@@ -5816,7 +6318,11 @@
         "autoCalcEnabled": "Auto vektör hesaplama etkinleştirildi",
         "autoCalcDisabled": "Auto vektörü devre dışı bırakıldı",
         "settingFailed": "Set başarısız oldu",
-        "confirmDeleteVectors": "{count} dosyaları için vektörleri silmek istediğinizden emin misiniz?"
+        "confirmDeleteVectors": "{count} dosyaları için vektörleri silmek istediğinizden emin misiniz?",
+        "copyPath": "Yolu kopyala",
+        "copyRelativePath": "Göreli yolu kopyala",
+        "pathCopied": "Path kopyalandı",
+        "copyPathFailed": "Yol kopyalamak için başarısız oldu"
       },
       "folderView": {
         "vectorDbNotEnabled": "Vector veritabanı etkinleştirilmedi",
@@ -6148,6 +6654,35 @@
       "builtinDesc": "Ücretsiz, gerçek zamanlı tanıma",
       "model": "AI Model Tanıma",
       "modelDesc": "STT modeli, daha doğru"
+    },
+    "voiceInput": "Ses girişi",
+    "partialTranscriptSaved": "Transcription durdu. Göndermeden önce taslaktaki kısmi transkripti gözden geçirin.",
+    "voiceGesture": "Kaydetmek için dokunun veya konuşmak için basılı tutun",
+    "openingMic": "Mikrofona başlayın...",
+    "releaseTranscribe": "transcript'i serbest bırakmak, iptal etmek için kaydırın",
+    "releaseCancel": "İptal etmek için kalkış, kayıt tutmak için geri dön",
+    "transcribeAndSend": "Trannscript and send",
+    "pauseRecording": "Pause Kaydı",
+    "resumeRecording": "Kayıt Kaydı",
+    "finishRecording": "Dur ve transcript",
+    "readSelection": "Seçim aloud",
+    "readDocument": "Seçim veya tüm belge aloud",
+    "nothingToRead": "Sesli okunacak metin yok",
+    "transcriptionLimit": "NoteGen STT sınırı ulaştı. Daha sonra tekrar deneyin veya kendi modelinizi kullanın.",
+    "transcriptionTooLarge": "NoteGen STT, 25 MB'e kadar ses dosyalarını destekler.",
+    "playback": {
+      "label": "Kayıt oyun geri dönüş",
+      "play": "Play record",
+      "pause": "Pause Kaydı",
+      "progress": "Playback pozisyonu",
+      "elapsed": "{time} elapd",
+      "skipBackward": "Back {seconds} saniye",
+      "skipForward": "{seconds} saniye",
+      "options": "Playback seçenekleri, {rate} ×",
+      "currentSpeed": "Playback speed, {rate} ×",
+      "loading": "Yükleniyor...",
+      "unavailable": "Kaydı oynayamadım",
+      "retry": "Yeniden kayıt kaydı"
     }
   },
   "quickRecord": {
@@ -6301,7 +6836,7 @@
       "translate": "çeviri çevirisi",
       "translateSubtitle": "Çeviriye çevirin",
       "quoteToChat": "Chat",
-      "link": "Link Link",
+      "link": "Bağlantı",
       "linkText": "Ekran metin",
       "linkTextPlaceholder": "Link text",
       "linkUrl": "Bağlantı adresi",
@@ -6480,7 +7015,7 @@
       "imageUpload": {
         "success": "Başarılı yükleme başarılı",
         "saveSuccess": "Başarılı Kurtarın",
-        "savePath": "Kurtarın: {path}",
+        "savePath": "Kayıt yolu: __PATH__",
         "failed": "Görüntü eklemek için başarısız oldu"
       },
       "fileInsert": {
@@ -6491,6 +7026,26 @@
         "placeholder": "AI talimatı girin",
         "submit": "Run Run"
       }
+    },
+    "diskReload": {
+      "action": "Diskten Reload from disk",
+      "changed": "Bu dosya disk üzerinde değişti. Düzenlemeleriniz yeniden yüklemeden önce kurtarılmalıdır.",
+      "changedAgain": "Dosya tekrar değişti. Lütfen yeni sürümü onaylayın.",
+      "copy": "Düzenlemeleriniz {fileName}'de kurtarılıyor.",
+      "empty": "Diskteki dosya boş. Yeniden yükleme, görüntülenen metni temizleyecek.",
+      "keep": "Şu anki düzenlemeleri tutun",
+      "reload": "Yeniden yükle",
+      "unchanged": "Diskteki dosya değişmedi.",
+      "reloaded": "Diskten yüklendi.",
+      "busy": "Bir düzenleme veya kurtarma hala ilerlemede. Metininiz değişmemiştir. Kısa bir süre sonra tekrar deneyin.",
+      "collaborating": "Sen bu belgeyi canlı işbirliği sırasında yönetir. Diskten tasarruf etmek mevcut değildir.",
+      "copyUnavailable": "Değişikliklerinizin kaydedilen kopyasını doğrulamayabilirsiniz. Reload iptal etti.",
+      "failed": "Dosyayı okuyamıyor olabilir. Metininiz değişmemiştir. Dosyanın var olduğunu kontrol edin ve UTF-8 metin içerir."
+    },
+    "externalSave": {
+      "title": "Bu not disk üzerinde değişti",
+      "description": "Düzenlemeleriniz {fileName}'de ayrı olarak kurtarıldı.",
+      "failed": "Bu not kaydedilemedi. Düzenlemeleriniz açık kalacak. Yazma iznini kontrol edip tekrar deneyin."
     }
   },
   "editorWindow": {
@@ -6532,7 +7087,7 @@
     "closeGroup": "Yakın editör grubu",
     "groupActions": "Editör Group Actions",
     "newTab": "Yeni Tab",
-    "newNote": "Yeni Not",
+    "newNote": "Yeni not",
     "newRecord": "Yeni Rekor Yeni Kayıt",
     "newCanvas": "New Blood",
     "newBrowser": "Browser Browser",
@@ -6647,8 +7202,8 @@
       "sessionExpiredHint": "Otomatik senkronize edilir. Bu cihazda kaydedilen senkronizasyon değişiklikleri devam etmek için tekrar oturum açın.",
       "confirmationRequired": "senkronizasyonun onay ihtiyacı var",
       "confirmationHint": "senkronizasyon başlamadan önce sunucu ve çalışma alanı bağlantısını onaylayın.",
-      "offline": "Sunucu için bekliyor",
-      "offlineHint": "Sunucu geçici olarak ulaşılamaz. Bu cihazda kaydedilen değişiklikler bağlantı geri döndüğünde senkronize etmeye devam edecektir.",
+      "offline": "Device çevrimdışı",
+      "offlineHint": "Bu cihaz çevrimdışı. Kurtarılan değişiklikler yeniden bağlantılandığında senkronize edecektir.",
       "statusUnavailable": "Sen statüsü mevcut değildir",
       "statusUnavailableHint": "Tüm değişikliklerin senkronize edildiğini doğrulayamayız. Retry veya bağlantıyı senkronizasyon ayarlarında kontrol edin.",
       "attentionRequired": "Bazı senkronize eşyaların dikkatine ihtiyacı vardır",
@@ -6667,8 +7222,15 @@
       "signInAgain": "Tekrar imzalayın",
       "viewStatus": "Dördüncü durumu görüntüle",
       "syncNow": "Şimdi sen",
-      "preparing": "Hazırlanma senkronizasyonu"
-    }
+      "preparing": "Hazırlanma senkronizasyonu",
+      "serverInstanceChanged": "Server örneği değişti",
+      "serverInstanceChangedHint": "Eşitleme ayarlarını açın, sunucunun sıfırlanıp sıfırlanmadığını veya değiştirilip değiştirilmediğini kontrol edin ve tekrar bağlanın.",
+      "protocolMismatch": "Uyumlu eşitleme protokolü",
+      "protocolMismatchHint": "NoteGen veya sunucunuz uyumlu bir sürüme, sonra tekrar kontrol çalıştırın.",
+      "realtimeFallback": "Gerçek zamanlı bağlantı adresi geçersizdir. Sen periyodik kontroller yoluyla devam eder."
+    },
+    "enableSync": "Set up eşitleme",
+    "details": "Cümle detayları"
   },
   "quickRecordWindow": {
     "loadError": "Ekran ayarları yükleyemez. Lütfen yeniden deneme.",
@@ -6676,25 +7238,35 @@
     "retry": "Yeniden deneme"
   },
   "editorImage": {
-    "changedOnDisk": "Görüntü senkronize veya başka bir operasyon tarafından güncellendi. Yeniden düzenlemeden önce yeniden açıldı ve tekrar tasarruf etti."
+    "changedOnDisk": "Görüntü senkronize veya başka bir operasyon tarafından güncellendi. Yeniden düzenlemeden önce yeniden açıldı ve tekrar tasarruf etti.",
+    "crop": "Kırp",
+    "applyCrop": "Kırpmayı uygula",
+    "moreTools": "Daha fazla görüntü araçları",
+    "rotate": "Döndür",
+    "flipHorizontal": "Flip yatay olarak",
+    "flipVertical": "Fliplyly",
+    "reset": "Sıfırla",
+    "preview": "Görüntü Tanıtımı",
+    "loadError": "Görüntüyü yükleyemeyebilir",
+    "saveError": "Görüntüyü kurtaramaz"
   },
   "wiki": {
     "title": "Bilgi tabanı",
-    "description": "Markdown dosyasında LLM Wiki. Enable RAG semantik arama koleksiyonunuz büyüdükçe ayrı olarak.",
+    "description": "LLM Wiki ile Markdown dosyaları organize edin. Enable RAG semantik arama, koleksiyonunuzun büyüdüğünde ayrı olarak.",
     "open": "Open Wiki klasörü",
     "enabled": "LLM Wiki etkinleştirin",
     "model": "Organizasyon modeli",
     "modelDescription": "Birincil modeli varsayılan olarak kullanın veya özel bir model seçin.",
     "inheritModel": "birincil model kullanın",
     "scopeTitle": "Kaynak kapsamı",
-    "scopeDescription": "AI için malzeme seçin.Bir kez başladıktan sonra, yeni içerik ve Wikimedia’yı otomatik olarak güncellemek.",
+    "scopeDescription": "organize etmek için notlar veya klasörler seçin. Bir kez başladıktan sonra, yeni ve düzenlenmiş notlar Wiki otomatik olarak güncellemektedir.",
     "scopeKind": "Kaynak türü",
     "scopeItem": "Malzeme seçin malzeme seçin",
     "scopeSearch": "Filtre malzemesi",
     "addScope": "Kapsama Ekle",
     "removeScope": "kapsamın dışına çıkar",
     "scopeEmpty": "Hiçbir malzeme seçilmiş",
-    "scopeEmptyDescription": "klasörler ekleyin, notlar, kayıt etiketleri veya tuvaller, sonra organize etmeye başlayın.",
+    "scopeEmptyDescription": "Notlar veya klasörler ekleyin, sonra organize etmeye başlayın.",
     "start": "örgütlenmeye başlayın",
     "refreshEstimate": "Yeni Tahmini",
     "estimate": "{count} kaynakları, yaklaşık {tokens} giriş jetonları",
@@ -6758,7 +7330,7 @@
       "WIKI_INVALID_RESPONSE": "Model geçersiz bir format geri döndü. Retry veya başka bir model seçin.",
       "WIKI_MODEL_NOT_CONFIGURED": "İlk önce birincil veya organizasyon modelini yapılandırın.",
       "WIKI_OUTPUT_TRUNCATED": "Model çıktısı transkript edildi. Retry veya çıkış limitini ayarlamak.",
-      "WIKI_EMPTY_SOURCE": "Kaynak organize etmek için hiçbir metin içeriyor.",
+      "WIKI_EMPTY_SOURCE": "Bu kaynağı tıkadı çünkü hiçbir metin içermiyor.",
       "WIKI_SOURCE_CHANGED": "Kaynak değişti ve yeniden örgütlenmeyi bekliyor.",
       "WIKI_SUMMARY_TOO_LARGE": "Kaynak özeti çok büyük. Model ve yeniden denemeyi ayarlayın.",
       "WIKI_TOPIC_TOO_LARGE": "Konu model kapasitesi aşıyor. Model ve yeniden denemeyi ayarlayın.",
@@ -6767,28 +7339,34 @@
       "WIKI_FILE_EDITED": "Bu Wiki dosyasını manuel olarak düzenlenmişti. Otomatik organizasyon değişikliklerinizi tuttu. yeniden oluşturmak için, Wikimedia dosyasını doğru tıkla ve yeniden düzenlemeyi seçin.Mevcut dosya ilk olarak desteklenecek.",
       "WIKI_FILE_DELETED": "Bu Wiki dosyası silindi, bu yüzden organizasyon tekrar kaynağını seçin veya yeniden üretmek için yeniden düzenleme kullanın.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "Cihaz tanımlayıcısı mevcut değildir. Uygulamayı yeniden açın ve tekrar deneyin.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "Bu Wiki dosyasındaki kaynak metadata veya bölüm işaretleyicileri değişti. Orijinal dosya korunmuştur. Dosya menüsünde mevcut içeriği geri almak ve tekrar üretmek için yeniden düzenlemeyi kullanın."
+      "WIKI_INVALID_MARKDOWN_METADATA": "Bu Wiki dosyasındaki kaynak metadata veya bölüm işaretleyicileri değişti. Orijinal dosya korunmuştur. Dosya menüsünde mevcut içeriği geri almak ve tekrar üretmek için yeniden düzenlemeyi kullanın.",
+      "WIKI_UNSUPPORTED_SCOPE": "Notları veya klasörleri Wiki kaynak olarak seçin.",
+      "WIKI_SYNC_INCOMPLETE": "Kaynakları organize etmeden önce bitirmek için Wiki eşitleme bekleyin.",
+      "WIKI_SYNC_FILE_CONFLICT": "Yerel ve uzaktan kopyalar farklıdır. Dosya eşitlemeunda listelenen notları geri alın, sonra tekrar deneyin.",
+      "WIKI_SYNC_TRANSFER_FAILED": "Bazı Wiki dosyaları senkronize edilemezdi.",
+      "WIKI_SYNC_ACCESS_REVOKED": "Hesabınız artık bu çalışma alanına erişimi yok.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "eşitleme protokolleri uyumlu. NoteGen ve senkronize hizmetinin versiyonlarını kontrol edin."
     },
-    "syncFailed": "Wiki dosyaları kurtarılamaz",
-    "retrySync": "Retry Tasarrufu",
+    "syncFailed": "Wiki eşitleme başarısız oldu",
+    "retrySync": "Eşitlemeyi yeniden dene",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "Varsayılan yaklaşım",
     "optionalMode": "Seçmeli geliştirme",
     "sharedMode": "Paylaşılan ayarlar",
-    "wikiDescription": "Markdown summary ve konu notlarına malzeme organize etmek için sohbet modelinizi kullanın, materyal değişiklikleri olarak güncellenir.",
+    "wikiDescription": "Markdown Summaries ve konu notlarını orijinallerle güncellemek için sohbet modelinizi kullanın. Tesisleşme modeli gerekli değildir.",
     "folderManagementHint": "Wiki organizasyonunu ayrıntılarıyla yönetmek için dosya ağacında bir klasör açın.",
     "wikiAdvanced": "Wiki gelişmiş ayarlar ve görevler",
     "outputLanguage": "Wiki dili",
     "outputLanguageDescription": "Organizasyon ilk başladığında arayüz diline dönerler. Seçilen materyali yeniden yapılandırır.",
     "failedTasks": "{count} görevleri başarısız oldu. Neden görmek için gelişmiş ayarlar genişletildi.",
     "chatSettingsTitle": "Malzeme ve sohbet",
-    "chatSettingsDescription": "Kaynak türleri ve dışlamalar hem Wiki organizasyonunu hem de RAG retrieval’ı etkiler. sohbette malzemenin Otomatik kullanımı ayrı olarak kontrol edilir.",
+    "chatSettingsDescription": "Wiki kuruluş, izin verilen notlar ve saygılar yol dışlamaları kullanır. RAG, etkinleştirilen notları, kayıtları ve tuvalleri alabilir. sohbette malzemenin otomatik kullanımı ayrı olarak kontrol edilir.",
     "chatAdvanced": "Retrieval stratejisi ve dışlamalar",
     "topicTask": "Topic organizasyon",
     "sourceTask": "Kaynak Organizasyonu",
     "folder": {
       "title": "Wiki bilgi alanı",
-      "description": "AI, Markdown notları ile bağlantılı olarak seçilen materyali organize eder. Orijinal klasörlerdeki kaynak kapsamını yönetin.",
+      "description": "Summaries ve konulara göz atın, kaynakları seçin ve derleme ilerlemesini takip edin.",
       "outputLabel": "AI-organik bilgi",
       "overviewTitle": "Wiki alanı genel bakış",
       "overviewDescription": "Bu rakamlar tüm Wiki. Source Summaries anahtar noktaları korurken, konu notları birlikte birden fazla kaynaktan bilgi getirirler. Her ikisi de sıradan Markdown dosyaları kalır.",
@@ -6808,8 +7386,109 @@
       "pendingTasks": "Beklemek ve işleme",
       "failedTasks": "Başarısız görevler başarısız oldu",
       "scopeTitle": "klasörlerinde kaynakları yönetin",
-      "scopeDescription": "Wiki’den klasör detaylarına orijinal materyali ekleyin veya dışlayın. Bu klasör mağazaları organize sonuçlar verdi ve bir kaynak olarak asla kullanılmadı."
-    }
+      "scopeDescription": "Wiki’den klasör detaylarına orijinal materyali ekleyin veya dışlayın. Bu klasör mağazaları organize sonuçlar verdi ve bir kaynak olarak asla kullanılmadı.",
+      "maintenanceSettings": "Bakım ayarları",
+      "graph": {
+        "title": "Bilgi grafiği",
+        "topics": "Konular",
+        "sources": "Kaynaklar",
+        "topic": "Konu",
+        "source": "Kaynak",
+        "relatedSources": "Cited kaynaklar ({count})",
+        "relatedTopics": "İlgili konular ({count})",
+        "summaryHeading": "Özet",
+        "summaryLoading": "Yükleniyor...",
+        "noSummary": "Hiçbir özet mevcut değildir.",
+        "summaryError": "Özeti yükleyemezdi.",
+        "expandSummary": "Tam özet göster",
+        "collapseSummary": "Özeti daralt",
+        "noRelatedSources": "Bu konu hiçbir alıntı kaynağına sahip değildir.",
+        "noRelatedTopics": "Bu kaynağı henüz yok.",
+        "previousNode": "Önceki node'ye geri dön",
+        "chooseTopic": "Bir konu seçin",
+        "selectedTopic": "Seçilmiş konu: {title}",
+        "allTopics": "Tüm konular",
+        "searchTopics": "Başlık veya yol ile ilgili konular",
+        "showMore": "Daha fazlasını göster",
+        "noTopicsFound": "Hiçbir konu bulunamadı",
+        "links": "Bağlantılar: {count, number}",
+        "openTopic": "Lütfen konuyu okuyun",
+        "openSummary": "Özeti oku",
+        "fit": "Tam grafik göster",
+        "fitView": "Görünüme sığdır",
+        "zoomIn": "Zoom in içinde",
+        "zoomOut": "Uzaklaştır",
+        "close": "Düğüm ayrıntılarını kapat",
+        "empty": "Kaynaklarınızı konularla nasıl bağlantı kurduklarını görmek için organize edin.",
+        "loading": "Bilgi grafiği Yükleniyor...",
+        "loadError": "Grafikleri yükleyemez",
+        "retry": "Yeniden dene"
+      },
+      "sync": {
+        "label": "Sen statüsü",
+        "local": "Yalnızca yerel",
+        "localDescription": "Bu Wiki yerel çalışma alanında depolanır.",
+        "unknown": "Henüz senkronize statüsü yok",
+        "idle": "You idle",
+        "manual": "Manual eşitleme",
+        "waiting": "senkronize etmek için",
+        "syncing": "Sening",
+        "failed": "Sen başarısız oldu",
+        "synced": "Sened",
+        "lastCheck": "Son kontrol {time}"
+      },
+      "player": {
+        "disabled": "Otomatik bakım kapalı",
+        "ready": "Başlamak için hazır",
+        "paused": "Bakım durakladı",
+        "idle": "Kaynak değişiklikleri için bekleyin",
+        "completed": "Düzenleme tamamlandı",
+        "needsAttention": "İlgilenilmesi gereken görevler: {count, number}",
+        "retryResumesQueue": "Bir görevi yeniden başlatma veya yeniden inşa etmek otomatik bakım.",
+        "queued": "Organizasyonu organize etmek için beklemek",
+        "configure": "Configure bakım bakımı",
+        "queue": "Kuyruk",
+        "issues": "Sorunlar",
+        "clear": "Çözülmesi gereken sorunlar yok"
+      },
+      "openIndex": "Dizini aç",
+      "selectSources": "Kaynakları seçin Kaynaklar",
+      "noMatchingSources": "eşleşen kaynaklar yok",
+      "emptySelection": "Bu seçimde henüz uygun kaynaklar yoktur.",
+      "files": "Klasör içeriği",
+      "backups": "Yedekler",
+      "upFolder": "Ebeveyn klasörü",
+      "emptyFolder": "Bu klasör boş",
+      "emptyResults": "Henüz gösterilecek bir ürün yok",
+      "progress": "Düzenlenen kaynaklar: {ready, number} · Bekleyen: {pending, number} · Başarısız: {failed, number}",
+      "workingOn": "{title} üzerinde çalışmak",
+      "issues": "Dikkate ihtiyaç var",
+      "showMore": "Daha fazlasını göster"
+    },
+    "retryAll": "Her şeyi yeniden deneyin",
+    "originalEvidence": "Orijinal kaynak",
+    "compiledAt": "Wiki {date} güncellendi",
+    "sourceUpdatedAt": "Kaynak {date}",
+    "syncProgress": "{total} dosyalarının {checked}'sini kontrol edin",
+    "syncInProgress": "Wiki'yi senkronize etmek...",
+    "syncWaiting": "Wiki senkronize etmek için",
+    "syncMissingPages": "Bazı Wiki dosyaları eksik ya da kullanılamaz. Dosyalar mevcut olduğunda yeniden deneme.",
+    "syncManual": "Otomatik Wiki indirmeler kapalıdır.",
+    "syncNow": "Wiki",
+    "includeAndOrganize": "Eklenmek ve organize etmek",
+    "showingLastResult": "Son derleme versiyonu hala mevcut.",
+    "backupAndRebuild": "Geri yukarı ve yeniden örgütleniyor",
+    "folderManagementMobileHint": "Yazmada, bir kaynak klasörü açın ve LLM Wiki'ye bir sonraki arama alanına bakın ve organize etmeye başlayın.",
+    "relatedEmpty": "Henüz bu kaynağla bağlantılı Wiki dosya yok.",
+    "relatedPending": "Bu kaynak kuyrukta. Wiki dosyaları hazır olduğunda burada görünecektir.",
+    "relatedFailed": "Bu kaynak organize edilemezdi. Açık Bilgi Base ayarları, nedeni ve yeniden denemeyi görmek için.",
+    "citation": {
+      "title": "Citation [ {number}]",
+      "excerpts": "Bu kaynaktan bu konuyla ilgili ayrıntılı bilgiler",
+      "unavailable": "Hiçbir destek bölümü mevcut değildir.",
+      "openSummary": "Kaynak özetini aç"
+    },
+    "waitingForSource": "“{source}” organize etmeyi bitirmek için."
   },
   "common": {
     "noteGenFree": "Ücretsiz Ücretsiz",
@@ -6843,7 +7522,7 @@
     "settings": "Ayarlar",
     "back": "Back Back Back",
     "sync": "Sensin",
-    "language": "Dil Dili",
+    "language": "Dil",
     "confirm": "Onay Onaylandı",
     "success": "Başarı Başarı Başarısı",
     "error": "Başarısızlık",
@@ -6868,5 +7547,129 @@
     "warning": "Uyarı Uyarı",
     "info": "Info Info",
     "configureSync": "Yapılandırma senkronizasyonu"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "Bu görev için model mevcut değildir. Başka bir model seçmek için görevi analiz edin.",
+    "webUnavailable": "Web arama bu model için kapalıdır. Model ayarlarını kontrol edin.",
+    "invalidOutput": "Dosya veya şablon mevcut değildir. Görevin çıkış ayarlarını kontrol edin.",
+    "noSearch": "Web araması başarısız oldu. Not oluşturulmadı.",
+    "noteFailed": "Not kaydedilemedi. Rapor sohbette duruyor.",
+    "autoPaused": "Art arda üç hata nedeniyle görev duraklatıldı.",
+    "scheduled": "Otomatik çalıştırma",
+    "preview": "Deneme çalıştırması",
+    "manual": "Elle çalıştırma",
+    "previewDone": "Deneme tamamlandı. Otomatik olarak not kaydedilmedi.",
+    "goalReached": "Dur durumu durdurun",
+    "completed": "Tamamlandı",
+    "empty": "Güncelleme yok",
+    "running": "Çalışıyor",
+    "stopped": "Durduruldu",
+    "interrupted": "Son çalıştırma kesintiye uğradı. Yeniden denemek için görev menüsünden Şimdi çalıştır seçeneğini seçin.",
+    "failed": "Çalıştırma başarısız",
+    "range": "{first} – {last}",
+    "emptyRuns": "Güncelleme olmayan çalıştırmalar: {count, number}",
+    "openChat": "Sohbeti görüntüle",
+    "openNote": "Notu aç",
+    "useHistory": "Daha sonra görev sonuçları için sohbet tarihini kontrol edin.",
+    "saved": "{path}'ye Kaydet",
+    "saveAs": "{path}'ye dön"
+  },
+  "scheduleSettings": {
+    "title": "Görev varsayılanları",
+    "description": "Bu cihazda yeni görevlere başvurur. Mevcut görevler onların ayarlarını tutar.",
+    "saveFailed": "Görev varsayılanlarını kurtaramaz. Tekrar deneyin.",
+    "summary": "Son 30 gün · Çalıştırmalar: {runs, number} · Başarılı: {successful, number} · Oluşturulan notlar: {notes, number}",
+    "tokens": "Bildirilen token sayısı: {count, number}",
+    "statsFailed": "Son 30 gün için eylemleri yürütmek mevcut değildir."
+  },
+  "initialSetup": {
+    "back": "Geri",
+    "steps": {
+      "workspace": "Çalışma alanı",
+      "model": "Yapay zekâ modeli",
+      "knowledge": "Bilgi tabanı",
+      "sync": "Eşitleme yöntemi"
+    },
+    "welcome": {
+      "title": "İlk önce yakalama, daha sonra organize et",
+      "description": "Bir fikirden vazgeç, sonra AI'yı bir nota dönüştürmek için kullanın.",
+      "capture": "Bir rekora başlayın",
+      "practice": "rehberi deneyin",
+      "continuePractice": "Rehberlik",
+      "viewPractice": "İlerleme Hedefi Görüntüle",
+      "enterApp": "Uygulamayı açın",
+      "enter": "Açık çalışma alanı",
+      "close": "Kılavuzu kapat",
+      "preferences": "Seçmeli ayarlar",
+      "defaultFolder": "Varsayılan klasör klasörü",
+      "noModel": "Hiçbir model seçmedi"
+    },
+    "workspace": {
+      "title": "Notlarınız nereye gitmeli?",
+      "description": "NoteGen burada Markdown dosyaları kurtarır. Varsayılan lokasyonu kullanın veya notlarınızı zaten tutan bir klasör açın.",
+      "default": "Varsayılan çalışma alanı kullanın",
+      "defaultDescription": "Bir klasör NoteGen'de yazmaya başlayın.",
+      "custom": "Yerel bir klasör açın",
+      "customDescription": "Zaten sahip olduğunuz bir klasör ve notları kullanın.",
+      "location": "Notlarınız nerede kurtarılır",
+      "notSelected": "Hiçbir klasör seçmedi",
+      "browse": "klasörü seçin",
+      "chooseFolder": "Bir iş alanı klasörünü seçin",
+      "unsupportedDirectory": "Bu klasör doğrudan kullanılamaz. erişilebilir bir yerel klasör seçin veya varsayılan iş alanı kullanın.",
+      "invalidDirectory": "Geçerli bir klasör seçin. Sembolik bağlantı klasörleri desteklenmez.",
+      "failed": "Bu çalışma alanı kullanamaz. Tekrar deneyin veya varsayılan çalışma alanını seçin.",
+      "changeFolder": "Değiştir",
+      "apply": "Bu çalışma alanı kullanın"
+    },
+    "model": {
+      "title": "Bir sohbet modeli seçin",
+      "description": "Bu modeli sohbetler için kullanın ve yakalamalarınızı notlara dönüştürmek için.",
+      "chatHint": "sohbet etmeye başlamak için bir AI modeli seçin.",
+      "chatAction": "Bir model seçin",
+      "save": "Bu modeli kullanın",
+      "choose": "Bir model nasıl yapılandırılacağını seçin",
+      "free": "Yerleşik NoteGen model",
+      "freeDescription": "API anahtar gerekli değil. Günlük ödenek tükendiğinde NoteGen geri dönüş modeline geçer.",
+      "custom": "Kendi modelinize bağlanın",
+      "customDescription": "Bir sağlayıcı seçin veya yerel bir modele bağlanır.",
+      "settingsSavedFocusedHint": "Sağlayıcı ayarları otomatik olarak tasarruf eder. Bir sohbet modelini seçin, sonra bu modeli kullanın.",
+      "saveFailed": "Model yapılandırmasını kurtaramaz. Lütfen tekrar deneyin."
+    },
+    "knowledge": {
+      "title": "Bilgi tabanı özelliklerini seçin",
+      "description": "Bu seçenekleri her zaman başlangıç kılavuzunda değiştirebilirsiniz.",
+      "ragDescription": "Kaynaklarınızı indekslemek ve ilgili materyali anlam ile bulmak için bir gömme modeli kullanın.",
+      "save": "Ayarları kaydet",
+      "loadFailed": "Bilgi tabanı ayarlarını yükleyemez.",
+      "saveFailed": "Bilgi tabanı ayarlarını kurtaramaz. Lütfen tekrar deneyin.",
+      "retry": "Yeniden dene",
+      "disabled": "Devre dışı"
+    },
+    "sync": {
+      "title": "Nasıl senkronize etmek istersiniz?",
+      "description": "Notlarınızı bu cihazda tutun veya başka bir şekilde yazmaya devam etmek için bir hizmet bağlayın.",
+      "remoteTitle": "Cihazların karşısındaki eşitleme",
+      "remoteDescription": "Bulut depolamasını kullanın veya kendi hizmetinizi bağlayın.",
+      "done": "Bitti",
+      "settingsSavedHint": "Bağlantıyı kurmak, sonra eşitlemeu sağlamak için doğrulayın.",
+      "loadFailed": "eşitleme ayarlarını yükleyemez. Lütfen bu adımı yeniden açın.",
+      "connectionFailed": "Bağlanamadı. Adrese, kimliklere ve ağa bakınız.",
+      "activationFailed": "Sen henüz etkinleştirilmedi. Bunu gözden geçirmek için eşitleme görevi açın.",
+      "selfHostedSetupLaterHint": "Sizin senkronize ilerlemeniz kurtarılır. NoteGen'ye şimdi girebilir ve daha sonra Sen ayarlarına devam edebilirsiniz.",
+      "cloudWorkspaceRequired": "Mevcut çalışma alanı, eşitlemeu etkinleştirmeden önce seçilmiş bulut klasörüne taşıyın veya değiştirin.",
+      "taskHint": "Bir eşitleme görevi çalışıyor veya girişinizi bekliyor. Kurulumdan ayrılabilir ve daha sonra ilerlemesine geri dönebilirsiniz.",
+      "categories": {
+        "local": {
+          "title": "Bu cihazda notlar tutun",
+          "description": "Mevcut çalışma alanınızda notlar tasarruf edin."
+        }
+      },
+      "useLocal": "Sadece yerelye geçiş sadece"
+    },
+    "reopen": {
+      "title": "Başlangıç",
+      "description": "Notları yakalamak ve düzenlemek veya iş alanınızı ayarlamak, sohbet modeli, bilgi tabanı ve eşitleme ayarlarını yapın.",
+      "action": "Kılavuzu aç"
+    }
   }
 }

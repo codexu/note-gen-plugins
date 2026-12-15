@@ -1,18 +1,18 @@
 {
   "locale": "hi",
   "sourceRepository": "https://github.com/codexu/note-gen",
-  "sourceCommit": "5fe46234c17ded634e1affedea89f9e26a38c53b",
-  "snapshotDate": "2026-11-03",
-  "baselineAuthority": "messages/en.json + messages/common/en.json; Chinese source at the same commit",
-  "sourceMessageCount": 5340,
-  "providedMessageCount": 5338,
+  "sourceCommit": "5247db20023fcdf1237ed26518f84238814fbed0",
+  "snapshotDate": "2026-12-15",
+  "baselineAuthority": "NoteGen 0.41.0 (messages/zh.json + messages/common/zh.json). English at the same tag supplies translation context.",
+  "sourceMessageCount": 6057,
+  "providedMessageCount": 6055,
   "fallbackMessageKeys": [
     "settings.editor.mermaid.templates.er",
     "editor.mermaid.templates.er"
   ],
   "sourceFileSha256": {
-    "messages/en.json": "0c11a0c145d78e74ea387fb5e2ae525d7a3d9cd594d5af248c7b278508f25614",
-    "messages/zh.json": "363b9e7a69e924dce10434b09e9fb25b2a7339fe726b2fc4e48f154611bed2b3",
+    "messages/en.json": "b46b6cbf4070641b642c8f074a57b4ff36e480a3b2c5726d8a608c727c610889",
+    "messages/zh.json": "48f3ed97e2254dcc93668dfb6c70dc401b689aeda48d8a1763abec038b4aef6c",
     "messages/common/en.json": "a8e3c1fe4af635ee2e64ead489e5d0d8c1d8343fa916150eec14f2f4e01ec6da",
     "messages/common/zh.json": "422de62bf9141bf80771127029e164ac5c8f8f17c0c7e38f712bc06878087d55"
   },
@@ -37,39 +37,59 @@
       "__PATH__"
     ]
   },
-  "translationMethod": "Local Argos English-to-hi model 1.1 drafts; authored plural messages and metadata; protected arguments and technical literals. Native review pending.",
+  "translationMethod": "Prior translations retained. New and revised messages use local Argos drafts, existing translations and authored corrections to controls, warnings and ICU expressions.",
   "translationModel": {
     "name": "translate-en_hi",
     "version": "1.1",
     "source": "https://argos-net.com/v1/translate-en_hi-1_1.argosmodel",
     "shippedWithPlugin": false
   },
-  "reviewStatus": "Field coverage and English-residue review completed on 2026-11-03. All 5,338 supplied fields are present, with no unexpected empty values or missing argument names; five source-empty fields and technical examples are retained. Two ER templates inherit host values. Machine-drafted translations with authored corrections require native-language review and desktop acceptance. ICU parser validation, manifest validation, tests, lint, type checks, build and packaging have not been run.",
+  "fallbackReason": "Two Mermaid ER examples inherit the host code because the literal o{ is not ICU syntax.",
+  "previousBaseline": {
+    "sourceCommit": "5fe46234c17ded634e1affedea89f9e26a38c53b",
+    "snapshotDate": "2026-11-03",
+    "sourceMessageCount": 5340,
+    "providedMessageCount": 5338
+  },
+  "updateSummary": {
+    "addedUiMessages": 737,
+    "changedSourceMessages": 57,
+    "removedSourceMessages": 20,
+    "inheritedCodeTemplates": 2
+  },
+  "compatibilityUpdate": {
+    "minAppVersion": "0.40.0",
+    "messageKey": "article.emptyState.onboarding.agentPrompt.intro",
+    "icuArguments": [
+      "path"
+    ],
+    "literalExamples": [
+      "settings.imageHosting.customHttp.urlDesc",
+      "settings.imageHosting.s3.endpointRequiredDetails.cloudflare-r2"
+    ]
+  },
   "verification": {
-    "status": "pending",
-    "desktopUiAcceptance": "pending",
-    "nativeLanguageReview": "pending"
+    "status": "local-unsigned-passed",
+    "hostVersion": "0.41.0",
+    "desktopUiAcceptance": "partial",
+    "nativeLanguageReview": "pending",
+    "signedUpgrade": "pending",
+    "date": "2026-12-15",
+    "hostVersions": [
+      "0.40.0",
+      "0.40.1",
+      "0.41.0"
+    ],
+    "sdkBuild": "passed",
+    "unsignedArchiveValidation": "passed",
+    "fieldCoverage": "passed",
+    "icuCatalogRegistrationAndPathInterpolation": "passed",
+    "desktopLanguageSwitch": "passed on macOS with NoteGen 0.41.0 using the development package"
   },
-  "fallbackReason": "Two Mermaid ER code templates inherit host values to avoid old ICU validators parsing literal o{ syntax.",
   "releasePlan": {
-    "hostVersion": "0.40.0",
+    "hostVersion": "0.41.0",
     "pluginVersion": "0.1.0",
-    "status": "source-prepared",
-    "note": "Release together with NoteGen 0.40.0; no separate earlier publication."
-  },
-  "coverageReview": {
-    "date": "2026-11-03",
-    "providedFields": 5338,
-    "missingUiMessages": 0,
-    "extra": 0,
-    "unexpectedEmptyMessages": 0,
-    "sourceEmptyFieldsRetained": 5,
-    "inheritedCodeTemplates": 2,
-    "simpleArgumentNameMismatches": 0,
-    "runtimeMarkerMismatches": 0,
-    "modelArtifacts": 0,
-    "repetitionArtifacts": 0,
-    "englishResidueReview": "Retained names, technical literals, native-language labels and same-spelling target words reviewed; no unresolved whole-English UI messages identified. This is not native-language quality certification."
+    "status": "local-unsigned-verified"
   },
   "sourceIdenticalMessageKeys": [
     "activity.heatmap.range",
@@ -82,6 +102,8 @@
     "editor.mermaid.templates.pie",
     "editor.mermaid.templates.sequence",
     "editor.mermaid.templates.stateDiagram",
+    "record.chat.input.agent.changes.crlf",
+    "record.chat.input.agent.changes.lf",
     "record.chat.input.imageAttachment.analysis.ocr",
     "record.chat.note.outputLanguageDe",
     "record.chat.note.outputLanguageEn",
@@ -89,7 +111,9 @@
     "record.chat.note.outputLanguagePtBR",
     "record.chat.note.outputLanguageZh",
     "record.chat.note.outputLanguageZhTW",
+    "record.mark.detail.linkUrl",
     "record.mark.type.pdf",
+    "scheduleRun.range",
     "screenshotEditor.pixelSize",
     "settings.about.items.github.title",
     "settings.about.version",
@@ -97,6 +121,8 @@
     "settings.ai.defaultModels.embeddingModel.name",
     "settings.ai.defaultModels.title",
     "settings.ai.defaultModels.visionModel.name",
+    "settings.ai.speech.sse",
+    "settings.audio.stt.dictation.realtime",
     "settings.editor.mermaid.templates.classDiagram",
     "settings.editor.mermaid.templates.flowchart",
     "settings.editor.mermaid.templates.gantt",
@@ -121,9 +147,10 @@
     "settings.sync.iCloud.title",
     "settings.sync.oneDrive.folderValue",
     "settings.sync.oneDrive.title",
+    "settings.sync.selfHosted.title",
     "settings.sync.switchPlan.counts",
     "settings.sync.switchPlan.staleDetails.sha",
     "wiki.wikiTitle"
   ],
-  "sourceIdenticalMessageReason": "Executable examples, CSV sample data, product names, protocol identifiers, paths, native language names, symbols and valid same-spelling words in the target language are retained. These keys are explicit source-identical values, not missing-field fallback."
+  "sourceIdenticalMessageReason": "Includes shared names, code, technical identifiers and words spelled the same as in English. Native review pending."
 }

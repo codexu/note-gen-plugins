@@ -110,7 +110,7 @@
       ],
       "featured": true,
       "official": true,
-      "changelog": "更新至 0.1.2，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。",
+      "changelog": "更新至 0.1.3，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。",
       "localizations": {
         "en": {
           "name": "Korean Language Pack",
@@ -129,7 +129,7 @@
       ],
       "featured": false,
       "official": true,
-      "changelog": "更新至 0.1.2，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。",
+      "changelog": "更新至 0.1.3，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。",
       "localizations": {
         "en": {
           "name": "Russian Language Pack",
@@ -517,7 +517,7 @@
           "description": "为 NoteGen 界面添加日语支持。"
         }
       },
-      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
+      "changelog": "更新至 0.1.2，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-pt-br",
@@ -536,7 +536,7 @@
           "description": "为 NoteGen 界面添加巴西葡萄牙语支持。"
         }
       },
-      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
+      "changelog": "更新至 0.1.2，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-zh-tw",
@@ -555,7 +555,7 @@
           "description": "为 NoteGen 界面添加繁体中文支持。"
         }
       },
-      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
+      "changelog": "更新至 0.1.2，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-de",
@@ -574,7 +574,7 @@
           "description": "为 NoteGen 界面添加德语支持。"
         }
       },
-      "changelog": "更新至 0.1.1，最低要求 NoteGen 0.40.0。新增 172 条界面译文，修订 6 条 RAG 文案，补齐 LLM Wiki、文件夹知识管理与活动状态、Agent 变更导航。修复新手引导的 Agent 示例，在中英双语提示词中填入练习笔记路径，并限定只编辑该笔记。包内提供 5,338 项消息，两项 Mermaid ER 代码模板继续继承宿主。"
+      "changelog": "更新至 0.1.2，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-es",
@@ -593,7 +593,7 @@
           "description": "为 NoteGen 界面添加西班牙语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立西班牙语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-fr",
@@ -612,7 +612,7 @@
           "description": "为 NoteGen 界面添加法语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立法语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-it",
@@ -631,7 +631,7 @@
           "description": "为 NoteGen 界面添加意大利语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立意大利语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-id",
@@ -650,7 +650,7 @@
           "description": "为 NoteGen 界面添加印度尼西亚语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立印度尼西亚语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-vi",
@@ -669,7 +669,7 @@
           "description": "为 NoteGen 界面添加越南语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立越南语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-tr",
@@ -688,7 +688,7 @@
           "description": "为 NoteGen 界面添加土耳其语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立土耳其语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-pl",
@@ -707,7 +707,7 @@
           "description": "为 NoteGen 界面添加波兰语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立波兰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-nl",
@@ -726,7 +726,7 @@
           "description": "为 NoteGen 界面添加荷兰语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立荷兰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-ar",
@@ -745,7 +745,7 @@
           "description": "为 NoteGen 界面添加阿拉伯语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立阿拉伯语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。 本轮不包含宿主全局 RTL 布局。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-hi",
@@ -764,7 +764,7 @@
           "description": "为 NoteGen 界面添加印地语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立印地语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     },
     {
       "directory": "plugins/language-pack-th",
@@ -783,7 +783,7 @@
           "description": "为 NoteGen 界面添加泰语支持。"
         }
       },
-      "changelog": "首次发布（计划随 NoteGen 0.40.0）：独立泰语语言包，提供 5,338 项消息，两项 Mermaid ER 模板继承宿主。母语审校、桌面验收及构建打包仍待完成。"
+      "changelog": "首次发布 0.1.0，适配桌面版 NoteGen 0.41.0，最低要求 0.40.0。提供 6,055 项消息，覆盖定时任务、对话归档与恢复、同步、Wiki、语音和新手引导。支持练习笔记路径插值，保留图床示例和图片路径标记。两项 Mermaid ER 代码模板继承宿主。"
     }
   ]
 }

@@ -1693,10 +1693,10 @@
       "tts": {
         "title": "텍스트 음성 변환(TTS)",
         "desc": "채팅 컨텐츠를 음성 재생할 수 있도록 소리 높게 읽기 기능을 구성합니다.",
-        "modeDesc": "기본적으로 브라우저와 시스템 음성을 선호하고, 더 나은 경험을 위해 필요한 경우에만 모델을 사용하십시오.",
+        "modeDesc": "자동 모드는 선택된 모델을 먼저 사용하고 시스템 음성으로 돌아갑니다.",
         "model": {
           "title": "TTS 모델",
-          "desc": "선택적. 자동 모드를 향상시키거나 모델 전용 모드로 설정하십시오."
+          "desc": "자신의 구성 모델은 기본적으로 우선 순위를 부여합니다. 그렇지 않으면, NoteGen TTS는 연설 합성을 위해 구름에 텍스트를 보냅니다."
         },
         "speed": {
           "title": "읽기 속도",
@@ -1709,24 +1709,32 @@
         "modeDesc": "기본적으로 네이티브 브라우저 인식을 선호하고, 로컬 지원이 사용할 수 없을 때 모델로 돌아가십시오.",
         "model": {
           "title": "STT 모델",
-          "desc": "선택 사항입니다. 자동 대체 또는 모델 전용 모드에서 사용할 모델을 설정하세요."
+          "desc": "설정된 모델은 우선 순위가 됩니다. 그렇지 않으면, NoteGen STT 는 비문을 위한 구름에 기록합니다."
+        },
+        "dictation": {
+          "title": "대화 받아쓰기",
+          "desc": "자동 모드는 지원되는 실시간 모델로 음성을 전송하고, 그 외에는 녹음이 끝난 뒤 텍스트로 변환합니다. 묵음 감지 모드는 구절마다 음성 파일을 하나씩 업로드하며 각각 요청 한 건으로 계산됩니다. 두 실시간 모드 모두 취소해도 이미 전송한 음성은 회수할 수 없습니다.",
+          "auto": "자동",
+          "realtime": "OpenAI Realtime",
+          "segmented": "무음 구간에서 분할",
+          "file": "녹음 후"
         }
       }
     },
     "readAloud": {
       "title": "소리 내어 읽기",
-      "desc": "고음으로 읽기 행동을 구성합니다. 시스템 음성들은 기본으로 선호되며, 모델 연설이 향상됩니다.",
+      "desc": "음성 모델과 재생 모드를 선택하십시오.",
       "options": {
         "mode": {
           "title": "모드",
-          "desc": "자동 모드는 시스템 음성들을 선호하고 로컬 음성이 없는 경우에만 모델을 시도합니다.",
+          "desc": "자동 모드는 선택된 모델을 먼저 사용하고 시스템 음성으로 돌아갑니다.",
           "auto": "자동 ( 추천)",
           "local": "로컬 전용",
           "model": "모델만"
         },
         "audioModel": {
           "title": "소리 내어 읽기 모델",
-          "desc": "선택적. 자동 모드를 향상시키거나 모델 전용 모드로 설정하십시오."
+          "desc": "자신의 구성 모델은 기본적으로 우선 순위를 부여합니다. 그렇지 않으면, NoteGen TTS는 연설 합성을 위해 구름에 텍스트를 보냅니다."
         },
         "speed": {
           "title": "속도",
@@ -1885,11 +1893,11 @@
         "description": "노트, 기록, 설정은 이 기기에 보관됩니다. 기존 원격 설정을 유지하므로 언제든 다시 전환할 수 있습니다."
       },
       "selfHosted": {
-        "title": "자체 호스팅",
-        "experimentalWarningTitle": "자기 호스팅 동기화는 실험적입니다",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen 동기화는 실험 기능입니다",
         "experimentalWarningDescription": "이 기능은 알려지지 않은 결함을 포함할 수 있습니다. 동기화 또는 원격 저장 중에 데이터의 안전은 현재 보장될 수 없습니다.",
         "experimentalBackupTitle": "계속하기 전에 데이터를 백업하세요",
-        "experimentalBackupDescription": "이 기능을 활성화하기 전에 작업 공간의 완전한 백업을 작성하고, 사용 중에 복구 가능한 복사본을 유지하십시오. 중요한 데이터에 대한 유일한 백업으로 자 호스팅 동기화를 사용하지 마십시오.",
+        "experimentalBackupDescription": "동기화를 켜기 전에 작업 공간을 별도로 백업하고 사용 중에도 복구할 수 있는 사본을 보관하세요.",
         "experimentalAcknowledge": "저는 위험을 이해하고 계속하고 싶습니다.",
         "deploymentGuide": "서버 배포 가이드 참조",
         "transferTarget": "소유 가능한 작업 공간을 선택",
@@ -1902,7 +1910,6 @@
         "instanceChangeDescription": "{server}의 인스턴스 식별자가 변경되었습니다. 서버를 초기화하거나 교체했는지 확인한 후에만 계속하세요. 로그인에 성공하면 기존 동기화 연결, 자격 증명 및 동기화 키가 폐기됩니다. 로컬 노트는 보존되며, 동기화 전에 데이터 차이를 검토해야 합니다.",
         "instanceChangeConfirm": "확인 후 다시 연결",
         "instanceChangeCancel": "취소",
-        "connectedToast": "인증되었습니다. 데이터를 확인하여 동기화를 시작하세요.",
         "connectionFailed": "연결 실패",
         "disconnectedToast": "자기 호스팅 동기화 연결이 끊어",
         "connectionTitle": "자기 호스팅 동기화 연결",
@@ -1913,13 +1920,13 @@
         "insecureDescription": "이것은 비 로컬 HTTP 주소입니다. 로그인 및 동기화 트래픽은 네트워크에서 볼 수 있습니다.",
         "login": "계정",
         "password": "비밀번호",
-        "totp": "두 가지 요소 코드 (선택)",
+        "totp": "2단계 코드",
         "connected": "연결됨",
-        "browserAuthorization": "브라우저에서 권한 부여",
-        "passwordLogin": "비밀번호로 로그인",
-        "usePassword": "비밀번호 또는 TOTP를 사용",
+        "browserAuthorization": "브라우저로 로그인",
+        "passwordLogin": "로그인",
+        "usePassword": "사용자 이름과 비밀번호",
         "reauthenticationTitle": "허가 만료",
-        "reauthenticationDescription": "브라우저에서 다시 권한을 부여하세요. 기존의 로컬 데이터 및 작업 공간 협회는 보존됩니다.",
+        "reauthenticationDescription": "현재 계정에 로그인하여 동기화를 재개합니다.",
         "disconnectTitle": "서버를 분리",
         "disconnectDescription": "인증서 및 작업 공간 키는 안전한 저장장치에서 제거되며 다운로드 된 로컬 파일이 유지됩니다.",
         "disconnect": "연결을 끊기",
@@ -2049,7 +2056,77 @@
           "viewer": "뷰어",
           "editor": "편집기",
           "manager": "관리자"
-        }
+        },
+        "accountUnavailable": "계정 세부 사항 사용 불가",
+        "currentSyncAccount": "현재 {login}과 동기화",
+        "currentLinkedAccount": "현재 연결 계정 · {login}",
+        "pendingAccount": "전환 대기 중인 계정 · {login}",
+        "signInAgain": "다시 로그인",
+        "reauthenticationAccountHint": "계속 {login}로 다시 로그인하십시오. 브라우저가 다른 계정에 로그인하면, 스위치 계정이 먼저 있습니다.",
+        "reauthenticationAccountMismatch": "다른 계정이 승인됩니다. 브라우저에서 표시된 계정으로 전환하고 다시 권한 부여를 시작합니다.",
+        "initializeServer": "서버 설정 열기",
+        "serverCheckFailedHint": "네트워크와 서버 주소를 확인한 후 다시 체크를 실행합니다.",
+        "serverNotReadyHint": "서버는 접근 가능하지만 아직 동기화 할 수 없습니다. 배포를 확인하거나 관리자에 연락, 그때 다시 시도.",
+        "serverProtocolMismatchHint": "NoteGen 또는 서버가 호환되는 버전으로 업데이트 한 다음 체크를 다시 실행합니다.",
+        "serviceUnavailableHint": "서버가 실행 중인지, 이 기기에서 연결할 수 있는지 확인하고 다시 시도하세요. 연결이 복구되면 저장된 변경 사항이 동기화됩니다.",
+        "editServerAddress": "서버 주소 편집",
+        "cancelSetup": "대기 중인 연결 취소",
+        "cancelSetupDescription": "이 종료 설정 종료. 연결 계정 및 로컬 데이터를 계속 사용할 수 있습니다.",
+        "cancelSetupConfirm": "설정 취소",
+        "setupCancelledToast": "대기 중인 동기화 설정을 취소했습니다.",
+        "keepConnection": "연결 유지",
+        "initialLibraryChoose": "클라우드 작업 공간 선택",
+        "initialLibraryRequired": "클라우드 작업 공간을 선택하여 계속합니다.",
+        "initialLibraryAutomaticExisting": "{name}를 자동적으로 사용하십시오",
+        "initialLibraryAutomaticNew": "확인 후 클라우드 작업 공간 만들기",
+        "initialLibraryBoundToOtherAccount": "{name} (이 장치에서 다른 동기화 계정으로 연결)",
+        "personalDataLoading": "개인 정보 취급 방침",
+        "personalDataLoadFailed": "개인 데이터 옵션을로드 할 수 없습니다. 다시 시도하십시오.",
+        "personalDataEnabledCount": "{enabled} 의 {total} 활성화",
+        "officialSource": "공식 동기화(베타)",
+        "customSource": "자체 호스팅 서버",
+        "serviceSource": "동기화 서비스 선택",
+        "changeConnection": "서비스 및 계정 변경",
+        "officialDescription": "NoteGen 공식 베타 서비스로 기기 간에 라이브러리와 개인 데이터를 동기화합니다.",
+        "officialServiceDetails": "베타 서비스에 대해",
+        "checkServer": "서버 확인",
+        "serverCheckPassed": "서버 사용 가능",
+        "serverCheckFailed": "서버 체크 실패",
+        "serverNotReady": "서버가 준비되지 않음",
+        "serverProtocolMismatch": "호환되지 않는 동기화 프로토콜",
+        "serverSetupRequired": "서버 설정 필요",
+        "openAccountPage": "계정 페이지 열기",
+        "registerInBrowser": "회원가입",
+        "invitationRegistrationHint": "브라우저에서 관리자의 초대 링크를 엽니 다. 등록 후, 로그인 NoteGen로 돌아갑니다.",
+        "closedRegistrationHint": "등록은 닫힙니다. 기존 사용자는 로그인할 수 있습니다.",
+        "associatedAccount": "연결된 계정 {login}",
+        "manageDevices": "장치 관리",
+        "waitingForBrowser": "브라우저에서 이 장치를 확인",
+        "deviceCode": "부호 {code}. 나머지 {seconds} 초.",
+        "reopenBrowser": "브라우저 다시 열기",
+        "copyDeviceCode": "기기 코드 복사",
+        "copyRequestId": "요청 ID {id} 복사",
+        "copied": "복사됨",
+        "authorizationDenied": "이 장치는 브라우저에서 떨어졌다.",
+        "authorizationExpired": "장치 권한이 만료되었습니다. 새로운 브라우저 연결 시작.",
+        "authorizationInProgress": "로그인 시도는 이미 진행 중입니다.",
+        "credentialsInvalid": "사용자 이름 또는 암호는 잘못입니다.",
+        "totpRequired": "정통자에서 6자리 코드를 입력합니다.",
+        "officialOriginMismatch": "공식 동기화 서비스는 예상치 못한 주소를 반환합니다. 연결이 중지되었습니다.",
+        "browserUnavailable": "이 서버는 브라우저 권한이 꺼져 있습니다. 사용자 이름과 암호로 연결됩니다.",
+        "dismissExperimentalNotice": "실험적 동기화 안내 닫기",
+        "recentAccounts": "최근 사용한 계정",
+        "initialLibraryTitle": "첫 동기화에 사용할 클라우드 작업 공간",
+        "initialLibraryDescription": "현재 로컬 폴더에 연결할 본인 소유의 클라우드 작업 공간을 선택하세요. 동기화를 확인하면 적용됩니다.",
+        "initialLibraryLocalRoot": "로컬 폴더",
+        "initialLibraryAutomatic": "자동 선택",
+        "initialLibraryLoading": "클라우드 작업 공간 불러오는 중…",
+        "initialLibraryUnavailable": "선택된 작업 공간 사용할 수 없음",
+        "initialLibraryLoadFailed": "클라우드 작업 공간을로드 할 수 없습니다.",
+        "initialLibrarySaveFailed": "작업 공간 선택을 저장할 수 없습니다. 다시 시도하십시오.",
+        "initialLibraryRetry": "작업 공간 새로고침",
+        "setupDialogTitle": "동기화 설정 완료",
+        "setupLater": "나중에 설정"
       },
       "connectionTab": "연결",
       "syncOptionsTab": "동기화 옵션",
@@ -2317,7 +2394,11 @@
         "statusConnectedDescription": "계정과 로컬 미러 작업 공간이 동기화될 준비가 되어 있습니다.",
         "statusDisconnectingTitle": "OneDrive 연결 해제 중",
         "statusDisconnectingDescription": "이 장치에 저장된 마이크로소프트 인증서들을 안전하게 제거합니다.",
-        "statusErrorTitle": "OneDrive 동작 실패"
+        "statusErrorTitle": "OneDrive 동작 실패",
+        "statusSignInRequiredTitle": "OneDrive에 다시 로그인",
+        "statusSignInRequiredDescription": "같은 Microsoft 계정으로 로그인하여 작업 공간 동기화를 재개하세요.",
+        "credentialStorageUnavailable": "NoteGen에서 이 기기에 저장된 OneDrive 인증 정보를 읽을 수 없습니다. 기기 잠금을 해제하고 다시 시도하세요.",
+        "signInAgain": "다시 로그인"
       },
       "iCloud": {
         "title": "iCloud",
@@ -2638,7 +2719,7 @@
         "invalidJsonFile": "원격 데이터 “{path}”의 JSON이 잘못되었거나 잘렸습니다. 동기화를 중단했습니다. 파일을 복구한 후 다시 시도하세요. 손상된 콘텐츠를 빈 데이터로 처리하지 않습니다.",
         "selfHostedInvalidResponse": "자체 호스팅 API가 비어 있거나 잘못된 응답을 반환했습니다({path}). 서버가 실행 중이고 주소가 API 서비스를 가리키는지 확인한 후 다시 시도하세요.",
         "selfHostedAuthenticationRequired": "자체 호스팅 세션이 만료되었습니다({path}). 자체 호스팅 설정에서 다시 인증한 후 재시도하세요.",
-        "selfHostedSecureStorageUnavailable": "시스템 자격 증명 저장소에 접근할 수 없습니다. 자동 동기화가 일시 중지되었습니다. “재시도”를 클릭하여 접근 권한을 다시 부여하세요.",
+        "selfHostedSecureStorageUnavailable": "로컬 동기화 인증 정보를 사용할 수 없어 자동 동기화를 일시 중지했습니다. 현재 작업을 다시 시도하세요.",
         "emptyJsonFile": "원격 데이터 “{path}”의 응답이 비어 있습니다. 동기화를 중단했습니다. 파일이나 네트워크 응답을 확인한 후 다시 시도하세요.",
         "invalidSchemaFile": "원격 데이터 “{path}”의 구조가 잘못되었습니다. 동기화를 중단했습니다. 파일을 복구한 후 다시 시도하세요. 로컬 데이터는 삭제하지 않습니다.",
         "conditionalUnsupported": "이 제공자나 파일 버전은 안정적인 조건부 쓰기를 지원하지 않습니다. 작업을 중단했습니다. 읽기만 하려면 “원격 사용”을 선택하거나 버전 조건을 지원하는 제공자를 사용하세요.",
@@ -2731,7 +2812,48 @@
         "nativeBootstrapIncomplete": "{path} 스냅샷 객체를 로컬에 적용할 수 없습니다. 초기화가 완료되지 않았으며 실패한 항목은 다시 시도합니다.",
         "nativeLocalSnapshotPending": "서버가 로컬 변경 사항을 수락했지만 로컬 사본은 아직 복원이 필요합니다. 다시 시도하므로 기존 백업을 보관하세요.",
         "nativeTagIdentityMissing": "이 태그에 로컬 동기화 식별자가 없습니다. NoteGen을 다시 시작하여 로컬 데이터 초기화를 완료한 후 다시 시도하세요.",
-        "nativeStorageBudgetExceeded": "계정 또는 인스턴스 저장 용량이 소진되었습니다. 관리자에게 용량 조정을 요청하거나 보관된 데이터를 정리한 후 다시 시도하세요."
+        "nativeStorageBudgetExceeded": "계정 또는 인스턴스 저장 용량이 소진되었습니다. 관리자에게 용량 조정을 요청하거나 보관된 데이터를 정리한 후 다시 시도하세요.",
+        "targetAccount": "대상 계정",
+        "targetService": "대상 서비스",
+        "editSyncScope": "동기화 범위 변경",
+        "returnToSetup": "동기화 설정으로 돌아가기",
+        "returnToConnection": "연결 설정 확인",
+        "signInToContinue": "계속하려면 다시 로그인하세요",
+        "searchDifferences": "차이점 검색",
+        "noMatchingDifferences": "일치하는 차이점이 없습니다",
+        "showMoreDifferences": "더 많은 차이 보기",
+        "differenceSearchCount": "표시 {shown} 의 {matched} 경기 ({total} 총 차이)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "로컬 콘텐츠를 업로드하고 동기화 가능",
+            "description": "서버에는 메모나 다른 내용이 없습니다. 현재 동기화 범위 내의 업로드 내용 확인."
+          },
+          "download": {
+            "action": "콘텐츠 다운로드 및 동기화 가능",
+            "description": "이 장치는 노트 또는 다른 내용이 없습니다. 서버의 콘텐츠를 이 장치에 동기화하십시오."
+          },
+          "merge": {
+            "action": "콘텐츠 병합 및 동기화 활성화",
+            "description": "양쪽에 콘텐츠가 있습니다. 한쪽에만 있는 콘텐츠는 유지하며 공통 항목과 삭제 내역은 동기화 버전에 따라 처리합니다."
+          },
+          "enable": {
+            "action": "양방향 동기화 켜기",
+            "description": "양쪽 모두 노트나 다른 콘텐츠가 없습니다. 새 콘텐츠는 자동 동기화되며 환경설정은 동기화 설정을 따릅니다."
+          }
+        },
+        "officialMergeRequired": "NoteGen 공식 동기화는 양방향 병합을 사용합니다. 데이터를 다시 검토하고 계속 확인.",
+        "localLibraryFolder": "로컬 폴더",
+        "remoteLibrary": "대상 클라우드 작업 공간",
+        "newRemoteLibrary": "확인 후 클라우드 작업 공간 만들기",
+        "initialLibraryInvalid": "선택한 클라우드 작업 공간은 더 이상이 폴더에 사용할 수 없습니다. 공식 동기화 설정으로 돌아가서 작업 영역을 선택하고 다시 스캔하십시오.",
+        "nativeEpochReviewRequired": "공식 서비스의 동기화 버전 변경. 이 작업 공간에 대한 동기화는 일시 중지됩니다. 로컬 파일 및 종료 변경은 보존됩니다. NoteGen 리뷰 복구 옵션에 대한 지원.",
+        "nativeWorkspaceProfileMismatch": "이 라이브러리는 이미 다른 동기화 계정과 연결됩니다. 다른 라이브러리를 선택하십시오.",
+        "nativeRateLimited": "너무 많은 요청. 나중에 다시 시도하십시오.",
+        "nativeMaintenance": "서버는 유지 보수를 겪고 있습니다. 로컬 변경은 저장되며 서비스 반환 시 동기화할 수 있습니다.",
+        "nativeAccountQuota": "귀하의 계정은 동기화 저장소에서 실행됩니다. 웹 계정에서 공간을 확보 한 다음 다시 시도하십시오.",
+        "nativeServerQuota": "서버는 동기화 저장소에서 실행됩니다. 관리자에게 문의하거나 나중에 다시 시도하십시오.",
+        "nativeAttachmentTooLarge": "첨부파일은 서버의 파일 크기 제한을 초과합니다. 크기를 줄이면 다시 시도하십시오.",
+        "selfHostedSessionRequired": "계속하려면 동기화 계정에 로그인하세요."
       }
     },
     "imageHosting": {
@@ -3136,7 +3258,7 @@
       "clearFilesConfirm": "로컬 이미지, 문서 및 임시 파일을 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다. 계속할까요?",
       "filesCleared": "파일 삭제",
       "dataClearedRestartTitle": "다시 시작해야 합니다",
-      "dataClearedRestartDesc": "데이터가 삭제되었고 앱이 닫히게 됩니다. 다시 시작하세요.",
+      "dataClearedRestartDesc": "다음 실행은 설정과 데이터베이스를 명확하게하고 얻은 가이드를 보여줍니다.",
       "cancelButton": "취소",
       "confirmClearButton": "영구 삭제",
       "clearButton": "지우기",
@@ -3148,21 +3270,22 @@
       "importConfigSuccessMobile": "성공적으로 다운로드 된 설정, 응용 프로그램을 수동으로 다시 시작하십시오",
       "exportConfigSuccess": "내보내기 성공",
       "importButton": "가져오기",
-      "exportButton": "내보내기"
+      "exportButton": "내보내기",
+      "clearDataFailed": "데이터 정리를 시작할 수 없습니다."
     },
     "localMcp": {
       "title": "인공지능이 NoteGen에 접근할 수 있도록",
-      "desc": "다른 지역 인공지능 도구가 MCP를 통해 현재 작업 공간에 액세스 할 수 있도록 허용합니다.",
+      "desc": "AI 도구가 MCP를 통해 현재 작업 공간에 접근하도록 허용합니다. 기본적으로 로컬 접근만 허용됩니다.",
       "serviceTitle": "NoteGen MCP 서버",
       "running": "실행 중",
       "stopped": "중지됨",
-      "error": "포트 오류",
+      "error": "시작 실패",
       "portErrorTitle": "로컬 MCP 서버를 시작하지 못했습니다",
       "permissionDesc": "외부 AI는 현재 작업 공간({workspace})의 모든 Markdown 파일을 관리할 수 있으며 작업 공간 변경을 자동으로 반영합니다.",
       "defaultWorkspace": "기본 작업 공간",
       "defaultConnectionName": "NoteGen",
       "portTitle": "서비스 포트",
-      "portDesc": "이 기기에서만 연결을 수신하며 즉시 적용됩니다. 기존 에이전트의 연결 주소도 업데이트해야 합니다.",
+      "portDesc": "즉시 효력을 가지고 가십시오. 기존 에이전트는 연결 주소를 업데이트해야합니다.",
       "save": "저장",
       "portInvalid": "포트는 1024에서 65535 사이의 정수여야 합니다.",
       "portSaved": "서비스 포트 업데이트",
@@ -3182,7 +3305,22 @@
       "done": "완료",
       "loadFailed": "로컬 MCP 설정을 로드 할 수 없었습니다",
       "updateFailed": "로컬 MCP 서버를 업데이트 할 수 없었습니다",
-      "actionFailed": "연결 동작이 실패"
+      "actionFailed": "연결 동작이 실패",
+      "hostTitle": "수신 주소",
+      "hostDesc": "로컬 액세스는 127.0.0.1을 사용합니다. 다른 장치를 위해, 이 컴퓨터의 LAN IP를 사용하십시오.",
+      "localOnly": "이 장치만",
+      "unsavedHost": "잘못된 변화. 저장된 주소는 {host}입니다.",
+      "allIpv4": "모든 IPv4 인터페이스 (0.0.0.0)",
+      "customHost": "사용자 지정 IP",
+      "hostInvalid": "유효한 IPv4 또는 IPv6 주소를 입력하십시오.",
+      "hostSaved": "수신 주소가 변경되었습니다",
+      "hostUpdateFailed": "청취 주소를 업데이트 할 수 없습니다",
+      "confirmTitle": "MCP 네트워크 접근을 허용할까요?",
+      "confirmDesc": "서버가 실행되면 {host}에서 연결을 받습니다. 0.0.0.0과 ::는 각각 모든 IPv4 및 IPv6 인터페이스에서 연결을 받습니다. HTTP는 키와 노트를 암호화하지 않고 전송합니다. 키가 있는 사람은 누구나 노트를 읽고 편집하거나 삭제할 수 있습니다. 신뢰할 수 있는 네트워크만 사용하고 네트워크를 변경하기 전에 로컬 접근으로 전환하세요.",
+      "enableServer": "서버 사용",
+      "exposedTitle": "네트워크 액세스 활성화",
+      "exposedDesc": "{host}에서 연결을 받고 있습니다. HTTP는 키와 노트를 암호화하지 않고 전송합니다. 신뢰할 수 있는 네트워크에서만 사용하세요.",
+      "wildcardHint": "복사한 설정은 로컬 URL {endpoint}을 사용합니다. 다른 기기에서는 루프백 주소를 이 컴퓨터의 LAN IP로 바꾸세요."
     },
     "chat": {
       "title": "채팅 설정",
@@ -3415,6 +3553,31 @@
           "desc": "GitHub Copilot과 유사한 Markdown 편집기에 대한 AI 인라인 완료는 빠르게 연속 콘텐츠를 생성합니다"
         },
         "poweredBy": "SiliconFlow 제공"
+      },
+      "speech": {
+        "convertRecordingToWav": "레코딩을 업로드하기 전에 WAV로 변환",
+        "connected": "음성 인식 서버가 응답했습니다. 무음 샘플로는 정확도를 측정하지 않습니다.",
+        "auto": "자동",
+        "playback": "음성 전송 방식",
+        "pcm": "PCM 스트림 (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "스트리밍 게이트웨이 (stream=true)",
+        "file": "오디오 파일",
+        "format": "오디오 형식",
+        "formatHint": "자동차는 자동 재생 모드에서 24 kHz 모노 PCM를 처음으로 삼는다. 파일 형식을 선택하면 세그먼트로 재생할 수 있습니다.",
+        "omitVoice": "음성 지정을 생략하고 서버 기본값 사용",
+        "omitSpeed": "속도 지정 생략",
+        "inherit": "음성 설정 사용",
+        "handshake": "실시간 연결 모수",
+        "intent": "OpenAI (의도)",
+        "model": "게이트웨이(의도 + 모델)",
+        "language": "음성 인식 언어",
+        "languageHint": "비어 있는 경우에 자동 탐지, e.g. zh 또는 ko",
+        "prompt": "음성 인식 프롬프트",
+        "temperature": "파일 음성 인식 온도(0~1)",
+        "parameters": "추가 요청 매개 변수 (JSON)",
+        "parametersHint": "제공업체별 필드를 추가하세요. 인증 정보와 위에서 설정한 필드는 제외하세요.",
+        "invalid": "모델, 오디오 또는 기타 예약 필드없이 JSON 개체를 입력하십시오."
       }
     },
     "imageMethod": {
@@ -3749,7 +3912,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "태그 관리",
+      "manage": "태그 편집",
       "help": "태그를 여러 개 선택하세요. Ideas/Music처럼 /로 중첩할 수 있습니다. 기본 태그는 저장 대상으로 유지됩니다. 변경하려면 태그 이동을 사용하세요. 변경 사항은 저장할 때 적용됩니다.",
       "primary": "기본색",
       "search": "태그 검색 또는 만들기",
@@ -3893,8 +4056,38 @@
         "moreActions": "작업 더 보기",
         "tag": "태그",
         "discardTitle": "저장되지 않은 변화를 버리는 것?",
-        "discardDescription": "이 페이지를 떠난 후 변경 사항은 저장되지 않습니다.",
-        "discard": "변경사항을 폐기"
+        "discardDescription": "이 글을 편집하거나 삭제할 수 있습니다.",
+        "discard": "변경사항을 폐기",
+        "bodyTools": "콘텐츠 도구",
+        "copyBody": "내용 복사",
+        "exportBody": "내용 내보내기",
+        "openOriginalPage": "원본 페이지 열기",
+        "recognizeText": "텍스트 인식",
+        "recognitionChanged": "인식 중에 기록이 변경됩니다. 그것을 검토하고 다시 시도하십시오.",
+        "regeneratingDescription": "설명 재생...",
+        "imageBody": "텍스트",
+        "imageView": "이미지",
+        "imageViewMode": "기록 보기",
+        "showImageDescription": "이미지 설명 표시",
+        "hideImageDescription": "이미지 설명 숨기기",
+        "editImageConflict": "이미지가 변경되었습니다. 최신 이미지를로드하기 위해이 기록을 다시 엽니다.",
+        "editImageProcessing": "이미지는 여전히 처리되고 있습니다. 순간에 다시 저장하십시오.",
+        "editDescription": "설명 편집",
+        "descriptionHelp": "설명은 기록 목록 및 탭에서 나타납니다.",
+        "descriptionLoadFailed": "기록 설명을 적재할 수 없습니다.",
+        "descriptionChanged": "설명이 변경 될 수 있습니다. 최신 버전을 로드하기 위해 편집기를 엽니다.",
+        "backToTop": "맨 위로",
+        "classification": "태그",
+        "copySource": "경로 복사",
+        "todoTitle": "제목",
+        "todoNotes": "노트",
+        "todoNotesPlaceholder": "노트를 추가...",
+        "linkUrl": "URL",
+        "readOnly": "읽기 전용",
+        "emptyContent": "내용 없음",
+        "saveFailed": "저장할 수 없습니다",
+        "retrySave": "저장 다시 시도",
+        "previewImage": "이미지 미리보기"
       },
       "type": {
         "scan": "스캔",
@@ -3985,7 +4178,10 @@
         "cancel": "취소",
         "selectTag": "태그를 선택",
         "completed": "완료됨",
-        "uncompleted": "완료되지 않은"
+        "uncompleted": "미완료",
+        "status": "상태",
+        "markCompleted": "완료로 표시",
+        "markUncompleted": "미완료로 표시"
       },
       "clipboard": {
         "detectedImage": "클립보드 이미지 감지",
@@ -4252,11 +4448,10 @@
         "noPrompt": "프롬프트가 설정되지 않았습니다",
         "configureModel": "구성 모델",
         "recentConversations": "최근 의 대화",
-        "deleteConversation": "대화 를 삭제",
         "conversationHistory": "이력",
         "viewMore": "더 보기",
         "messages": "메시지",
-        "searchPlaceholder": "검색 대화...",
+        "searchPlaceholder": "제목 또는 메시지 검색",
         "noMatchingConversations": "일치하는 대화가 발견되지 않았습니다",
         "noConversationHistory": "아직 대화 기록이 없습니다",
         "quickPrompts": {
@@ -4280,13 +4475,19 @@
         "unlockContext": "컨텍스트 고정 해제",
         "removeContext": "컨텍스트 제거",
         "placeholder": {
-          "default": "메세지를 입력해...",
+          "default": "질문 또는 메모를 문서로 설정하십시오...",
           "pending": "메시지를 입력하고, 대기 목록에 조정합니다.",
           "approval": "대기 중인 작업을 대체할 수정 지침을 입력하세요...",
           "noApiKey": "API 키가 설정되지 않고 AI 채팅을 사용할 수 없습니다.",
           "on": "인공지능 제안",
           "off": "인공지능 제안이 종료되었습니다",
-          "noPrimaryModel": "기본 모델이 설정되어 있지, 인공지능 채팅을 사용할 수 없습니다."
+          "noPrimaryModel": "기본 모델이 설정되어 있지, 인공지능 채팅을 사용할 수 없습니다.",
+          "chat": "대화하고 싶으신가요?",
+          "write": "오늘 작성하고 싶으신가요?",
+          "create": "질문, 메모를 구성, 또는 기사를 작성...",
+          "task": "질문 또는 작업 설명...",
+          "help": "어떻게 도와드릴까요?",
+          "shortcuts": "질문을, 유형 @ 참조 내용 또는 / 기술을 사용하려면"
         },
         "translate": {
           "tooltip": "번역",
@@ -4370,6 +4571,14 @@
           "clipboard": {
             "title": "클립보드 모니터링",
             "description": "클립보드 콘텐츠 자동 읽기"
+          },
+          "autoTitle": {
+            "title": "AI로 대화 제목 생성",
+            "description": "새로운 대화은 첫 번째 텍스트 메시지를 사용하여 현재 모델에 하나의 추가 요청을합니다. 임시 대화은 제외됩니다."
+          },
+          "autoLink": {
+            "title": "열린 콘텐츠 자동 연결",
+            "description": "대화의 현재 메모, 기록, 캔버스 또는 웹 페이지를 포함."
           }
         },
         "addAttachment": {
@@ -4654,6 +4863,26 @@
               "install_skill_node_dependencies": {
                 "title": "스킬 Node.js 패키지 설치",
                 "description": "패키지 설치 스크립트를 실행하지 않고 표시된 npm 패키지를 이 스킬의 전용 환경에 다운로드합니다."
+              },
+              "conversation_archive": {
+                "title": "대화 보관",
+                "description": "이 대화를 보관함으로 옮기고 모든 메시지를 유지합니다. 진행 중인 실행은 계속되며 이후 자동 실행은 일시 중지됩니다."
+              },
+              "conversation_restore": {
+                "title": "대화 복원",
+                "description": "이 대화를 대화 목록으로 되돌립니다. 연결된 작업은 직접 재개해야 합니다."
+              },
+              "conversation_create": {
+                "title": "대화 만들기",
+                "description": "조수는 새로운 대화에서 이러한 지침을 따를 것입니다. 현재 진행 상황을 추적할 수 있습니다.",
+                "handoff": "조수는 실행하지 않고 새로운 대화에서이 메시지를 저장할 것입니다.",
+                "conversationTitle": "대화 제목",
+                "content": "첫 번째 메시지"
+              },
+              "conversation_rename": {
+                "title": "대화 이름 변경",
+                "description": "AI는 이 대화의 제목을 업데이트합니다.",
+                "id": "대화 ID"
               }
             },
             "previewBefore": "변경 전",
@@ -4682,6 +4911,61 @@
             "retry": "다시 시도",
             "submitError": "제출할 수 없습니다. 다시 시도하세요.",
             "expiredDescription": "이 상호작용은 종료되었습니다. 현재 채팅에서 새로 시작하세요."
+          },
+          "editorProposedDiff": "제안된 변경 사항 보기",
+          "editorEditSkipped": "적용되지 않음",
+          "changes": {
+            "diff": "차이 보기",
+            "proposedDiff": "제안된 변경 사항",
+            "addedCount": "{count} 라인 추가",
+            "removedCount": "{count} 라인 제거",
+            "wrap": "자동 줄바꿈",
+            "unchanged": "내용이 변경되지 않습니다.",
+            "diffRegion": "파일 변경, 스크롤하여 검토",
+            "before": "변경 전",
+            "after": "변경 후",
+            "content": "내용",
+            "showContext": "{count}개의 변경된 선을 표시하십시오",
+            "hideContext": "문맥 접기",
+            "addedLine": "추가됨",
+            "removedLine": "삭제됨",
+            "contextLine": "문맥",
+            "hunkCount": "변경 구간: {count}",
+            "hunkPosition": "변경 사항 {current}/{total}",
+            "previous": "이전",
+            "next": "다음",
+            "showMoreChanges": "나머지 {count} 줄보기",
+            "noNewline": "마지막 줄에 줄바꿈 없음",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "파일 변경",
+            "fileCount": "이 실행의 파일: {count}",
+            "operationCount": "변화: {count}, 최신 첫번째",
+            "applied": "적용됨",
+            "not-applied": "적용되지 않음",
+            "cancelled": "취소; 이 변경은 적용되지 않았습니다",
+            "stale": "원래 내용 변경; 이 편집은 적용되지 않았습니다",
+            "unverified": "결과는 검증을 필요로 합니다. 현재 파일을 확인합니다.",
+            "unverifiedShort": "미확인",
+            "actualDiff": "실제 콘텐츠 차이",
+            "inlineUnavailable": "편집기 미리보기를 사용할 수 없습니다. 아래 변경 사항을 확인하세요.",
+            "reverted": "되돌림",
+            "created": "파일 생성",
+            "deleted": "파일 삭제",
+            "updated": "내용 업데이트됨",
+            "undo": "이 변경 사항 되돌리기",
+            "undoLatestFirst": "먼저 이 파일에 새로운 변경을 재생합니다.",
+            "undoHistoryUnsaved": "내용이 복원되었지만, 역 기록은 저장되지 않았습니다.",
+            "undoContentUnsaved": "편집기 내용이 복원되었지만 파일에 저장되지 않았습니다. 닫기 전에 그것을 저장하십시오.",
+            "undoRefreshIncomplete": "내용이 복원되었지만 인터페이스는 상쾌하지 않았습니다. 그것을 확인하기 위해 파일을 엽니다.",
+            "undoReason": {
+              "changed": "파일에는 더 새로운 변화가 있습니다. 그래서 아무것도 싫었다.",
+              "workspace": "이 변경을 반전하기 위해 원래 작업 공간으로 돌아갑니다.",
+              "unavailable": "이 변경은 지금 바로 복원 할 수 없습니다.",
+              "failed": "뒤로 완료하지 않았다. 나중에 다시 시도하십시오.",
+              "busy": "반전하기 전에 완료하기 위해 현재 작업을 기다립니다."
+            },
+            "stalePreview": "내용이나 편집기 모드가 변경되었습니다. 제안을 취소하고 변경 사항을 다시 생성하세요."
           }
         },
         "fileLink": {
@@ -4786,7 +5070,9 @@
         "loading": "로딩",
         "stop": "재생 중지",
         "copy": "복사",
-        "copied": "복사"
+        "copied": "복사",
+        "speechFallback": "이 읽기에 대한 시스템 음성을 사용합니다.",
+        "speechFailed": "소리 내어 읽을 수 없습니다. 음성 설정을 확인하거나 나중에 다시 시도하세요."
       },
       "ragSources": {
         "label": "참조: {sources}",
@@ -4805,7 +5091,9 @@
         "tagLabel": "태그 {id}",
         "skillsUsed": "{count, plural, one {스킬 #개 사용함} other {스킬 #개 사용함}}",
         "expandDescription": "설명을 확장",
-        "collapseDescription": "설명 접기"
+        "collapseDescription": "설명 접기",
+        "recordUnavailable": "이 장치에서 사용할 수 없는 원본 기록",
+        "sourceUnavailable": "이 장치에서 사용할 수없는 원본 소스"
       },
       "preview": {
         "close": "닫기",
@@ -4943,6 +5231,197 @@
           "OPEN_FAILED": "시스템에서 이 파일을 열 수 없습니다. 호환되는 앱이 설치되어 있는지 확인하세요.",
           "SAVE_FAILED": "선택한 위치에 파일을 복사할 수 없습니다. 다시 시도하세요."
         }
+      },
+      "schedule": {
+        "tab": "작업",
+        "empty": "아직 작업 없음",
+        "emptyHint": "대화에서 “매일 오전 9시에 검은 신화 뉴스를 검색하고 요약을 노트로 저장해 줘”라고 요청해 보세요.",
+        "create": "작업 만들기",
+        "edit": "작업 편집",
+        "manage": "작업 관리",
+        "running": "실행 중",
+        "paused": "일시 중지됨",
+        "ended": "종료됨",
+        "scheduled": "활성화됨",
+        "next": "다음 실행 {time}",
+        "last": "마지막 실행 {time} · {status}",
+        "status": {
+          "completed": "완료",
+          "empty": "새 소식 없음",
+          "failed": "실패",
+          "stopped": "중지됨"
+        },
+        "autoPaused": "세 번 연속 실패하여 일시 중지했습니다. 재개하기 전에 설정을 확인하세요.",
+        "run": "지금 실행",
+        "preview": "시험 실행",
+        "pause": "작업 일시 중지",
+        "resume": "작업 재개",
+        "skip": "다음 실행 건너뛰기",
+        "remove": "작업 삭제",
+        "confirm": {
+          "run": "“{title}”을 실행합니까? 이것은 저장된 지시, 모형 및 허가를 사용하고 형성된 대로 주를 저장합니다.",
+          "preview": "“{title}”에 대한 저장된 지침을 테스트합니까? 선택된 모델과 권한을 사용합니다. 결과가 메모를 작성하지 않고 대화에 남아있다.",
+          "skip": "다음 실행을 건너 뛰기 “{title}”? 마지막으로 실행되면 작업이 종료됩니다.",
+          "remove": "“{title}” 작업을 삭제할까요? 대화와 저장된 노트는 유지됩니다."
+        },
+        "done": {
+          "pause": "작업을 일시 중지했습니다",
+          "resume": "작업을 재개했습니다",
+          "skip": "다음 실행을 건너뛰었습니다",
+          "remove": "작업을 삭제했습니다"
+        },
+        "repeat": "반복",
+        "frequency": {
+          "once": "한 번",
+          "interval": "시간 간격",
+          "daily": "매일",
+          "weekdays": "월–금",
+          "weekly": "매주",
+          "monthly": "매월"
+        },
+        "time": "현지 시간",
+        "date": "실행 날짜",
+        "pickTime": "시간 선택",
+        "pickDate": "날짜 선택",
+        "hour": "시",
+        "minute": "분",
+        "clearDate": "날짜 지우기",
+        "hours": "실행 간격(시간)",
+        "everyHours": "{count}시간마다",
+        "days": "요일",
+        "monthDay": "매월 실행일",
+        "lastDay": "매월 마지막 날",
+        "monthlyDay": "매월 {day}일",
+        "shortMonth": "이 날짜없이 달은 건너 뛸 것입니다.",
+        "prompt": "각 실행에 대한 지침",
+        "example": "최근 Black Myth 뉴스를 찾아 소스 링크로 각 이야기를 요약하고 이전에보고 된 항목을 건너 뛰십시오.",
+        "access": "권한",
+        "none": "없음",
+        "requireWeb": "웹 검색",
+        "requireWebHint": "검색 공급자로 보내질 수 있습니다. 선택한 모델에 대한 웹 검색 활성화. 실패한 검색은 주 생성을 건너뛰게 됩니다.",
+        "readWorkspace": "작업 공간 읽기",
+        "readWorkspaceHint": "노트와 기록에 대한 읽기 전용 접근을 허용합니다. 관련 콘텐츠가 선택한 모델로 전송됩니다.",
+        "saveTo": "저장 위치",
+        "chatOnly": "대화에만 저장",
+        "rootFolder": "루트 폴더",
+        "noteIn": "노트 · {folder}",
+        "note": "Markdown 노트로 저장",
+        "folder": "작업 공간 폴더",
+        "createFolderTitle": "폴더를 만들고 작업을 활성화합니까?",
+        "createFolderDescription": "“{folder}”이 작업 공간에서 존재하지 않습니다. 이것은 그것과 어떤 누락된 부모 폴더를 만들 것입니다.",
+        "createFolderAndSave": "생성 및 활성화",
+        "createFolderFailed": "폴더를 만들 수 없습니다. 경로와 작업 공간 쓰기 권한을 확인하세요.",
+        "root": "루트에 저장하려면 비워 두세요",
+        "fileName": "파일 이름",
+        "insertToken": "삽입 파일 이름 변수 {token}",
+        "path": "미리보기 {path}. 중복 이름은 번호를 얻습니다.",
+        "template": "(선택) Markdown 템플릿을 선택하십시오",
+        "clearTemplate": "템플릿 제거",
+        "templateHint": "템플릿은 형식 참조로 선택한 모델로 전송됩니다.",
+        "advanced": "더 많은 설정",
+        "optionsHint": "모델, 알림 및 놓친 실행",
+        "until": "{date}까지",
+        "model": "대화 모델",
+        "primary": "기본 모델 사용",
+        "notifications": "알림",
+        "notify": {
+          "new": "결과 또는 실패",
+          "always": "모든 실행",
+          "errors": "실패 시에만",
+          "silent": "끄기"
+        },
+        "missedRuns": "놓친 실행",
+        "missed": {
+          "once": "한 번만 보충 실행",
+          "skip": "5 분 후에 건너 뛰기",
+          "merge": "놓친 기간 합치기"
+        },
+        "endDate": "끝 날짜, (선택)",
+        "stopWhen": "중지 조건(선택 사항)",
+        "stopHint": "예를 들어, 릴리스 날짜가 공식 인 경우 중지",
+        "runtimeInfo": "작업 실행 방법",
+        "local": "현재 기기의 작업 공간에서 실행합니다. NoteGen을 열어 두고 모바일에서는 앱을 화면에 표시하세요. 놓친 실행은 설정에 따라 처리하며 세 번 연속 실패하면 작업이 일시 중지됩니다.",
+        "checkEndDate": "다음 실행은 끝일 과거입니다. 더 많은 설정에서 변경.",
+        "noNext": "미래 실행 시간 선택",
+        "confirmSave": "저장 및 활성화",
+        "saved": "작업 저장 및 활성화",
+        "busy": "작업을 편집할 수 있습니다.",
+        "invalid": "날짜, 시간 및 지시를 확인하십시오. 지침은 최대 32,000 문자를 포함 할 수 있습니다.",
+        "invalidPath": "폴더 및 파일 이름을 확인합니다. 위의 변수만 사용합니다.",
+        "invalidFolder": "접근 가능한 작업 공간 폴더를 선택하세요. 파일과 심볼릭 링크는 사용할 수 없습니다.",
+        "invalidTemplate": "작업 공간에서 내용이 있는 16,000자 이하의 Markdown 파일을 선택하세요.",
+        "noModel": "모델 설정에서 사용할 수 있는 대화 모델을 선택하십시오.",
+        "noWeb": "선택한 모델에서 웹 검색을 켜거나 권한에서 웹 검색을 끄세요.",
+        "changed": "대화 또는 작업 공간이 변경되었습니다. 작업 설정을 다시 엽니다.",
+        "actionFailed": "작업을 완료 할 수 없습니다. 작업 설정을 확인하고 다시 시도하십시오."
+      },
+      "history": {
+        "viewAll": "모두 보기",
+        "current": "현재",
+        "activeCount": "진행 중인 대화: {count, number}",
+        "unreadCount": "새 결과: {count, number}",
+        "queued": "대기 중 {count}개",
+        "messageCount": "메시지: {count, number}",
+        "actions": "“{title}” 관리",
+        "rename": "대화 이름 변경",
+        "suggest": "제목 추천",
+        "suggestHint": "첫 번째 텍스트 메시지에서 제목을 제안하기 위해 현재 모델에 문의하십시오. 신청할 수 있습니다.",
+        "suggestFailed": "제목을 알 수 없습니다. 모델 및 대화 내용을 확인하고, 또는 제목을 수동으로 입력합니다.",
+        "historyTab": "대화",
+        "archivedTab": "보관함",
+        "showChats": "대화 보기 ({count})",
+        "showArchive": "보관된 대화 보기 ({count})",
+        "archive": "보관",
+        "restore": "복원",
+        "undo": "실행 취소",
+        "archived": "대화를 보관했습니다",
+        "archivedNamed": "“{title}” 대화를 보관했습니다",
+        "archivedSchedule": "“{title}” 대화를 보관하고 연결된 작업을 일시 중지했습니다",
+        "restoredSchedule": "대화를 복원했습니다. 연결된 작업은 자동으로 재개되지 않습니다. 대화 상단에서 관리하세요.",
+        "archivedAt": "보관 일시 {time}",
+        "restoreNamed": "“{title}” 복원",
+        "restored": "대화 목록으로 복원했습니다",
+        "deletePermanently": "영구 삭제",
+        "deleteTitle": "“{title}”을(를) 영구 삭제할까요?",
+        "deleteDescription": "대화와 모든 메시지, 연결된 작업을 영구 삭제합니다. 되돌릴 수 없습니다. 저장된 노트는 유지됩니다.",
+        "deleted": "대화를 영구 삭제했습니다",
+        "deleteBusy": "이 대화은 여전히 진행 중입니다. 현재 실행을 중지하거나 대화을 삭제하기 전에 완료 할 때까지 기다립니다.",
+        "deleteFailed": "대화을 삭제할 수 없습니다. 다시 시도하십시오.",
+        "noArchive": "보관된 대화가 없습니다",
+        "archiveHint": "대화 메뉴에서 아카이브를 선택합니다. 다음 열 수 있습니다, 복원, 또는 영구적으로 여기에 삭제.",
+        "archiveNotice": "이 대화은 아카이브입니다. 계속 복원.",
+        "runSavedTask": "위의 지시를 실행",
+        "taskNotStarted": "아직 실행되지 않았습니다. 이 대화을 실행합니다.",
+        "actionFailed": "대화를 업데이트하지 못했습니다. 다시 시도하십시오.",
+        "openFailed": "대화를 열 수 없습니다. 다시 시도하십시오.",
+        "openCreated": "열기",
+        "previewFailed": "메시지는 사용할 수 없습니다. 당신은 여전히 제목으로 검색 할 수 있습니다.",
+        "emptyHint": "저장된 대화은 첫 번째 메시지를 보낸 후 여기에 나타납니다.",
+        "leaveTemporary": "이 임시 대화에서 나갈까요?",
+        "switch": "대화 전환",
+        "groups": {
+          "attention": "입력을 필요로 합니다",
+          "running": "실행 중",
+          "unread": "새로운 결과",
+          "pinned": "고정됨",
+          "week": "최근 7일",
+          "earlier": "이전"
+        },
+        "status": {
+          "idle": "대기 중",
+          "analyzing_images": "이미지 읽는 중",
+          "preparing_context": "준비 중",
+          "thinking": "생각 중",
+          "calling_tool": "도구 사용",
+          "waiting_approval": "승인 필요",
+          "waiting_answer": "답변 필요",
+          "applying_change": "편집 중",
+          "recovering": "복구하기",
+          "steering": "조정 중",
+          "completed": "완료",
+          "stopped": "중지됨",
+          "failed": "실패"
+        }
       }
     },
     "tag": {
@@ -5031,7 +5510,12 @@
       "fileType": "캔버스 파일",
       "defaultTitle": "가져온 캔버스",
       "success": "캔버스를 가져왔습니다",
-      "error": "이 파일을 가져오지 못했습니다"
+      "error": "이 파일을 가져오지 못했습니다",
+      "mermaid": {
+        "header": "Mermaid 다이어그램을 flowchart 또는 graph으로 시작하면 방향이 flowchart TD과 같습니다.",
+        "syntax": "라인 {line}는 지원되지 않았거나 잘못된 Mermaid 구문을 포함합니다.",
+        "empty": "Mermaid 다이어그램에는 노드가 없습니다."
+      }
     },
     "untitled": "제목이 없는 캔버스",
     "more": "작업 더 보기",
@@ -5473,7 +5957,7 @@
         "menuLabel": "표시 및 재조정",
         "dragHandle": "드래그하여 순서 변경: {section}",
         "reset": "기본값 복원",
-        "resetOnboarding": "시작 안내 다시 보기",
+        "resetOnboarding": "안내 다시 시작",
         "sections": {
           "actions": "신속한 행동",
           "onboarding": "시작하기",
@@ -5501,73 +5985,68 @@
         }
       },
       "onboarding": {
-        "title": "시작 안내",
-        "subtitle": "이 세 가지 작업을 통해 NoteGen의 핵심 흐름을 배울 수 있습니다.",
-        "start": "시작",
-        "viewHint": "힌트를 보여줘",
+        "title": "시작하기",
+        "start": "기록 버튼 찾기",
         "continue": "계속",
         "completed": "완료",
-        "allDone": "시작 안내의 모든 작업을 마쳤습니다. NoteGen의 핵심 작업 흐름을 모두 경험했습니다.",
-        "stepLabel": "작업 ({current}/{total})",
-        "stepCompletedLabel": "완료된 작업 ({current}/{total})",
+        "allDone": "자주 묻는 질문 레코드를 저장하고 메모를 정리하고 에이전트로 편집했습니다.",
         "afterOrganizeDialog": {
-          "title": "완료된 작업 (2/3)",
-          "description": "음반을 메모로 바꾸고 싶으세요?",
-          "confirm": "계속",
-          "cancel": "나중에"
+          "title": "연습용 노트를 저장했습니다",
+          "description": "다음으로 에이전트를 사용하여이 노트를 중국어와 영어에서 이중 언어를 만들기.",
+          "confirm": "이중 언어 번역 시도",
+          "cancel": "나중에 계속"
         },
         "agentPrompt": {
-          "label": "예시 프롬프트",
-          "use": "이 프롬프트 사용",
           "intro": "연습용 메모 ‘{path}’를 중국어와 영어가 함께 있는 버전으로 바꿔 주세요. 원문은 그대로 두고 각 문단 뒤에 해당 번역문을 추가해 주세요. 이 메모만 수정해 주세요.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "unavailable": "시작 안내 목록에서 연습용 노트를 다시 여세요.",
+          "retry": "에이전트는 메모를 편집하지 않았다. 당신은 표본을 다시 보낼 수 있습니다."
         },
         "steps": {
           "createRecord": {
-            "title": "첫 기록 만들기",
-            "desc": "샘플 기록를 저장하고 빠른 캡처가 사는 곳을 알아보세요."
+            "title": "텍스트 기록 저장",
+            "desc": "샘플을 시도하거나 자신의 텍스트로 교체하십시오.",
+            "shortTitle": "기록"
           },
           "organizeNote": {
-            "title": "메모로 정리해",
-            "desc": "그 음반을 구조화된 메모로 바꾸세요."
+            "title": "기록을 메모로 설정",
+            "desc": "AI를 사용하여 저장 된 레코드에서 Markdown 노트를 만듭니다.",
+            "shortTitle": "정리"
           },
           "aiPolish": {
-            "title": "에이전트로 이중 언어 번역하기",
-            "desc": "인공지능 에이전트를 사용하여 방금 정리한 메모를 양언어 버전으로 변환합니다."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "첫 번째 기록이 저장되었습니다.",
-            "desc": "지금 당신은 빠른 포획이 사는 곳도 알고 있습니다."
-          },
-          "organize-note": {
-            "title": "당신의 기록은 이제 메모입니다",
-            "desc": "다음으로, 인공지능을 사용하여 메모를 수정해보세요."
-          },
-          "ai-polish": {
-            "title": "노트에서 에이전트를 사용했습니다",
-            "desc": "캡처에서 노트 조직, 에이전트 지원 처리까지의 흐름을 완료했습니다."
+            "title": "노트를 두 언어로 만들기",
+            "desc": "대화에서 샘플을 보내 주시면 에이전트가 작성한 메모를 편집할 수 있습니다.",
+            "shortTitle": "번역"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "이것은 빠른 기록 입력입니다",
-            "desc": "여기 클릭하면 텍스트 캡처를 열 수 있습니다. 샘플 기록를 미리 로드하여 즉시 저장할 수 있습니다."
+            "title": "텍스트 캡처",
+            "desc": "제목 표시줄에서 텍스트를 클릭합니다. 샘플을 편집 한 다음 저장하십시오."
           },
           "organize-note": {
-            "title": "이 버튼은 기록들을 메모로 정리합니다",
-            "desc": "캡처된 기록을 전체 마크다운 메모로 바꾸기 위해 사용하세요"
+            "title": "AI로 기록 구성",
+            "desc": "왼쪽 사이드바에서 노트를 구성합니다. 저장된 기록은 당신을 위해 선정될 것입니다."
           },
           "ai-polish": {
-            "title": "방금 만든 노트에서 여기의 에이전트를 사용하세요",
-            "desc": "채팅에 샘플 프롬프트를 삽입하고 보내십시오. 에이전트는 현재 메모를 기반으로 한 양언어 버전을 생성합니다."
+            "title": "대화에 샘플 보내기",
+            "desc": "대화 입력이 초안, 첨부 파일, 또는 참조가 없을 때 샘플이 나타납니다. 결제 및 결제"
           }
-        }
+        },
+        "progress": "{completed} 의 {total} 완전한",
+        "status": {
+          "current": "다음",
+          "pending": "대기 중"
+        },
+        "configureModel": "대화 모델을 선택하십시오.",
+        "modelRequired": "대화 모델을 선택하여 조직 또는 번역을 계속합니다.",
+        "recreateRecord": "다시 기록",
+        "recreateNote": "다시 구성",
+        "artifactMissing": "당신의 연습 내용은 사용할 수 없습니다. 이 단계를 계속 반복하십시오.",
+        "workspaceMismatch": "연습 내용은 다른 작업 공간에 있습니다. 계속 또는 시작으로 다시 전환합니다.",
+        "restartInWorkspace": "여기서 다시 시작",
+        "openPracticeFailed": "이 단계를 열 수 없습니다. 다시 시도하십시오.",
+        "dismissHint": "도움말 닫기",
+        "sampleRecord": "이번 주 내가 그들을 작성하기 위해 시도하기 전에 아래로 생각하고 싶습니다.\n\n무언가가 마음에 올 때, 나는 한 문장을 저장하고 나중에 정렬 할 것입니다.\n\n금요일에 나는 주 레코드를 통해 10 분 독서를 보내고, 관련 아이디어를 그룹화하고 짧은 메모로 그들 중 하나를 돌릴 수 있습니다."
       }
     },
     "unsupportedFile": {
@@ -5794,7 +6273,11 @@
         "autoCalcEnabled": "자동 벡터 계산이 가능",
         "autoCalcDisabled": "자동 벡터 계산이 비활성화",
         "settingFailed": "설정 실패",
-        "confirmDeleteVectors": "파일 {count}개의 벡터를 삭제할까요?"
+        "confirmDeleteVectors": "파일 {count}개의 벡터를 삭제할까요?",
+        "copyPath": "경로 복사",
+        "copyRelativePath": "상대 경로 복사",
+        "pathCopied": "경로를 복사했습니다",
+        "copyPathFailed": "경로 복사 실패"
       },
       "folderView": {
         "vectorDbNotEnabled": "벡터 데이터베이스가 활성화되지 않았습니다",
@@ -5888,11 +6371,23 @@
         "rag": "RAG 인덱스",
         "sync": "파일 동기화",
         "wikiWorking": "원본 내용 편찬 중",
-        "wikiIdle": "진행 중인 편찬 없음",
         "ragWorking": "인덱스 업데이트 중",
         "ragIndexed": "인덱스 사용 가능",
         "ragIdle": "아직 인덱스 없음",
-        "ragIndexedCount": "문서 {count}개 인덱싱됨"
+        "ragIndexedCount": "문서 {count}개 인덱싱됨",
+        "wikiUpdating": "정리 완료, 업데이트 중",
+        "wikiUnorganized": "아직 구성되지 않음",
+        "wikiLoading": "Wiki 상태 확인 중",
+        "wikiUnknown": "Wiki 상태 사용 불가",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {정리됨: {count}} other {정리됨}}",
+          "stale": "{kind, select, folder {업데이트 대기 중: {count}} other {업데이트 대기 중}}",
+          "pending": "{kind, select, folder {정리 대기 중: {count}} other {정리 대기 중}}",
+          "failed": "{kind, select, folder {정리 실패: {count}} other {정리 실패}}",
+          "updateFailed": "{kind, select, folder {업데이트 실패: {count}} other {업데이트 실패}}",
+          "unavailable": "{kind, select, folder {출처를 사용할 수 없음: {count}} other {출처를 사용할 수 없음}}",
+          "archived": "{kind, select, folder {보관됨: {count}} other {보관됨}}"
+        }
       }
     },
     "editor": {
@@ -6138,6 +6633,35 @@
       "builtinDesc": "무료 실시간 인식",
       "model": "AI 모델 음성 인식",
       "modelDesc": "STT 모델이 더 정확해야 합니다"
+    },
+    "voiceInput": "음성 입력",
+    "partialTranscriptSaved": "자주 묻는 질문 전송하기 전에 당신의 초안에서 부분적인 성적표를 검토하십시오.",
+    "voiceGesture": "로그인 또는 회원가입",
+    "openingMic": "시작 마이크...",
+    "releaseTranscribe": "손을 떼면 텍스트로 변환하고 위로 밀면 취소합니다",
+    "releaseCancel": "취소, 슬라이드 백업을 계속 기록",
+    "transcribeAndSend": "텍스트로 변환 후 보내기",
+    "pauseRecording": "녹음 재생 일시 중지",
+    "resumeRecording": "녹음 재개",
+    "finishRecording": "녹음 중지 후 텍스트로 변환",
+    "readSelection": "선택 영역 소리 내어 읽기",
+    "readDocument": "선택 영역 또는 문서 전체 소리 내어 읽기",
+    "nothingToRead": "읽을 텍스트가 없습니다",
+    "transcriptionLimit": "NoteGen STT 제한 도달. 나중에 다시 시도하거나 자신의 모델을 사용합니다.",
+    "transcriptionTooLarge": "NoteGen STT는 25 MB까지 오디오 파일을 지원합니다.",
+    "playback": {
+      "label": "녹음 재생",
+      "play": "녹음 재생하기",
+      "pause": "녹음 재생 일시 중지",
+      "progress": "재생 위치",
+      "elapsed": "{time} 경과",
+      "skipBackward": "{seconds}초 뒤로",
+      "skipForward": "{seconds}초 앞으로",
+      "options": "재생 옵션, {rate} ×",
+      "currentSpeed": "재생 속도, {rate} ×",
+      "loading": "녹음 불러오는 중…",
+      "unavailable": "녹음을 할 수 없습니다.",
+      "retry": "녹음 다시 불러오기"
     }
   },
   "quickRecord": {
@@ -6481,6 +7005,26 @@
         "placeholder": "AI 지시 입력",
         "submit": "실행"
       }
+    },
+    "diskReload": {
+      "action": "디스크에서 다시 불러오기",
+      "changed": "이 파일은 디스크에 변경됩니다. 편집은 다시로드하기 전에 저장해야합니다.",
+      "changedAgain": "파일이 다시 바뀌었습니다. 새 버전을 확인하시기 바랍니다.",
+      "copy": "편집은 {fileName}에서 저장됩니다.",
+      "empty": "디스크의 파일이 비어 있습니다. 다시 불러오면 화면의 텍스트가 지워집니다.",
+      "keep": "현재 편집 유지",
+      "reload": "다시 불러오기",
+      "unchanged": "디스크의 파일이 변경되지 않았습니다.",
+      "reloaded": "디스크에서 다시로드.",
+      "busy": "편집 또는 저장은 여전히 진행 중입니다. 당신의 텍스트는 변경되지 않습니다. 다시 한번 시도해 보세요.",
+      "collaborating": "실시간 공동 작업 중에는 동기화 기능이 문서를 관리하므로 디스크에서 다시 불러올 수 없습니다.",
+      "copyUnavailable": "편집의 저장된 복사본을 확인할 수 없습니다. 취소 된 재로드.",
+      "failed": "파일을 읽을 수 없습니다. 당신의 텍스트는 변경되지 않습니다. 파일이 존재하고 UTF-8 텍스트를 포함합니다."
+    },
+    "externalSave": {
+      "title": "이 메모는 디스크에 바뀝니다",
+      "description": "편집은 {fileName}에 별도로 저장되었습니다.",
+      "failed": "이 메모를 저장 할 수 없습니다. 당신의 편집은 열려있습니다. 글쓰기 액세스 및 재스트를 확인합니다."
     }
   },
   "editorWindow": {
@@ -6637,8 +7181,8 @@
       "sessionExpiredHint": "자동 동기화가 일시 중지되었습니다. 이 기기에 저장된 변경 사항을 계속 동기화하려면 다시 로그인하세요.",
       "confirmationRequired": "동기화 설정 확인 필요",
       "confirmationHint": "동기화를 시작하기 전에 서버 및 작업 공간 연결을 확인하세요.",
-      "offline": "서버 연결 대기 중",
-      "offlineHint": "일시적으로 서버에 연결할 수 없습니다. 연결이 복구되면 이 기기에 저장된 변경 사항을 계속 동기화합니다.",
+      "offline": "장치 오프라인",
+      "offlineHint": "이 장치는 오프라인입니다. 저장된 변경은 다시 연결될 때 동기화될 것입니다.",
       "statusUnavailable": "동기화 상태를 확인할 수 없습니다",
       "statusUnavailableHint": "모든 변경 사항이 동기화되었는지 확인할 수 없습니다. 재시도하거나 동기화 설정에서 연결을 확인하세요.",
       "attentionRequired": "일부 동기화 항목을 확인해야 합니다",
@@ -6657,8 +7201,15 @@
       "signInAgain": "다시 로그인",
       "viewStatus": "동기화 상태 보기",
       "syncNow": "지금 동기화",
-      "preparing": "동기화 준비 중"
-    }
+      "preparing": "동기화 준비 중",
+      "serverInstanceChanged": "서버 인스턴스 변경됨",
+      "serverInstanceChangedHint": "동기화 설정에서 서버가 초기화되거나 교체되었는지 확인하고 다시 연결하세요.",
+      "protocolMismatch": "호환되지 않는 동기화 프로토콜",
+      "protocolMismatchHint": "NoteGen 또는 서버가 호환되는 버전으로 업데이트 한 다음 체크를 다시 실행합니다.",
+      "realtimeFallback": "실시간 연결 주소가 올바르지 않습니다. 주기적으로 확인하여 동기화를 계속합니다."
+    },
+    "enableSync": "동기화 설정",
+    "details": "동기화 세부 정보"
   },
   "quickRecordWindow": {
     "loadError": "캡처 설정을 로드할 수 없었어요 다시 시도해 보세요",
@@ -6666,7 +7217,17 @@
     "retry": "다시 시도"
   },
   "editorImage": {
-    "changedOnDisk": "동기화 또는 다른 작업으로 이미지가 갱신되었습니다. 다시 열어 편집하고 저장하세요."
+    "changedOnDisk": "동기화 또는 다른 작업으로 이미지가 갱신되었습니다. 다시 열어 편집하고 저장하세요.",
+    "crop": "자르기",
+    "applyCrop": "자르기 적용",
+    "moreTools": "더 많은 이미지 도구",
+    "rotate": "회전",
+    "flipHorizontal": "좌우 뒤집기",
+    "flipVertical": "상하 뒤집기",
+    "reset": "초기화",
+    "preview": "이미지 미리보기",
+    "loadError": "이미지를로드 할 수 없습니다.",
+    "saveError": "이미지를 저장할 수 없습니다"
   },
   "common": {
     "noteGenFree": "무료",
@@ -6734,25 +7295,36 @@
     "jump": "변경 {index}(으)로 이동",
     "inserted": "추가됨",
     "removed": "삭제됨",
-    "replaced": "교체됨"
+    "replaced": "교체됨",
+    "attributes": "속성 변경",
+    "before": "변경 전",
+    "after": "변경 후",
+    "imageLoading": "이미지 불러오는 중…",
+    "imageError": "이미지 사용 불가. 소스 경로 검토.",
+    "linkUrl": "링크 주소",
+    "imageSource": "이미지 소스",
+    "imageDescription": "이미지 설명",
+    "title": "제목",
+    "reviewing": "리뷰 에이전트 변경. 문서는 일시적으로 읽기 전용입니다.",
+    "returnToEditing": "수정 및 수정"
   },
   "wiki": {
     "title": "지식 베이스",
-    "description": "LLM Wiki로 자료를 Markdown 파일로 정리합니다. 자료가 많아지면 RAG 의미 검색을 별도로 활성화할 수 있습니다.",
+    "description": "LLM Wiki로 노트를 Markdown 파일로 정리하세요. 자료가 늘어나면 RAG 의미 검색을 별도로 켤 수 있습니다.",
     "open": "Wiki 폴더 열기",
     "enabled": "LLM Wiki 활성화",
     "model": "정리 모델",
     "modelDescription": "기본적으로 주 모델을 사용하거나 전용 모델을 선택할 수 있습니다.",
     "inheritModel": "주 모델 사용",
     "scopeTitle": "자료 범위",
-    "scopeDescription": "AI가 정리할 자료를 선택하세요. 시작 후 새 내용과 편집 사항이 Wiki에 자동으로 반영됩니다.",
+    "scopeDescription": "메모 또는 폴더를 선택하여 구성합니다. 시작하면 새로운 수정 된 메모가 Wiki을 자동으로 업데이트합니다.",
     "scopeKind": "자료 유형",
     "scopeItem": "자료 선택",
     "scopeSearch": "자료 필터링",
     "addScope": "범위에 추가",
     "removeScope": "범위에서 제거",
     "scopeEmpty": "선택된 자료 없음",
-    "scopeEmptyDescription": "폴더, 노트, 기록 태그 또는 캔버스를 추가한 다음 정리를 시작하세요.",
+    "scopeEmptyDescription": "메모 또는 폴더를 추가하면 정리를 시작합니다.",
     "start": "정리 시작",
     "refreshEstimate": "예상 사용량 새로 고침",
     "estimate": "자료 {count}개, 입력 토큰 약 {tokens}개",
@@ -6816,7 +7388,7 @@
       "WIKI_INVALID_RESPONSE": "모델이 잘못된 형식을 반환했습니다. 다시 시도하거나 다른 모델을 선택하세요.",
       "WIKI_MODEL_NOT_CONFIGURED": "먼저 주 모델 또는 정리 모델을 구성하세요.",
       "WIKI_OUTPUT_TRUNCATED": "모델 출력이 잘렸습니다. 다시 시도하거나 출력 한도를 조정하세요.",
-      "WIKI_EMPTY_SOURCE": "자료에 정리할 텍스트가 없습니다.",
+      "WIKI_EMPTY_SOURCE": "이 소스를 건너 뛰기 때문에 텍스트가 없습니다.",
       "WIKI_SOURCE_CHANGED": "자료가 변경되어 다시 정리하기를 기다리고 있습니다.",
       "WIKI_SUMMARY_TOO_LARGE": "자료 요약이 너무 큽니다. 모델을 조정한 후 다시 시도하세요.",
       "WIKI_TOPIC_TOO_LARGE": "주제가 모델의 처리 용량을 초과합니다. 모델을 조정한 후 다시 시도하세요.",
@@ -6825,28 +7397,34 @@
       "WIKI_FILE_EDITED": "이 Wiki 파일은 수동으로 편집되었습니다. 자동 정리는 변경 사항을 유지했습니다. 다시 생성하려면 Wiki 파일을 마우스 오른쪽 버튼으로 클릭하고 다시 정리를 선택하세요. 기존 파일은 먼저 백업됩니다.",
       "WIKI_FILE_DELETED": "이 Wiki 파일이 삭제되어 정리가 중단되었습니다. 자료를 다시 선택하거나 다시 정리를 사용해 재생성하세요.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "기기 식별자를 사용할 수 없습니다. 앱을 다시 열고 시도하세요.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "이 Wiki 파일의 자료 메타데이터 또는 섹션 마커가 변경되었습니다. 원본 파일은 유지되었습니다. 파일 메뉴에서 다시 정리를 선택해 현재 내용을 백업하고 재생성하세요."
+      "WIKI_INVALID_MARKDOWN_METADATA": "이 Wiki 파일의 자료 메타데이터 또는 섹션 마커가 변경되었습니다. 원본 파일은 유지되었습니다. 파일 메뉴에서 다시 정리를 선택해 현재 내용을 백업하고 재생성하세요.",
+      "WIKI_UNSUPPORTED_SCOPE": "노트 또는 폴더를 Wiki 소스로 선택하십시오.",
+      "WIKI_SYNC_INCOMPLETE": "소스를 정리하기 전에 완료하는 Wiki 동기화를 기다립니다.",
+      "WIKI_SYNC_FILE_CONFLICT": "지역 및 원격 사본은 다릅니다. 파일 동기화에 나열된 노트를 해결, 다음 재시.",
+      "WIKI_SYNC_TRANSFER_FAILED": "일부 Wiki 파일은 동기화 할 수 없습니다.",
+      "WIKI_SYNC_ACCESS_REVOKED": "귀하의 계정이 더 이상 이 작업 공간에 액세스 할 수 없습니다.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "동기화 프로토콜이 호환되지 않습니다. NoteGen과 동기화 서비스의 버전을 확인하세요."
     },
-    "syncFailed": "Wiki 파일을 저장하지 못했습니다",
-    "retrySync": "저장 다시 시도",
+    "syncFailed": "Wiki 동기화 실패",
+    "retrySync": "동기화 다시 시도",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "기본 방식",
     "optionalMode": "선택적 확장 기능",
     "sharedMode": "공유 설정",
-    "wikiDescription": "채팅 모델을 사용해 자료를 Markdown 요약과 주제 노트로 정리하고 자료 변경에 따라 업데이트합니다. 임베딩 모델은 필요하지 않습니다.",
+    "wikiDescription": "대화 모델로 노트를 Markdown 요약과 주제별 노트로 정리합니다. 원본이 바뀌면 함께 갱신됩니다. 임베딩 모델은 필요하지 않습니다.",
     "folderManagementHint": "파일 트리에서 폴더를 열어 세부 정보에서 Wiki 정리를 관리하세요.",
     "wikiAdvanced": "Wiki 고급 설정 및 작업",
     "outputLanguage": "Wiki 언어",
     "outputLanguageDescription": "정리를 처음 시작할 때 인터페이스 언어를 기본값으로 사용합니다. 변경하면 선택한 자료를 다시 정리합니다.",
     "failedTasks": "작업 {count}개가 실패했습니다. 고급 설정을 펼쳐 원인을 확인하세요.",
     "chatSettingsTitle": "자료 및 채팅",
-    "chatSettingsDescription": "자료 유형과 제외 설정은 Wiki 정리와 RAG 검색에 모두 적용됩니다. 채팅에서 자료를 자동으로 사용하는 기능은 별도로 제어합니다.",
+    "chatSettingsDescription": "Wiki는 활성화된 노트를 정리하며 제외 경로를 따릅니다. RAG는 활성화된 노트, 기록, 캔버스를 검색합니다. 대화에서 자료를 자동으로 사용하는 기능은 별도로 설정합니다.",
     "chatAdvanced": "검색 전략 및 제외 설정",
     "topicTask": "주제 정리",
     "sourceTask": "자료 정리",
     "folder": {
       "title": "Wiki 지식 공간",
-      "description": "AI가 선택한 자료를 서로 연결된 Markdown 노트로 정리합니다. 원본 폴더에서 자료 범위를 관리하세요.",
+      "description": "요약과 주제를 찾아 소스를 선택하고 편집 진행을 따르십시오.",
       "outputLabel": "AI가 정리한 지식",
       "overviewTitle": "Wiki 공간 개요",
       "overviewDescription": "이 수치는 전체 Wiki에 해당합니다. 자료 요약은 핵심 내용을 보존하고 주제 노트는 여러 자료의 지식을 통합합니다. 둘 다 일반 Markdown 파일로 유지됩니다.",
@@ -6866,7 +7444,232 @@
       "pendingTasks": "대기 및 처리 중",
       "failedTasks": "실패한 작업",
       "scopeTitle": "원본 폴더에서 자료 관리",
-      "scopeDescription": "폴더 세부 정보에서 원본 자료를 Wiki에 포함하거나 제외하세요. 이 폴더는 정리 결과를 저장하며 자료로 다시 사용되지 않습니다."
+      "scopeDescription": "폴더 세부 정보에서 원본 자료를 Wiki에 포함하거나 제외하세요. 이 폴더는 정리 결과를 저장하며 자료로 다시 사용되지 않습니다.",
+      "maintenanceSettings": "유지 보수 설정",
+      "graph": {
+        "title": "지식 그래프",
+        "topics": "주제",
+        "sources": "출처",
+        "topic": "주제",
+        "source": "출처",
+        "relatedSources": "인용 소스 ({count})",
+        "relatedTopics": "관련 주제 ({count})",
+        "summaryHeading": "요약",
+        "summaryLoading": "요약 불러오는 중…",
+        "noSummary": "요약이 없습니다.",
+        "summaryError": "요약을로드 할 수 없습니다.",
+        "expandSummary": "전체 요약보기",
+        "collapseSummary": "요약 접기",
+        "noRelatedSources": "이 항목은 인용 소스가 없습니다.",
+        "noRelatedTopics": "이 소스를 아직 인용하지 않습니다.",
+        "previousNode": "이전 노드로 돌아가기",
+        "chooseTopic": "주제 선택",
+        "selectedTopic": "선정된 주제: {title}",
+        "allTopics": "모든 주제",
+        "searchTopics": "제목 또는 경로로 주제 검색",
+        "showMore": "더 보기",
+        "noTopicsFound": "주제를 찾을 수 없습니다",
+        "links": "연결: {count, number}",
+        "openTopic": "주제 읽기",
+        "openSummary": "요약 읽기",
+        "fit": "전체 그래프보기",
+        "fitView": "화면에 맞추기",
+        "zoomIn": "확대",
+        "zoomOut": "축소",
+        "close": "노드 세부 정보 닫기",
+        "empty": "그들이 주제에 연결하는 방법을 볼 수있는 소스를 구성합니다.",
+        "loading": "로딩 지식 그래프...",
+        "loadError": "그래프를로드 할 수 없습니다.",
+        "retry": "다시 시도"
+      },
+      "sync": {
+        "label": "동기화 상태",
+        "local": "로컬 전용",
+        "localDescription": "이 Wiki는 현지 업무 공간에서 저장됩니다.",
+        "unknown": "동기화 상태 없음 아직",
+        "idle": "동기화 작업 없음",
+        "manual": "수동 동기화",
+        "waiting": "동기화 대기 중",
+        "syncing": "동기화 중",
+        "failed": "동기화 실패",
+        "synced": "동기화 완료",
+        "lastCheck": "마지막 검사 {time}"
+      },
+      "player": {
+        "disabled": "자동 유지 보수가 꺼집니다.",
+        "ready": "시작 준비 완료",
+        "paused": "유지 관리 일시 중지됨",
+        "idle": "소스 변경에 대한 대기",
+        "completed": "정리 완료",
+        "needsAttention": "확인이 필요한 작업: {count, number}",
+        "retryResumesQueue": "작업의 재개 또는 재건은 자동 유지 보수를 재개합니다.",
+        "queued": "정리 대기 중",
+        "configure": "유지 관리 설정",
+        "queue": "대기열",
+        "issues": "문제",
+        "clear": "해결하는 문제 없음"
+      },
+      "openIndex": "색인 열기",
+      "selectSources": "소스를 선택",
+      "noMatchingSources": "일치하는 소스 없음",
+      "emptySelection": "이 선택의 자격이 없는 소스는 아직 없습니다.",
+      "files": "폴더 내용",
+      "backups": "백업",
+      "upFolder": "부모 폴더",
+      "emptyFolder": "이 폴더는 비어 있습니다",
+      "emptyResults": "아직 표시되지 않은 항목",
+      "progress": "정리된 출처: {ready, number} · 대기 중: {pending, number} · 실패: {failed, number}",
+      "workingOn": "{title} 정리 중",
+      "issues": "확인 필요",
+      "showMore": "더 보기"
+    },
+    "retryAll": "모두 다시 시도",
+    "originalEvidence": "원본 소스",
+    "compiledAt": "Wiki 업데이트 {date}",
+    "sourceUpdatedAt": "원본 업데이트 {date}",
+    "syncProgress": "검사 {checked} 의 {total} 파일",
+    "syncInProgress": "Wiki 동기화 중…",
+    "syncWaiting": "Wiki 동기화 대기 중",
+    "syncMissingPages": "일부 Wiki 파일이 누락되거나 읽을 수 있습니다. 파일이 유효할 때 재량.",
+    "syncManual": "자동 Wiki 다운로드가 꺼집니다.",
+    "syncNow": "Wiki 동기화",
+    "includeAndOrganize": "포함 및 구성",
+    "showingLastResult": "마지막으로 컴파일된 버전은 여전히 사용할 수 있습니다.",
+    "backupAndRebuild": "백업 및 재구성",
+    "folderManagementMobileHint": "쓰기에서 소스 폴더를 열고 검색 필드 옆에 LLM Wiki을 탭하고 정리를 시작합니다.",
+    "relatedEmpty": "아직이 소스에 연결 된 Wiki 파일이 없습니다.",
+    "relatedPending": "이 소스는 큐에 있습니다. 그 Wiki 파일은 준비가 될 때 여기에 나타납니다.",
+    "relatedFailed": "이 소스는 구성 할 수 없습니다. 지식 베이스 설정을 열고 이유와 재시력을 볼 수 있습니다.",
+    "citation": {
+      "title": "인용 [ {number} ]",
+      "excerpts": "이 항목에 대한이 소스에서 발췌",
+      "unavailable": "근거로 제시할 발췌문이 없습니다.",
+      "openSummary": "원본 요약 열기"
+    },
+    "waitingForSource": "“{source}”를 기다리는 것은 조직을 마무리합니다."
+  },
+  "scheduleRun": {
+    "modelUnavailable": "이 작업을 위한 모델은 사용할 수 없습니다. 다른 모델을 선택하기 위해 작업을 편집합니다.",
+    "webUnavailable": "이 모델은 웹 검색이 꺼져 있습니다. 모델 설정을 확인하세요.",
+    "invalidOutput": "폴더 또는 템플릿은 사용할 수 없습니다. 작업의 출력 설정을 확인합니다.",
+    "noSearch": "웹 검색에 실패해 노트를 만들지 않았습니다.",
+    "noteFailed": "노트를 저장하지 못했습니다. 보고서는 대화에 남아 있습니다.",
+    "autoPaused": "세 번 연속 실패하여 작업을 일시 중지했습니다.",
+    "scheduled": "자동 실행",
+    "preview": "시험 실행",
+    "manual": "수동 실행",
+    "previewDone": "시험 실행이 끝났습니다. 노트는 자동 저장되지 않았습니다.",
+    "goalReached": "중지 조건 충족",
+    "completed": "완료",
+    "empty": "새 소식 없음",
+    "running": "실행 중",
+    "stopped": "중지됨",
+    "interrupted": "마지막 실행은 중단되었습니다. 작업 메뉴에서 실행을 선택하여 다시 시도하십시오.",
+    "failed": "실행 실패",
+    "range": "{first} – {last}",
+    "emptyRuns": "업데이트 없는 실행 횟수: {count, number}",
+    "openChat": "대화 보기",
+    "openNote": "노트 열기",
+    "useHistory": "작업 결과에 대해 나중에 대화 기록을 확인하십시오.",
+    "saved": "{path}에 저장됨",
+    "saveAs": "미리보기를 {path}로 저장"
+  },
+  "scheduleSettings": {
+    "title": "작업 기본값",
+    "description": "이 기기에서 새로운 작업에 적용됩니다. 기존 작업은 설정을 유지한다.",
+    "saveFailed": "작업 기본값을 저장할 수 없습니다. 다시 시도하십시오.",
+    "summary": "최근 30일 · 실행: {runs, number} · 성공: {successful, number} · 생성된 노트: {notes, number}",
+    "tokens": "보고된 토큰 수: {count, number}",
+    "statsFailed": "지난 30일 동안 통계를 실행할 수 없습니다."
+  },
+  "initialSetup": {
+    "back": "뒤로",
+    "steps": {
+      "workspace": "작업 공간",
+      "model": "AI 모델",
+      "knowledge": "지식 베이스",
+      "sync": "동기화 방식"
+    },
+    "welcome": {
+      "title": "먼저 기록하고, 나중에 정리하세요",
+      "description": "아이디어를 기록한 뒤 AI로 노트를 만들어 보세요.",
+      "capture": "기록 시작",
+      "practice": "안내 따라 하기",
+      "continuePractice": "안내 계속하기",
+      "viewPractice": "진행 상황 보기",
+      "enterApp": "앱 열기",
+      "enter": "작업 공간 열기",
+      "close": "안내 닫기",
+      "preferences": "옵션 설정",
+      "defaultFolder": "기본 폴더",
+      "noModel": "선택한 모델 없음"
+    },
+    "workspace": {
+      "title": "당신의 노트가 어디로 가야합니까?",
+      "description": "NoteGen 저장 Markdown 여기에 파일. 기본 위치를 사용하거나 이미 메모를 보유 폴더를 엽니 다.",
+      "default": "기본 작업 공간 사용",
+      "defaultDescription": "폴더에서 쓰기 시작 NoteGen 당신을 위해 설정.",
+      "custom": "로컬 폴더 열기",
+      "customDescription": "폴더를 사용 하 여 이미 거기 메모.",
+      "location": "당신의 노트가 저장되는 곳",
+      "notSelected": "선택된 폴더가 없습니다",
+      "browse": "폴더 선택",
+      "chooseFolder": "작업 공간 폴더 선택",
+      "unsupportedDirectory": "이 폴더는 직접 사용할 수 없습니다. 접근 가능한 로컬 폴더나 기본 작업 공간을 선택하세요.",
+      "invalidDirectory": "올바른 폴더를 선택하세요. 심볼릭 링크 폴더는 지원하지 않습니다.",
+      "failed": "이 작업 공간을 사용할 수 없습니다. 다시 시도하거나 기본 작업 공간을 선택하십시오.",
+      "changeFolder": "변경",
+      "apply": "이 작업 공간 사용"
+    },
+    "model": {
+      "title": "대화 모델을 선택하십시오.",
+      "description": "이 모델을 사용하여 대화를하고 캡처를 노트로 전환합니다.",
+      "chatHint": "대화을 시작하려면 AI 모델을 선택하십시오.",
+      "chatAction": "모델 선택",
+      "save": "이 모델 사용",
+      "choose": "모델을 구성하는 방법을 선택하십시오.",
+      "free": "내장 NoteGen 모델",
+      "freeDescription": "API 키가 필요 없습니다. 일일 한도를 소진하면 NoteGen이 대체 모델로 전환합니다.",
+      "custom": "내 모델 연결",
+      "customDescription": "공급자를 선택하거나 로컬 모델을 연결하십시오.",
+      "settingsSavedFocusedHint": "공급자 설정은 자동으로 저장됩니다. 대화 모델을 선택, 다음이 모델을 선택.",
+      "saveFailed": "모델 구성을 저장할 수 없습니다. 다시 시도하십시오."
+    },
+    "knowledge": {
+      "title": "지식 베이스의 특징",
+      "description": "이 옵션을 언제든지 얻은 시작 가이드에서 변경할 수 있습니다.",
+      "ragDescription": "임베딩 모델을 사용해 출처를 색인하고 의미를 바탕으로 관련 자료를 찾습니다.",
+      "save": "설정 저장",
+      "loadFailed": "지식베이스 설정을로드 할 수 없습니다.",
+      "saveFailed": "지식베이스 설정을 저장할 수 없습니다. 다시 시도하십시오.",
+      "retry": "다시 시도",
+      "disabled": "비활성화됨"
+    },
+    "sync": {
+      "title": "동기화하고 싶으신가요?",
+      "description": "이 장치에서 메모를 유지하거나 다른 것에 쓰기 위해 서비스를 연결하십시오.",
+      "remoteTitle": "기기 간 동기화",
+      "remoteDescription": "클라우드 스토리지를 사용하거나 자신의 서비스를 연결하십시오.",
+      "done": "완료",
+      "settingsSavedHint": "연결을 설정한 다음 동기화를 활성화해야 합니다.",
+      "loadFailed": "동기화 설정을로드 할 수 없습니다. 이 단계를 다시 열 수 있습니다.",
+      "connectionFailed": "연결할 수 없습니다. 주소, 자격, 네트워크 확인.",
+      "activationFailed": "아직 동기화가 켜지지 않았습니다. 동기화 작업을 열어 검토하세요.",
+      "selfHostedSetupLaterHint": "동기화 설정 진행 상황을 저장했습니다. 지금 NoteGen에 들어간 뒤 나중에 동기화 설정에서 계속할 수 있습니다.",
+      "cloudWorkspaceRequired": "동기화를 켜기 전에 현재 작업 공간을 선택한 클라우드 폴더로 이동하거나 전환하세요.",
+      "taskHint": "동기화 작업이 실행되거나 입력을 기다리고 있습니다. 설치를 떠나 나중에 진행 상황을 반환 할 수 있습니다.",
+      "categories": {
+        "local": {
+          "title": "이 장치에서 노트를 유지",
+          "description": "현재 작업 공간에서 노트를 저장합니다."
+        }
+      },
+      "useLocal": "로컬로 전환"
+    },
+    "reopen": {
+      "title": "시작하기",
+      "description": "연습 캡처 및 정리 메모, 또는 작업 공간, 대화 모델, 지식베이스 및 동기화 설정을 조정할 수 있습니다.",
+      "action": "안내 열기"
     }
   }
 }

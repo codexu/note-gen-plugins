@@ -247,92 +247,92 @@
           "saveError": "カスタム CSS を保存できませんでした"
         },
         "customTheme": {
-          "title": "自定义主题颜色",
-          "desc": "自定义应用的主题颜色，包括背景色、前景色、边框色等",
-          "button": "编辑颜色",
-          "dialogTitle": "自定义主题颜色",
-          "dialogDesc": "配置自定义主题颜色。颜色更改会实时保存并生效，同时覆盖亮色和暗色主题。",
+          "title": "テーマカラーをカスタマイズ",
+          "desc": "背景色、前景色、枠線の色などを変更します",
+          "button": "色を編集",
+          "dialogTitle": "テーマカラーをカスタマイズ",
+          "dialogDesc": "変更はその場で保存され、ライトテーマとダークテーマの両方に適用されます。",
           "close": "閉じる",
-          "reset": "重置全部",
+          "reset": "すべてリセット",
           "tabs": {
-            "custom": "自定义",
-            "presets": "预设方案",
-            "importExport": "导入导出"
+            "custom": "カスタム",
+            "presets": "プリセット",
+            "importExport": "インポートとエクスポート"
           },
           "export": {
-            "title": "导出配色方案",
-            "button": "生成导出代码",
-            "placeholder": "点击生成按钮将当前配色导出为代码"
+            "title": "配色をエクスポート",
+            "button": "エクスポート用コードを生成",
+            "placeholder": "生成ボタンで現在の配色をコードとして書き出します"
           },
           "import": {
-            "title": "导入配色方案",
-            "button": "导入配色",
-            "placeholder": "粘贴配色方案的 JSON 代码"
+            "title": "配色をインポート",
+            "button": "配色を読み込む",
+            "placeholder": "配色の JSON コードを貼り付け"
           },
           "colors": {
             "background": "背景色",
             "foreground": "前景色",
-            "card": "卡片背景色",
-            "cardForeground": "卡片前景色",
-            "primary": "主色调",
-            "primaryForeground": "主色调前景色",
-            "secondary": "次要色调",
-            "secondaryForeground": "次要色调前景色",
-            "third": "第三色调",
-            "thirdForeground": "第三色调前景色",
-            "muted": "柔和色",
-            "mutedForeground": "柔和色前景色",
-            "accent": "强调色",
-            "accentForeground": "强调色前景色",
-            "border": "边框色",
-            "shadow": "阴影色"
+            "card": "カードの背景色",
+            "cardForeground": "カードの前景色",
+            "primary": "メインカラー",
+            "primaryForeground": "メインカラーの前景色",
+            "secondary": "サブカラー",
+            "secondaryForeground": "サブカラーの前景色",
+            "third": "第3カラー",
+            "thirdForeground": "第3カラーの前景色",
+            "muted": "控えめな色",
+            "mutedForeground": "控えめな色の前景色",
+            "accent": "アクセントカラー",
+            "accentForeground": "アクセントの前景色",
+            "border": "枠線の色",
+            "shadow": "影の色"
           },
           "presets": {
-            "apply": "应用",
+            "apply": "適用",
             "reset": {
-              "name": "恢复默认"
+              "name": "既定値に戻す"
             },
             "default": {
-              "name": "默认白色"
+              "name": "標準の白"
             },
             "ocean": {
-              "name": "海洋蓝"
+              "name": "オーシャンブルー"
             },
             "forest": {
-              "name": "森林绿"
+              "name": "フォレストグリーン"
             },
             "sunset": {
-              "name": "日落红"
+              "name": "サンセットレッド"
             },
             "lavender": {
-              "name": "薰衣草紫"
+              "name": "ラベンダー"
             },
             "midnight": {
-              "name": "午夜暗"
+              "name": "ミッドナイト"
             },
             "deepSea": {
-              "name": "深海蓝"
+              "name": "ディープブルー"
             },
             "darkForest": {
-              "name": "暗夜绿"
+              "name": "ナイトグリーン"
             },
             "darkViolet": {
-              "name": "紫罗兰暗"
+              "name": "ダークバイオレット"
             },
             "coralWarm": {
-              "name": "珊瑚暖"
+              "name": "コーラル"
             },
             "slateGray": {
-              "name": "石板灰"
+              "name": "スレートグレー"
             },
             "darkGold": {
-              "name": "暗夜金"
+              "name": "ナイトゴールド"
             },
             "beigeWarm": {
-              "name": "米黄暖"
+              "name": "ウォームベージュ"
             },
             "beigeDark": {
-              "name": "米黄暗"
+              "name": "ダークベージュ"
             }
           }
         },
@@ -349,7 +349,7 @@
       },
       "tools": {
         "title": "ツール設定",
-        "desc": "配置各种工具栏按钮的显示和排序",
+        "desc": "各ツールバーのボタンの表示と並び順を設定します",
         "chatToolbar": {
           "title": "チャットツールバー",
           "desc": "チャットツールバーボタンの表示順序と可視性をカスタマイズ",
@@ -579,8 +579,8 @@
       "desc": "Model Context Protocol で外部ツールに接続したり、ローカル AI から NoteGen にアクセスしたりできます。",
       "externalTab": "外部 MCP サービス",
       "accessTab": "NoteGen へのアクセス",
-      "enableTitle": "启用 MCP 功能",
-      "enableDesc": "启用后，AI 可以调用配置的 MCP 服务器提供的工具。",
+      "enableTitle": "MCP を有効にする",
+      "enableDesc": "有効にすると、AI が設定済みの MCP サーバーのツールを呼び出せます。",
       "servers": "サーバーリスト",
       "serversDesc": "MCP サーバー設定を管理します。各サーバーは異なるツールとリソースを提供できます。",
       "addServer": "サーバーを追加",
@@ -702,7 +702,7 @@
         "installDescription": "インストール先を選択してください。グローバルスキルはすべてのワークスペースで使用できます。",
         "scope": "インストール先",
         "source": "ソースを表示",
-        "author": "作者：{author}",
+        "author": "作成者：{author}",
         "inspecting": "スキル情報を取得中…",
         "installing": "インストール中…",
         "installSuccess": "{name} をインストールしました",
@@ -722,7 +722,7 @@
       "project": "ワークスペーススキル",
       "global": "グローバルスキル",
       "globalPath": "グローバルスキルの保存先",
-      "openInFileManager": "在文件管理器中打开",
+      "openInFileManager": "ファイルマネージャーで開く",
       "createSkill": "创建 Skill",
       "deleteSkill": "删除 Skill",
       "exportSkill": "导出 Skill",
@@ -732,44 +732,44 @@
       "installFromZip": "ZIP からインストール",
       "openSkillsFolder": "フォルダーを開く",
       "selectSkillFolder": "SKILL.md を含む Skill フォルダーを選択",
-      "selectSkillZip": "选择 Skill zip 文件",
+      "selectSkillZip": "スキルの ZIP ファイルを選択",
       "openDirectoryError": "Skills フォルダーを開けませんでした",
-      "importSuccess": "导入成功",
-      "importError": "导入失败",
-      "imported": "已导入",
+      "importSuccess": "インポートしました",
+      "importError": "インポートできませんでした",
+      "imported": "インポート済み",
       "importedSkill": "{name} をインストールしました",
-      "importing": "导入中...",
-      "skillName": "Skill 名称",
-      "skillDescription": "描述",
-      "skillVersion": "版本",
-      "skillAuthor": "作者",
-      "allowedTools": "允许使用的工具",
-      "userInvocable": "在斜杠菜单显示",
-      "importHelp": "支持导入 zip 格式的 Skill，zip 文件需包含 SKILL.md 文件。",
+      "importing": "インポート中…",
+      "skillName": "スキル名",
+      "skillDescription": "説明",
+      "skillVersion": "バージョン",
+      "skillAuthor": "作成者",
+      "allowedTools": "利用を許可するツール",
+      "userInvocable": "スラッシュメニューに表示",
+      "importHelp": "SKILL.md を含む ZIP ファイルからスキルをインポートできます。",
       "workspaceInstallHelp": "現在のワークスペースの skills フォルダーにインストールされ、このワークスペースだけで利用できます。",
       "globalInstallHelp": "NoteGen のグローバル Skills フォルダーにインストールされ、すべてのワークスペースで利用できます。",
-      "metadata": "元数据",
-      "content": "指令内容",
+      "metadata": "メタデータ",
+      "content": "指示内容",
       "noSkills": "还没有 Skills",
       "noSkillsDesc": "创建或导入 Skills 以开始使用",
       "noSkillsGlobal": "还没有全局 Skills",
       "noSkillsGlobalDesc": "创建或导入 Skills 以在所有项目中使用",
       "emptyWorkspace": "工作区中没有 Skills",
       "emptyWorkspaceDesc": "在 skills 文件夹中创建 SKILL.md 文件来添加 Skill",
-      "basicSettings": "基础设置",
+      "basicSettings": "基本設定",
       "installedGlobalSkills": "インストール済みのグローバルスキル",
-      "nameRequired": "请输入 Skill 名称",
-      "descriptionRequired": "请输入描述",
+      "nameRequired": "スキル名を入力してください",
+      "descriptionRequired": "説明を入力してください",
       "namePlaceholder": "note-organizer",
       "versionPlaceholder": "1.0.0",
-      "descriptionPlaceholder": "自动整理和优化笔记结构...",
-      "authorPlaceholder": "Your Name",
-      "descriptionHelp": "用于 AI 匹配，描述此 Skill 的功能和适用场景",
-      "allowedToolsHelp": "这些工具使用时不需要用户确认",
-      "userInvocableHelp": "用户可以通过 /skill-name 手动触发",
-      "deleteSkillTitle": "删除 Skill",
-      "deleteSkillDesc": "确定要删除这个 Skill 吗？此操作无法撤销。",
-      "skillDeleted": "Skill 删除成功",
+      "descriptionPlaceholder": "ノートの構成を自動で整理・改善…",
+      "authorPlaceholder": "お名前",
+      "descriptionHelp": "AI がスキルを選べるように、機能や用途を説明してください",
+      "allowedToolsHelp": "これらのツールは確認なしで使用できます",
+      "userInvocableHelp": "/skill-name で手動で実行できます",
+      "deleteSkillTitle": "スキルを削除",
+      "deleteSkillDesc": "このスキルを削除しますか？この操作は取り消せません。",
+      "skillDeleted": "スキルを削除しました",
       "pythonRuntime": "Python ランタイム",
       "isolatedRuntime": "分離環境",
       "systemRuntime": "システム",
@@ -951,7 +951,7 @@
         "revoked": "このバージョンは撤回されました：{reason}"
       },
       "details": {
-        "author": "作者",
+        "author": "作成者",
         "unknown": "不明",
         "apiVersion": "プラグイン API",
         "minAppVersion": "必要な NoteGen の最小バージョン",
@@ -1380,7 +1380,7 @@
           "title": "デフォルトの並び順",
           "desc": "マネージャーでのキャンバスの並び順を選択します。",
           "options": {
-            "updated": "最近更新",
+            "updated": "最近の更新",
             "created": "作成日時",
             "name": "名前"
           }
@@ -1450,25 +1450,25 @@
           "desc": "記録ツールバーボタンの表示順序と可視性をカスタマイズ",
           "button": "設定",
           "text": {
-            "desc": "记录文本内容"
+            "desc": "テキストを記録"
           },
           "recording": {
-            "desc": "录音记录功能"
+            "desc": "音声を録音"
           },
           "scan": {
-            "desc": "扫描识别图片中的文字"
+            "desc": "画像から文字を読み取る"
           },
           "image": {
-            "desc": "上传图片到笔记"
+            "desc": "画像をノートにアップロード"
           },
           "link": {
-            "desc": "记录网页链接"
+            "desc": "ウェブページのリンクを記録"
           },
           "file": {
-            "desc": "上传文件到笔记"
+            "desc": "ファイルをノートにアップロード"
           },
           "todo": {
-            "desc": "创建待办事项"
+            "desc": "タスクを作成"
           }
         }
       }
@@ -1480,8 +1480,8 @@
       "uploadFailed": "設定のアップロードに失敗しました",
       "downloadSuccess": "配置を成功しました",
       "downloadFailed": "設定のダウンロードに失敗しました",
-      "upload": "Upload",
-      "download": "Download"
+      "upload": "アップロード",
+      "download": "ダウンロード"
     },
     "prompt": {
       "title": "プロンプト",
@@ -1525,18 +1525,18 @@
       },
       "form": {
         "title": "新しい記憶を追加",
-        "categoryDescription": "记忆分为两种类型：",
-        "preferenceDescription": "偏好：语言、格式、风格等设置，每次对话都会自动加载",
-        "memoryDescription": "记忆：事实、经验、专长等信息，根据对话内容智能匹配",
+        "categoryDescription": "メモリには次の 2 種類があります。",
+        "preferenceDescription": "設定：言語、書式、文体など。各チャットで自動的に読み込まれます",
+        "memoryDescription": "メモリ：事実、経験、専門知識など。会話に合わせて選ばれます",
         "contentLabel": "記憶の内容",
         "contentPlaceholder": "例：中国語で回答してほしい、Reactエキスパートです...",
         "categoryLabel": "タイプ",
-        "preferenceLabel": "偏好",
-        "memoryLabel": "记忆",
+        "preferenceLabel": "設定",
+        "memoryLabel": "メモリ",
         "preferenceDesc": "設定（言語、形式、スタイルなど）",
-        "memoryDesc": "事实、经验、专长等",
+        "memoryDesc": "事実、経験、専門知識など",
         "save": "記憶を保存",
-        "saving": "保存中...",
+        "saving": "保存中…",
         "description": "今後の会話で利用できる安定したユーザー情報を保存します。",
         "kindLabel": "記憶タイプ",
         "scopeLabel": "範囲",
@@ -1551,13 +1551,13 @@
       "noMatches": "一致する記憶が見つかりません",
       "noMatchesHint": "別のキーワードを試すか、フィルターを解除してください。",
       "preference": "設定",
-      "memory": "记忆",
+      "memory": "メモリ",
       "replaced": "置換済み",
       "accessCount": "{count} 回アクセス",
       "tabs": {
         "all": "すべて",
         "preference": "設定",
-        "memory": "记忆"
+        "memory": "メモリ"
       },
       "success": "成功",
       "saved": "記憶を保存しました",
@@ -1682,8 +1682,8 @@
       }
     },
     "audio": {
-      "title": "语音设置",
-      "desc": "在这里，你可以配置语音相关设置，包括文本转语音（朗读）和语音转文本（录音识别）功能。",
+      "title": "音声設定",
+      "desc": "音声の読み上げと録音の文字起こしを設定します。",
       "mode": {
         "title": "モード",
         "auto": "自動（推奨）",
@@ -1691,42 +1691,50 @@
         "model": "モデルのみ"
       },
       "tts": {
-        "title": "文本转语音（TTS）",
-        "desc": "配置朗读功能，为聊天内容提供语音播放。",
-        "modeDesc": "既定ではブラウザとシステム音声を優先し、必要な場合のみモデルを使って体験を強化します。",
+        "title": "音声読み上げ（TTS）",
+        "desc": "チャットの内容を音声で読み上げる設定です。",
+        "modeDesc": "自動モードは、選択したモデルを最初に使用し、システムボイスに戻ります。",
         "model": {
-          "title": "朗读模型",
-          "desc": "任意です。自動モードの強化やモデル専用モードで利用できます。"
+          "title": "読み上げモデル",
+          "desc": "設定したモデルはデフォルトで優先されます。それ以外の場合、NoteGen TTS は、音声合成のためにテキストをクラウドに送信します。"
         },
         "speed": {
-          "title": "语速",
-          "desc": "调整语音播放的速度，范围从0.5倍到2倍速度，默认为1倍正常速度。"
+          "title": "読み上げ速度",
+          "desc": "0.5 倍から 2 倍の間で調整できます。標準は 1 倍です。"
         }
       },
       "stt": {
-        "title": "语音转文本（STT）",
-        "desc": "配置录音识别功能，将语音转换为文字记录。",
+        "title": "音声認識（STT）",
+        "desc": "録音した音声をテキストに変換します。",
         "modeDesc": "既定ではブラウザ標準認識を優先し、ローカル利用不可時のみモデルへフォールバックします。",
         "model": {
-          "title": "识别模型",
-          "desc": "任意です。自動フォールバック用、またはモデル専用モードで使用できます。"
+          "title": "音声認識モデル",
+          "desc": "設定したモデルが優先されます。それ以外の場合、NoteGen STT は、転写のためのクラウドに録音をアップロードします。"
+        },
+        "dictation": {
+          "title": "チャットディクテーション",
+          "desc": "自動モードでは対応するリアルタイムモデルに音声を順次送信し、それ以外は録音終了後に文字起こしします。無音検出ではフレーズごとに音声をアップロードし、それぞれを 1 回のリクエストとして数えます。どちらのライブモードでも、キャンセルしても送信済みの音声は取り消せません。",
+          "auto": "自動",
+          "realtime": "OpenAI Realtime",
+          "segmented": "一時停止で分割",
+          "file": "録音後"
         }
       }
     },
     "readAloud": {
       "title": "読み上げ",
-      "desc": "読み上げ方法を設定します。既定ではシステム音声を優先し、モデル音声は強化用として利用します。",
+      "desc": "音声モデルと再生モードを選択します。",
       "options": {
         "mode": {
           "title": "モード",
-          "desc": "自動モードではシステム音声を優先し、ローカル音声が使えない場合のみモデルを試します。",
+          "desc": "自動モードは、選択したモデルを最初に使用し、システムボイスに戻ります。",
           "auto": "自動（推奨）",
           "local": "ローカルのみ",
           "model": "モデルのみ"
         },
         "audioModel": {
           "title": "読み上げモデル",
-          "desc": "任意です。自動モードの強化やモデル専用モードで利用できます。"
+          "desc": "設定したモデルはデフォルトで優先されます。それ以外の場合、NoteGen TTS は、音声合成のためにテキストをクラウドに送信します。"
         },
         "speed": {
           "title": "速度",
@@ -1885,11 +1893,11 @@
         "description": "ノート、記録、設定はこの端末にのみ保存されます。既存のリモート設定は保持され、いつでも切り替えられます。"
       },
       "selfHosted": {
-        "title": "セルフホスト",
-        "experimentalWarningTitle": "セルフホスト同期は実験的機能です",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen の同期は試験的な機能です",
         "experimentalWarningDescription": "この機能には未知の不具合が含まれる可能性があり、同期中またはリモート保存先のデータ安全性は現在保証できません。",
         "experimentalBackupTitle": "続行する前にバックアップしてください",
-        "experimentalBackupDescription": "有効にする前にワークスペース全体をバックアップし、使用中も復元可能なコピーを定期的に保存してください。重要なデータの唯一のバックアップとして使用しないでください。",
+        "experimentalBackupDescription": "同期を有効にする前に、ワークスペースの別のバックアップを作成し、それを使用しながら回復可能なコピーを維持します。",
         "experimentalAcknowledge": "リスクを理解して続行する",
         "deploymentGuide": "サーバー導入ガイドを見る",
         "transferTarget": "自分の書き込み可能なワークスペースを選択",
@@ -1902,7 +1910,6 @@
         "instanceChangeDescription": "{server} のインスタンス識別情報が変わりました。ご自身でサーバーをリセットまたは置き換えたことを確認してから、ログインを続行してください。ログイン成功後、古い同期の関連付け、認証情報、同期キーを無効化します。ローカルのノートは保持され、同期前にデータの差分を確認します。",
         "instanceChangeConfirm": "確認して再接続",
         "instanceChangeCancel": "キャンセル",
-        "connectedToast": "認証が完了しました。データを確認して同期を開始してください。",
         "connectionFailed": "接続に失敗しました",
         "disconnectedToast": "セルフホスト同期を切断しました",
         "connectionTitle": "セルフホスト同期に接続",
@@ -1913,13 +1920,13 @@
         "insecureDescription": "ローカル以外の HTTP アドレスです。ログイン情報と同期通信がネットワークから見える可能性があります。",
         "login": "アカウント",
         "password": "パスワード",
-        "totp": "2段階認証コード（任意）",
+        "totp": "2要素コード",
         "connected": "接続済み",
-        "browserAuthorization": "ブラウザーで認証",
-        "passwordLogin": "パスワードでログイン",
-        "usePassword": "パスワードまたは TOTP を使用",
+        "browserAuthorization": "ブラウザでサインイン",
+        "passwordLogin": "ログイン",
+        "usePassword": "ユーザー名とパスワードでサインイン",
         "reauthenticationTitle": "認証の有効期限が切れました",
-        "reauthenticationDescription": "ブラウザーで再認証してください。既存のローカルデータとワークスペースの関連付けは保持されます。",
+        "reauthenticationDescription": "現在のアカウントに再度サインインして、同期を再開します。",
         "disconnectTitle": "サーバーを切断",
         "disconnectDescription": "資格情報とワークスペース鍵を安全な保存領域から削除し、ダウンロード済みファイルは保持します。",
         "disconnect": "切断",
@@ -2049,7 +2056,77 @@
           "viewer": "閲覧者",
           "editor": "編集者",
           "manager": "管理者"
-        }
+        },
+        "accountUnavailable": "口座の詳細は利用できません。",
+        "currentSyncAccount": "現在、{login} との同期",
+        "currentLinkedAccount": "現在リンクしているアカウント・{login}",
+        "pendingAccount": "保留アカウント・{login}",
+        "signInAgain": "再ログイン",
+        "reauthenticationAccountHint": "{login} に署名して続行します。ブラウザが別のアカウントに署名されている場合は、最初にアカウントを切り替えます。",
+        "reauthenticationAccountMismatch": "あなたは別のアカウントを承認しました。お使いのブラウザで表示されているアカウントに切り替えて、再度承認を開始します。",
+        "initializeServer": "サーバのセットアップを開く",
+        "serverCheckFailedHint": "ネットワークとサーバーアドレスを確認し、再度チェックを実行します。",
+        "serverNotReadyHint": "サーバは到達可能ですが、まだ同期できません。展開をチェックするか、管理者に連絡して、もう一度お試しください。",
+        "serverProtocolMismatchHint": "NoteGen またはサーバーを互換バージョンに更新し、再度チェックを実行します。",
+        "serviceUnavailableHint": "サーバが実行されていることを確認し、このデバイスがそれに到達できることを確認してください。その後、リトライします。接続が返したときに保存された変更が同期されます。",
+        "editServerAddress": "サーバアドレスの編集",
+        "cancelSetup": "保留接続を破棄",
+        "cancelSetupDescription": "これは、保留中のセットアップを終了します。引き続き、リンクされたアカウントとローカルデータを利用することができます。",
+        "cancelSetupConfirm": "慎重なセットアップ",
+        "setupCancelledToast": "保留同期セットアップは廃棄",
+        "keepConnection": "接続を保って下さい",
+        "initialLibraryChoose": "クラウドワークスペースを選択",
+        "initialLibraryRequired": "引き続きクラウドワークスペースを選択します。",
+        "initialLibraryAutomaticExisting": "自動的に{name}使用して下さい",
+        "initialLibraryAutomaticNew": "確認後クラウドワークスペースを作成",
+        "initialLibraryBoundToOtherAccount": "{name} (このデバイス上の別の同期アカウントにリンク)",
+        "personalDataLoading": "個人データのオプションの読み込み",
+        "personalDataLoadFailed": "個人データのオプションをロードできません。もう一度お試しください。",
+        "personalDataEnabledCount": "{total}の{enabled}有効",
+        "officialSource": "公式同期(ベータ版)",
+        "customSource": "セルフホストサーバー",
+        "serviceSource": "同期サービスを選択する",
+        "changeConnection": "サービスまたはアカウントの変更",
+        "officialDescription": "正式なNoteGenベータサービスを使用して、デバイス間でライブラリと個人データを同期します。",
+        "officialServiceDetails": "ベータサービスについて",
+        "checkServer": "サーバのチェック",
+        "serverCheckPassed": "利用できるサーバー",
+        "serverCheckFailed": "サーバーチェックが失敗しました",
+        "serverNotReady": "サーバーが準備が整っていない",
+        "serverProtocolMismatch": "互換性のない同期プロトコル",
+        "serverSetupRequired": "サーバの設定が必要です",
+        "openAccountPage": "アカウントページを開く",
+        "registerInBrowser": "新規登録",
+        "invitationRegistrationHint": "管理者からの招待状リンクをブラウザで開きます。登録後、NoteGen にサインインします。",
+        "closedRegistrationHint": "参加登録は締め切りました。既存のユーザーはサインインできます。",
+        "associatedAccount": "接続アカウント {login}",
+        "manageDevices": "デバイスを管理する",
+        "waitingForBrowser": "お使いのブラウザでこのデバイスを確認します。",
+        "deviceCode": "コード {code}. 残り{seconds}秒。",
+        "reopenBrowser": "ブラウザのリオープン",
+        "copyDeviceCode": "デバイスコードのコピー",
+        "copyRequestId": "コピー ID リクエスト {id}",
+        "copied": "コピーしました",
+        "authorizationDenied": "ブラウザでこのデバイスが低下しました。",
+        "authorizationExpired": "デバイスの承認期限が切れました。新しいブラウザ接続を開始します。",
+        "authorizationInProgress": "サインインの試みは既に進行中です。",
+        "credentialsInvalid": "ユーザー名またはパスワードが間違っています。",
+        "totpRequired": "認証者から6桁のコードを入力してください。",
+        "officialOriginMismatch": "正式な同期サービスは、予期しないアドレスを返します。接続を停止しました。",
+        "browserUnavailable": "このサーバーはブラウザの許可がオフになっています。ユーザー名とパスワードで接続します。",
+        "dismissExperimentalNotice": "実験的な同期通知を却下",
+        "recentAccounts": "最近使用したアカウント",
+        "initialLibraryTitle": "最初の同期のためのクラウドワークスペース",
+        "initialLibraryDescription": "現在のローカルフォルダとリンクするために所有するクラウドワークスペースを選択します。同期確認後、選択が有効になります。",
+        "initialLibraryLocalRoot": "ローカルフォルダ",
+        "initialLibraryAutomatic": "自動的に選ぶ",
+        "initialLibraryLoading": "クラウドワークスペースをロードする...",
+        "initialLibraryUnavailable": "選択されたワークスペースは利用できません",
+        "initialLibraryLoadFailed": "クラウドワークスペースをロードできません。",
+        "initialLibrarySaveFailed": "ワークスペースの選択を保存できません。もう一度お試しください。",
+        "initialLibraryRetry": "ワークスペースのリロード",
+        "setupDialogTitle": "フィニッシュ同期設定",
+        "setupLater": "後で設定する"
       },
       "connectionTab": "接続設定",
       "syncOptionsTab": "同期オプション",
@@ -2168,7 +2245,7 @@
       "checking": "確認中",
       "enterToken": "Access Tokenを入力してください",
       "enterTokenHint": "リポジトリ的状态を確認するには、先にAccess Tokenを入力してください",
-      "defaultRepoName": "默认: {name}",
+      "defaultRepoName": "既定：{name}",
       "gitlabInstanceType": "GitLab インスタンスタイプ",
       "gitlabInstanceTypeDesc": "接続する GitLab インスタンスタイプを選択してください",
       "gitlabInstanceTypePlaceholder": "GitLab インスタンスタイプを選択してください",
@@ -2177,14 +2254,14 @@
         "selfHostedDesc": "自建 GitLab インスタンスの URL を入力してください（例：https://gitlab.example.com）"
       },
       "gitlabAccessTokenDesc": "{instanceDisplayName}でパーソナルアクセストークンを作成するには、api権限が必要です",
-      "giteaInstanceType": "Gitea 实例类型",
-      "giteaInstanceTypeDesc": "选择要连接的 Gitea 实例类型",
-      "giteaInstanceTypePlaceholder": "选择 Gitea 实例类型",
+      "giteaInstanceType": "Gitea インスタンスの種類",
+      "giteaInstanceTypeDesc": "接続する Gitea インスタンスの種類を選びます",
+      "giteaInstanceTypePlaceholder": "Gitea インスタンスの種類を選択",
       "giteaInstanceTypeOptions": {
-        "selfHosted": "自建实例",
-        "selfHostedDesc": "输入您的自建 Gitea 服务器地址（如：https://gitea.example.com）"
+        "selfHosted": "セルフホスト",
+        "selfHostedDesc": "Gitea サーバーのアドレスを入力（例 https://gitea.example.com）"
       },
-      "giteaAccessTokenDesc": "在 {instanceDisplayName} 创建个人访问令牌，需要完整的 repository 权限",
+      "giteaAccessTokenDesc": "{instanceDisplayName} で repository の全権限を持つ個人アクセストークンを作成してください",
       "s3": {
         "title": "S3 同期",
         "description": "S3互換ストレージを使用してノートを同期します",
@@ -2317,7 +2394,11 @@
         "statusConnectedDescription": "アカウントとローカルミラーワークスペースの同期準備ができました。",
         "statusDisconnectingTitle": "OneDrive を切断中",
         "statusDisconnectingDescription": "このデバイスに保存された Microsoft の認証情報を安全に削除しています。",
-        "statusErrorTitle": "OneDrive の操作に失敗しました"
+        "statusErrorTitle": "OneDrive の操作に失敗しました",
+        "statusSignInRequiredTitle": "OneDriveに再度署名して下さい",
+        "statusSignInRequiredDescription": "同じMicrosoftアカウントにサインインして、ワークスペースの同期を再開します。",
+        "credentialStorageUnavailable": "NoteGen は、このデバイスに保存された OneDrive 認証情報にアクセスできませんでした。デバイスのロックを解除し、もう一度お試しください。",
+        "signInAgain": "再ログイン"
       },
       "iCloud": {
         "title": "iCloud",
@@ -2453,21 +2534,21 @@
         "automaticSetup": "初回利用：自動セットアップ",
         "operationDetails": "同期先とバックアップの詳細",
         "continue": "次へ：変更を確認",
-        "completed": "Switch completed",
-        "failed": "Switch incomplete",
-        "choose": "Choose how to handle data",
-        "confirm": "Review and confirm changes",
-        "target": "Target: {platform} · Workspace: {workspace}",
-        "defaultWorkspace": "Default workspace",
-        "firstUse": "The target remote was successfully scanned and is empty. Initializing and uploading local content automatically; no merge or overwrite choice is needed.",
-        "automatic": "Scanning, comparison, backup, execution and verification advance automatically, pausing only for your choices or confirmation.",
+        "completed": "切り替え完了",
+        "failed": "切り替え未完了",
+        "choose": "データの処理方法を選択",
+        "confirm": "変更内容を確認して確定",
+        "target": "切り替え先：{platform} · ワークスペース：{workspace}",
+        "defaultWorkspace": "既定のワークスペース",
+        "firstUse": "スキャンの結果、同期先は空でした。初期化してローカルの内容を自動でアップロードします。統合や上書きの選択は不要です。",
+        "automatic": "スキャン、比較、バックアップ、実行、検証が自動で進みます。選択や確認が必要なときに一時停止します。",
         "counts": "{current} / {total}",
-        "comparison": "Local and target remote content",
-        "comparisonHint": "Compare stable identities and content, not just counts. Only selected modules are processed. The previous provider is unchanged.",
-        "module": "Module",
-        "localSide": "Local",
-        "differences": "Differences",
-        "distribution": "{same} identical · {localOnly} local only · {remoteOnly} remote only · {conflicts} conflicts",
+        "comparison": "ローカルと同期先の内容",
+        "comparisonHint": "件数だけでなく、固定の識別子と内容を比較します。選択したモジュールだけを処理し、以前の同期先は変更しません。",
+        "module": "モジュール",
+        "localSide": "ローカル",
+        "differences": "差分",
+        "distribution": "一致 {same} · ローカルのみ {localOnly} · リモートのみ {remoteOnly} · 競合 {conflicts}",
         "linkedModules": "関連モジュールは連動して選択されます。未選択モジュールの自動同期は一時停止します。",
         "nativeEngine": "切り替え時のデータ処理方法を選び、差分を確認してください。マージはオブジェクト同期プロトコルに従います。ローカルまたはリモートを選ぶと、その方向で同期対象データを置き換えます。",
         "nativeMode": "双方に固有のデータを保持して双方向同期",
@@ -2476,12 +2557,12 @@
           "local": "同期対象のローカルデータを基準に、対応するリモート項目を置き換え、リモートだけにある内容を削除します。ローカルの内容は保持します。",
           "remote": "同期対象のリモートデータを基準に、対応するローカル項目を置き換え、ローカルだけにある内容を有効な同期範囲から外します。リモートの内容は保持します。"
         },
-        "chosen": "Strategy: {strategy}. Scope: {modules}.",
-        "impact": "Add {added}, replace {replaced}, remove {removed} from the active sync scope.",
-        "viewDifference": "Compare both versions",
-        "useLocalVersion": "Use local version",
-        "useRemoteVersion": "Use remote version",
-        "keepBoth": "Keep both copies",
+        "chosen": "方法：{strategy}。対象：{modules}。",
+        "impact": "同期範囲に {added} 件追加、{replaced} 件置換、{removed} 件除外します。",
+        "viewDifference": "両方のバージョンを比較",
+        "useLocalVersion": "ローカル版を使用",
+        "useRemoteVersion": "リモート版を使用",
+        "keepBoth": "両方のコピーを保持",
         "unresolved": "未解決の競合：{count} 件",
         "nativeReviewAction": "データの差分を確認",
         "nativeReviewRequired": "接続を保存しました。差分を確認して承認するまで同期は停止します。キャンセルやページを離れた場合も停止を維持します。",
@@ -2525,13 +2606,13 @@
           "deleted": "リモートで削除"
         },
         "nativeSummary": "ローカル：変更 {changes} 件 · 保留中のコマンド {commands} 件\nリモートオブジェクト：現在 {currentRemote} · 切替先 {nextRemote}",
-        "backupHint": "Before execution, recoverable local and remote snapshots are saved in this device’s application data directory. Backup or validation errors stop the operation. The location is shown below.",
+        "backupHint": "実行前にローカルとリモートの復元用スナップショットをこの端末のアプリデータフォルダーに保存します。バックアップや検証に失敗すると処理は停止します。保存場所は以下のとおりです。",
         "acknowledge": "データの変更内容を理解し、続行します",
         "confirmationRequired": "開始するには確認が必要です",
         "confirmationReady": "確認済みです。切り替えを開始できます",
         "acknowledgeHint": "上のチェックボックスを選択し、「確認して切り替える」をクリックすると開始します。",
-        "whyConfirm": "Why confirm again?",
-        "confirmationReason": "Switching changes the data source. Keeping local replaces remote content; using remote replaces local content. Unique items on the replaced side leave the active scope. Confirmation prevents choosing the wrong direction. Changed data requires a fresh scan and decision.",
+        "whyConfirm": "再確認が必要な理由",
+        "confirmationReason": "切り替えるとデータソースが変わります。ローカルを保持するとリモートの内容が、リモートを使用するとローカルの内容が置き換わります。置換される側だけにある項目は同期範囲から外れます。方向を確認してください。データが変わった場合は再スキャンして選び直してください。",
         "stale": "ローカルデータ、リモートデータ、または同期設定の整合性を確認できなかったため、前のプレビューは無効になりました。再スキャンし、最新の差分を確認してから実行してください。",
         "staleDetails": {
           "stage": "失敗した処理：{path}",
@@ -2572,20 +2653,20 @@
         },
         "unindexedItemConflict": "リモートのインデックスまたは旧形式のデータと、インデックスから参照されていない同名ファイルの内容が異なります：{path}。別の内容を上書きしないよう、書き込み前に処理を停止しました。まずリモートで両方のバージョンを確認・整理してから、再スキャンしてください。",
         "partialFailure": "一部の変更は完了している可能性があります。自動同期は一時停止し、バックアップは保持されています。",
-        "backupLocation": "Recoverable backup (application data directory): {path}",
+        "backupLocation": "復元用バックアップ（アプリデータフォルダー）：{path}",
         "completedHint": "同期と検証が完了し、メインの同期先を更新しました。",
         "confirmExecute": "確認して切り替える",
-        "back": "Adjust choices",
-        "rescanRetry": "Scan again and retry",
-        "keepOpen": "Processing automatically; live progress is shown here.",
+        "back": "選択を変更",
+        "rescanRetry": "再スキャンしてやり直す",
+        "keepOpen": "自動処理中です。進捗はここに表示されます。",
         "phases": {
           "list": "リモートディレクトリをスキャン中…",
           "validate": "両側の変更を再確認中…",
-          "scan": "Reading listings and content…",
-          "compare": "Comparing module content…",
-          "backup": "Saving recoverable backups…",
-          "apply": "Processing data…",
-          "verify": "Verifying results…",
+          "scan": "一覧と内容を読み込み中…",
+          "compare": "モジュールの内容を比較中…",
+          "backup": "復元用バックアップを保存中…",
+          "apply": "データを処理中…",
+          "verify": "結果を検証中…",
           "start": "切り替え先のプラットフォームで同期を開始中…"
         },
         "startupTasks": {
@@ -2603,42 +2684,42 @@
           "save": "同期設定を保存中…"
         },
         "modules": {
-          "notes": "Markdown notes",
-          "assets": "Note assets",
-          "records": "Records",
-          "tags": "Tags",
-          "canvases": "Canvases",
-          "conversations": "Conversations",
-          "settings": "Syncable settings",
-          "memories": "Memories and policy",
-          "dataAssets": "Record and conversation assets"
+          "notes": "Markdown ノート",
+          "assets": "ノートの添付ファイル",
+          "records": "記録",
+          "tags": "タグ",
+          "canvases": "キャンバス",
+          "conversations": "チャット",
+          "settings": "同期可能な設定",
+          "memories": "メモリとポリシー",
+          "dataAssets": "記録とチャットの添付ファイル"
         },
         "strategyRequired": "続行する前に処理方法を選択してください。マージ、ローカルデータの使用、リモートデータの使用では、データの変更内容が異なります。",
         "strategies": {
-          "merge": "Merge",
-          "local": "Keep local",
-          "remote": "Use remote"
+          "merge": "統合",
+          "local": "ローカルを保持",
+          "remote": "リモートを使用"
         },
         "descriptions": {
           "merge": "両側の内容を統合し、競合は手動で選択します。",
           "local": "ローカルの内容でリモートを置き換えます。",
           "remote": "リモートの内容でローカルを置き換えます。"
         },
-        "interrupted": "The previous switch did not finish. Automatic sync is paused. Scan both sides again to continue.",
-        "editorBusy": "The editor is still saving or processing content. Wait for it to finish, then retry.",
-        "chatBusy": "A conversation reply is still being generated. Wait until it finishes before switching.",
-        "missingReference": "Some selected records are missing their tags or related content. Adjust the scope or scan again before any data is written.",
-        "noModules": "No eligible sync modules are enabled. The platform will be enabled without changing existing content.",
-        "remoteFileCount": "Found {count} remote files, including app data files. Rows count content items by module, including deletion markers.",
-        "messages": "{count} messages",
+        "interrupted": "前回の切り替えが完了していないため、自動同期を一時停止しました。両側を再スキャンして続行してください。",
+        "editorBusy": "エディターで保存または処理中です。完了後にやり直してください。",
+        "chatBusy": "チャットの返信を生成中です。完了してから切り替えてください。",
+        "missingReference": "選択した記録の一部にタグや関連データがありません。書き込む前に対象を変更するか、再スキャンしてください。",
+        "noModules": "対象の同期モジュールが有効になっていません。既存の内容を変更せずにプラットフォームを有効にします。",
+        "remoteFileCount": "アプリデータを含むリモートファイルが {count} 件見つかりました。各行には削除マーカーを含むモジュール別の項目数が表示されます。",
+        "messages": "メッセージ {count} 件",
         "emptyLegacyFiles": "空ファイル：{paths}。「統合」または「ローカルを保持」で再作成してください。",
         "unavailableRemoteData": "リモートスナップショットが空のため、ローカルを上書きできません。",
-        "unreadableSnapshot": "Unavailable (empty file)",
-        "cannotCompare": "There is no readable remote snapshot to compare.",
+        "unreadableSnapshot": "利用不可（空のファイル）",
+        "cannotCompare": "比較できるリモートスナップショットがありません。",
         "invalidJsonFile": "リモートデータ「{path}」の JSON が無効または途中で切れています。同期を停止しました。ファイルを修復して再試行してください。破損データを空データとして扱うことはありません。",
         "selfHostedInvalidResponse": "セルフホスト API の応答が空か、不正な形式です（{path}）。サーバーの稼働状況と API サービスのアドレスを確認して再試行してください。",
         "selfHostedAuthenticationRequired": "セルフホストのログインが無効です（{path}）。設定で再認証してから再試行してください。",
-        "selfHostedSecureStorageUnavailable": "システムの資格情報ストアにアクセスできなかったため、自動同期を一時停止しました。「再試行」をクリックして、アクセスを再度許可してください。",
+        "selfHostedSecureStorageUnavailable": "ローカルの同期認証は利用できません。自動同期が乱用されます。現在のアクションを再試行します。",
         "emptyJsonFile": "リモートデータ「{path}」の内容が空です。同期を停止しました。ファイルまたはネットワーク応答を確認して再試行してください。",
         "invalidSchemaFile": "リモートデータ「{path}」の構造が無効です。同期を停止しました。ファイルを修復して再試行してください。ローカルデータは消去されません。",
         "conditionalUnsupported": "このサービスまたはファイルのバージョンでは、信頼できる条件付き書き込みを実行できません。処理を停止しました。「リモートを使用」で読み込むか、条件付き書き込みに対応するサービスを選択してください。",
@@ -2671,7 +2752,7 @@
         "selectedModules": "{count} 個のモジュールを選択中",
         "dataOverview": "データの概要",
         "moduleDetails": "モジュールの詳細と同期範囲",
-        "sameCount": "一致 {count}",
+        "sameCount": "一致 {count} 件",
         "localOnlyCount": "ローカルのみ {count}",
         "remoteOnlyCount": "リモートのみ {count}",
         "conflictCount": "{count} 件の競合",
@@ -2731,7 +2812,48 @@
         "nativeBootstrapIncomplete": "{path} 個のスナップショットオブジェクトを端末に適用できませんでした。初期化は未完了のまま、失敗項目を再試行します。",
         "nativeLocalSnapshotPending": "サーバーは変更を受け入れましたが、端末のコピーの復元が未完了です。再試行を待ち、既存のバックアップを保持してください。",
         "nativeTagIdentityMissing": "このタグには端末の同期IDがありません。NoteGenを再起動してデータ初期化を完了し、再試行してください。",
-        "nativeStorageBudgetExceeded": "アカウントまたはインスタンスの保存容量予算に達しました。管理者に上限の調整または保持データの整理を依頼してください。"
+        "nativeStorageBudgetExceeded": "アカウントまたはインスタンスの保存容量予算に達しました。管理者に上限の調整または保持データの整理を依頼してください。",
+        "targetAccount": "ターゲットアカウント",
+        "targetService": "ターゲットサービス",
+        "editSyncScope": "同期スコープの変更",
+        "returnToSetup": "同期設定に戻る",
+        "returnToConnection": "接続設定をチェックする",
+        "signInToContinue": "続行してもう一度サインイン",
+        "searchDifferences": "差分検索",
+        "noMatchingDifferences": "一致の相違無し",
+        "showMoreDifferences": "より多くの違いを表示",
+        "differenceSearchCount": "{shown} の {matched} のマッチ ({total} の合計の違い)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "ローカルコンテンツをアップロードし、同期を有効にします",
+            "description": "サーバはノートや他のコンテンツを持っていません。現行の同期スコープ内でコンテンツをアップロードすることを確認します。"
+          },
+          "download": {
+            "action": "コンテンツをダウンロードし、同期を有効にします",
+            "description": "この装置にノートか他の内容がありません。サーバのコンテンツをこのデバイスに同期するように確認します。"
+          },
+          "merge": {
+            "action": "コンテンツをマージし、同期を有効にします",
+            "description": "両方にデータがあります。片方にしかない内容は残し、共通の項目と削除は同期バージョンに従って処理します。"
+          },
+          "enable": {
+            "action": "双方向同期を有効にする",
+            "description": "ネザー側はノートや他のコンテンツを持っています。新しいコンテンツは自動的に同期され、設定は同期設定に従います。"
+          }
+        },
+        "officialMergeRequired": "NoteGen の公式同期では双方向に統合します。データを再確認してから続行してください。",
+        "localLibraryFolder": "ローカルフォルダ",
+        "remoteLibrary": "同期先のクラウドワークスペース",
+        "newRemoteLibrary": "確認後クラウドワークスペースを作成",
+        "initialLibraryInvalid": "選択したクラウドワークスペースは、このフォルダでは利用できません。公式の同期設定に戻り、ワークスペースを選択し、再びスキャンします。",
+        "nativeEpochReviewRequired": "公式サービスの同期版が変更されました。このワークスペースの同期は、パユースされています。ローカルファイルとペンディングの変更は保存されます。回復オプションを検討するためにNoteGenサポートにお問い合わせください。",
+        "nativeWorkspaceProfileMismatch": "このライブラリは別の同期アカウントに既にリンクされています。異なるライブラリを選択します。",
+        "nativeRateLimited": "リクエスト数が多い。もう一度お試しください。",
+        "nativeMaintenance": "サーバはメンテナンスを受けています。ローカルの変更を保存し、サービスが返したときに同期することができます。",
+        "nativeAccountQuota": "アカウントが同期ストレージから実行されます。Webアカウントで空き容量を解放し、もう一度お試しください。",
+        "nativeServerQuota": "サーバは同期ストレージから実行しています。管理者に連絡するか、後で再度試みて下さい。",
+        "nativeAttachmentTooLarge": "添付ファイルは、サーバーのファイルサイズ制限を超える。サイズを減らし、もう一度お試しください。",
+        "selfHostedSessionRequired": "同期アカウントにサインインして続行します。"
       }
     },
     "imageHosting": {
@@ -2894,7 +3016,7 @@
         "description": "セルフホストされた Lsky Pro 画像サービスに接続",
         "apiUrl": "API URL",
         "apiUrlDesc": "https://example.com/api/v1 のようにバージョンを含む API ルートを入力します。",
-        "token": "API Token",
+        "token": "API トークン",
         "tokenPlaceholder": "Bearer Token を入力",
         "strategyId": "ストレージ戦略 ID",
         "strategyIdPlaceholder": "任意",
@@ -2935,7 +3057,7 @@
       "imagekit": {
         "title": "ImageKit",
         "description": "ImageKit CDN で画像をアップロード、最適化、配信",
-        "privateKey": "Private Key",
+        "privateKey": "秘密鍵",
         "privateKeyDesc": "ローカル設定にのみ保存し、ImageKit のサーバー側アップロード API に使用します。",
         "folder": "アセットフォルダー"
       },
@@ -3059,7 +3181,7 @@
       "emptyDesc": "テンプレートを作成すると、AI が一定の構成で記録を整理できます。",
       "deleteConfirm": "このテンプレートを削除してもよろしいですか？",
       "status": "状態",
-      "name": "名称",
+      "name": "名前",
       "content": "内容",
       "scope": "範囲",
       "selectScope": "範囲を選択",
@@ -3136,7 +3258,7 @@
       "clearFilesConfirm": "ローカルの画像、記事、一時ファイルが完全に削除されます。この操作は元に戻せません。続行しますか？",
       "filesCleared": "ファイルをクリアしました",
       "dataClearedRestartTitle": "再起動が必要です",
-      "dataClearedRestartDesc": "データをクリアしました。アプリを終了しますので、もう一度起動してください。",
+      "dataClearedRestartDesc": "次の起動は、設定とデータベースをクリアし、取得開始ガイドが表示されます。",
       "cancelButton": "キャンセル",
       "confirmClearButton": "完全に削除",
       "clearButton": "クリア",
@@ -3148,21 +3270,22 @@
       "importConfigSuccessMobile": "設定のダウンロードに成功しました。手動でアプリを再起動してください",
       "exportConfigSuccess": "エクスポート成功",
       "importButton": "インポート",
-      "exportButton": "エクスポート"
+      "exportButton": "エクスポート",
+      "clearDataFailed": "データのクリーンアップを開始できません"
     },
     "localMcp": {
       "title": "AI から NoteGen へのアクセス",
-      "desc": "他のローカル AI ツールが MCP 経由で現在のワークスペースにアクセスできます。",
-      "serviceTitle": "NoteGen MCP Server",
+      "desc": "AI ツールが MCP 経由で現在のワークスペースにアクセスできるようにします。アクセスはデフォルトでローカルです。",
+      "serviceTitle": "NoteGen MCP サーバー",
       "running": "実行中",
       "stopped": "停止中",
-      "error": "ポートエラー",
+      "error": "スタート失敗",
       "portErrorTitle": "ローカル MCP Server を起動できませんでした",
       "permissionDesc": "外部 AI は現在のワークスペース（{workspace}）内のすべての Markdown ファイルを管理でき、ワークスペースの切り替えにも自動で追従します。",
       "defaultWorkspace": "既定のワークスペース",
       "defaultConnectionName": "NoteGen",
       "portTitle": "サービスポート",
-      "portDesc": "このデバイス内でのみ待ち受け、保存後すぐに反映されます。既存の Agent は接続先の更新が必要です。",
+      "portDesc": "すぐに効果をとります。既存のエージェントは、接続アドレスを更新する必要があります。",
       "save": "保存",
       "portInvalid": "ポートは 1024 から 65535 までの整数で指定してください",
       "portSaved": "サービスポートを更新しました",
@@ -3182,7 +3305,22 @@
       "done": "完了",
       "loadFailed": "ローカル MCP 設定を読み込めませんでした",
       "updateFailed": "ローカル MCP Server を更新できませんでした",
-      "actionFailed": "接続操作に失敗しました"
+      "actionFailed": "接続操作に失敗しました",
+      "hostTitle": "聴く",
+      "hostDesc": "ローカルアクセスは127.0.0.1を使用します。他の装置のために、このコンピュータのLAN IPを使用して下さい。",
+      "localOnly": "このデバイスのみ",
+      "unsavedHost": "変更を中止しました。保存されたアドレスは{host}です。",
+      "allIpv4": "すべてのIPv4インターフェイス(0.0.0.0)",
+      "customHost": "注文 IP",
+      "hostInvalid": "有効なIPv4かIPv6の住所を入力してください",
+      "hostSaved": "アドレスを更新する",
+      "hostUpdateFailed": "リスニングアドレスを更新できませんでした",
+      "confirmTitle": "ネットワークへのアクセスを許可する MCP ?",
+      "confirmDesc": "サーバーは起動時に {host} で接続を待ち受けます。0.0.0.0 と :: はそれぞれ IPv4 と IPv6 の全インターフェースを対象にします。 HTTP ではキーとノートが暗号化されずに送信されます。 キーを持つ人は誰でもノートを閲覧、編集、削除できます。信頼できるネットワークでのみ使用し、ネットワークを切り替える前にローカル接続に戻してください。",
+      "enableServer": "サーバを有効にする",
+      "exposedTitle": "ネットワークアクセスを有効に",
+      "exposedDesc": "{host} で待ち受け中です。 HTTP ではキーとノートが暗号化されずに送信されます。 信頼できるネットワークでのみ使用してください。",
+      "wildcardHint": "コピーされた構成はローカルURL {endpoint}を使用します。他のデバイスでは、このコンピュータのLAN IPにループバックアドレスを置き換えます。"
     },
     "chat": {
       "title": "会話設定",
@@ -3250,10 +3388,10 @@
         }
       },
       "conversationTitle": {
-        "title": "会话标题",
+        "title": "チャットのタイトル",
         "model": {
-          "title": "标题生成模型",
-          "desc": "选择用于生成会话标题的 AI 模型"
+          "title": "タイトル生成モデル",
+          "desc": "チャットのタイトルを生成する AI モデルを選択"
         }
       }
     },
@@ -3312,7 +3450,7 @@
         "title": "カスタムモデル設定",
         "descWithoutModels": "カスタムAIモデル設定を追加して、より強力なモデルサービスを使用しましょう。"
       },
-      "config": "配置单",
+      "config": "設定一覧",
       "custom": "カスタムプラットフォーム",
       "addCustomModel": "自定義",
       "deleteCustomModel": "プラットフォームを削除",
@@ -3320,7 +3458,7 @@
       "copyConfig": "プラットフォームを複製",
       "builtin": "内蔵",
       "modelSupport": "標準的な AI チャット API に対応",
-      "apiKeyUrl": "Create API Key",
+      "apiKeyUrl": "API キーを作成",
       "modelType": {
         "title": "モデルタイプ",
         "desc": "能力に基づいてAIモデルのタイプを選択します",
@@ -3415,6 +3553,31 @@
           "desc": "Markdownエディタ用のAIインライン補完、GitHub Copilotに類似、素早く続きの内容を生成"
         },
         "poweredBy": "SiliconFlowによる技術サポート"
+      },
+      "speech": {
+        "convertRecordingToWav": "アップロード前に録音をWAVに変換",
+        "connected": "トランスクリプションエンドポイントが応答します。サイレントサンプルは精度を測定しません。",
+        "auto": "自動",
+        "playback": "音声配信",
+        "pcm": "PCM ストリーム (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "ストリーミングゲートウェイ (stream=true)",
+        "file": "オーディオファイル",
+        "format": "オーディオ形式",
+        "formatHint": "自動再生モードの最初の24 kHzモノPCMを試します。ファイルの形式を選択すると、セグメントで再生できます。",
+        "omitVoice": "ボイスを省略し、サーバーのデフォルトを使用する",
+        "omitSpeed": "速度を省略して下さい",
+        "inherit": "音声設定を使用する",
+        "handshake": "リアルタイム接続パラメータ",
+        "intent": "OpenAI(予定)",
+        "model": "ゲートウェイ(インテント+モデル)",
+        "language": "文字起こしの言語",
+        "languageHint": "空の場合の自動検出、例えば。zh または en",
+        "prompt": "トランスクリプションプロンプト",
+        "temperature": "ファイル転送温度(0～1)",
+        "parameters": "余分変数(要求JSON)",
+        "parametersHint": "プロバイダー固有のフィールドを追加します。上記の認証情報とフィールドを省略します。",
+        "invalid": "モデル、オーディオ、その他の予約フィールドなしでJSONオブジェクトを入力します。"
       }
     },
     "imageMethod": {
@@ -3749,7 +3912,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "タグを管理",
+      "manage": "タグの編集",
       "help": "複数のタグを選択できます。アイデア/音楽のように / で階層化できます。メインタグは保存先として保持され、「タグを移動」で変更できます。保存後に反映されます。",
       "primary": "メインタグ",
       "search": "タグを検索・作成",
@@ -3816,7 +3979,7 @@
       "savedWithType": "{type} を保存しました。続けて編集または整理できます。",
       "viewRecord": "表示",
       "processingInBackground": "バックグラウンドで処理中です。完了後、記録一覧に表示されます。",
-      "elapsedSeconds": "{seconds}s",
+      "elapsedSeconds": "{seconds}秒",
       "importAudio": "音声をインポート",
       "smartClipboard": "クリップボード",
       "clipboardEmpty": "クリップボードは空です",
@@ -3862,7 +4025,7 @@
       "screenshotRecognizing": "認識中...",
       "screenshotRecognizeAgain": "再認識",
       "screenshotAiDescription": "AI 説明",
-      "screenshotOcrContent": "OCR 内容",
+      "screenshotOcrContent": "OCR の内容",
       "screenshotCopyImageLink": "画像リンクをコピー",
       "screenshotShowInFolder": "フォルダで表示",
       "screenshotKeyboardHint": "Enter で保存、Esc でキャンセル、矢印キーでソース切替。",
@@ -3893,18 +4056,48 @@
         "moreActions": "その他の操作",
         "tag": "タグ",
         "discardTitle": "未保存の変更を破棄しますか？",
-        "discardDescription": "このページを離れると、変更内容は保存されません。",
-        "discard": "変更を破棄"
+        "discardDescription": "このドラフトを編集したり、破棄したりすることができます。",
+        "discard": "変更を破棄",
+        "bodyTools": "コンテンツツール",
+        "copyBody": "コンテンツのコピー",
+        "exportBody": "コンテンツのエクスポート",
+        "openOriginalPage": "オリジナルページを開く",
+        "recognizeText": "テキストの認識",
+        "recognitionChanged": "認識時に記録が変更されます。それを見直し、もう一度試してみてください。",
+        "regeneratingDescription": "説明を生成する...",
+        "imageBody": "テキスト",
+        "imageView": "画像",
+        "imageViewMode": "レコードビュー",
+        "showImageDescription": "画像の説明を表示",
+        "hideImageDescription": "画像の説明を隠す",
+        "editImageConflict": "画像が変更されました。最新の画像を読み込むために、この記録を再開します。",
+        "editImageProcessing": "画像はそのまま処理されます。一度に再び保存してみてください。",
+        "editDescription": "編集の説明",
+        "descriptionHelp": "説明はレコードリストとタブに表示されます。",
+        "descriptionLoadFailed": "レコードの説明をロードできませんでした。",
+        "descriptionChanged": "説明が変更される場合があります。エディタを再起動して最新バージョンをロードします。",
+        "backToTop": "トップへ戻る",
+        "classification": "タグ",
+        "copySource": "パスをコピー",
+        "todoTitle": "タイトル",
+        "todoNotes": "ノート",
+        "todoNotesPlaceholder": "ノートを追加...",
+        "linkUrl": "URL",
+        "readOnly": "読み取り専用",
+        "emptyContent": "内容がありません",
+        "saveFailed": "保存できない",
+        "retrySave": "再試行保存",
+        "previewImage": "プレビュー画像"
       },
       "type": {
         "scan": "スキャン",
         "image": "イラスト",
         "screenshot": "スクリーンショット",
         "text": "テキスト",
-        "recording": "录音",
+        "recording": "録音",
         "file": "ファイル",
         "link": "リンク",
-        "todo": "Todo",
+        "todo": "タスク",
         "pdf": "PDF",
         "upload": "アップロード",
         "download": "ダウンロード",
@@ -3915,9 +4108,9 @@
         "organizeAs": "整理先",
         "template": "テンプレート",
         "setting": "設定",
-        "confirm": "确认",
-        "cancel": "取消",
-        "removeThinking": "移除思考过程",
+        "confirm": "確認",
+        "cancel": "キャンセル",
+        "removeThinking": "思考過程を削除",
         "stop": "停止"
       },
       "uploadSuccess": "記録アップロード成功",
@@ -3985,7 +4178,10 @@
         "cancel": "キャンセル",
         "selectTag": "タグを選択",
         "completed": "完了",
-        "uncompleted": "未完了"
+        "uncompleted": "インコンプリート",
+        "status": "状態",
+        "markCompleted": "完了にする",
+        "markUncompleted": "未完了にする"
       },
       "clipboard": {
         "detectedImage": "クリップボードの画像を検出しました",
@@ -4233,7 +4429,7 @@
       }
     },
     "chat": {
-      "condensing": "正在压缩上下文...",
+      "condensing": "コンテキストを圧縮中…",
       "condensed": {
         "message": "過去のメッセージ {count} 件を圧縮しました",
         "summary": "継続用の要約"
@@ -4252,19 +4448,18 @@
         "noPrompt": "プロンプトが設定されていません",
         "configureModel": "モデルを設定",
         "recentConversations": "最近の会話",
-        "deleteConversation": "会話を削除",
         "conversationHistory": "会話履歴",
         "viewMore": "もっと見る",
         "messages": "件のメッセージ",
-        "searchPlaceholder": "会話を検索...",
+        "searchPlaceholder": "タイトルやメッセージを検索する",
         "noMatchingConversations": "一致する会話が見つかりませんでした",
         "noConversationHistory": "まだ会話履歴がありません",
         "quickPrompts": {
-          "title": "快速开始",
-          "writeNote": "帮我写一篇笔记",
-          "summarize": "帮我总结这段内容",
-          "brainstorm": "帮我头脑风暴一些想法",
-          "explain": "帮我解释这个概念"
+          "title": "クイックスタート",
+          "writeNote": "ノートを書いてください",
+          "summarize": "この内容を要約してください",
+          "brainstorm": "アイデアをいくつか出してください",
+          "explain": "この概念を説明してください"
         }
       },
       "newChat": "新しいタグで対話を開始",
@@ -4280,13 +4475,19 @@
         "unlockContext": "ロックを解除",
         "removeContext": "関連付けを削除",
         "placeholder": {
-          "default": "メッセージを入力...",
+          "default": "質問をしたり、ノートを記事に変えたり...",
           "pending": "メッセージを入力し、送信後に保留リストで調整できます...",
           "approval": "現在の保留中の操作を置き換える変更指示を入力...",
           "noApiKey": "API Keyが設定されていないため、AIチャットを使用できません...",
           "on": "AIサジェスト有効",
           "off": "AIサジェスト無効",
-          "noPrimaryModel": "メインモデルが設定されていないため、AIチャットを使用できません..."
+          "noPrimaryModel": "メインモデルが設定されていないため、AIチャットを使用できません...",
+          "chat": "チャットしたいですか?",
+          "write": "今日はどんなことを書いてみたいですか?",
+          "create": "質問をしたり、ノートを整理したり、記事を書く",
+          "task": "質問をしたり、タスクを記述したり...",
+          "help": "どうすればいいですか?",
+          "shortcuts": "質問をし、@ を参照する内容または / スキルを使用する"
         },
         "translate": {
           "tooltip": "翻訳",
@@ -4301,7 +4502,7 @@
         "send": "送信",
         "steer": "タスクを調整",
         "stop": "停止",
-        "stopped": "对话已终止",
+        "stopped": "チャットを終了しました",
         "terminate": "終了",
         "tagLink": {
           "on": "タグとリンク済み",
@@ -4370,6 +4571,14 @@
           "clipboard": {
             "title": "クリップボード監視",
             "description": "クリップボードの内容を自動取得"
+          },
+          "autoTitle": {
+            "title": "チャットタイトルをAIで生成",
+            "description": "新しいチャットは、最初のテキストメッセージを使用して、現在のモデルに1つの追加のリクエストをします。一時的なチャットは除外されます。"
+          },
+          "autoLink": {
+            "title": "自動リンクオープンコンテンツ",
+            "description": "現在のノート、レコード、キャンバス、またはWebページをチャットに含めます。"
           }
         },
         "addAttachment": {
@@ -4546,7 +4755,7 @@
               "scriptName": "スクリプト名",
               "command": "コマンド",
               "name": "Skill 名",
-              "skill_id": "Skill ID",
+              "skill_id": "スキル ID",
               "source": "提供元",
               "revision": "固定リビジョン",
               "scope": "インストール先",
@@ -4654,6 +4863,26 @@
               "install_skill_node_dependencies": {
                 "title": "Skill の Node.js パッケージをインストール",
                 "description": "一覧の npm パッケージをこの Skill 専用の環境にダウンロードします。パッケージのインストールスクリプトは実行しません。"
+              },
+              "conversation_archive": {
+                "title": "アーカイブの会話",
+                "description": "アシスタントは、このチャットをアーカイブし、すべてのメッセージを維持するために移動します。現在の実行は続行しますが、将来の自動実行は一時停止します。"
+              },
+              "conversation_restore": {
+                "title": "会話の復元",
+                "description": "アシスタントはチャットリストにこのチャットを戻します。手動でリンクされたタスクを再開する必要があります。"
+              },
+              "conversation_create": {
+                "title": "会話を作成する",
+                "description": "アシスタントは、新しいチャットでこれらの指示に従ってください。進捗状況を追跡できます。",
+                "handoff": "アシスタントは、実行せずに新しいチャットでこのメッセージを保存します。",
+                "conversationTitle": "会話タイトル",
+                "content": "最初のメッセージ"
+              },
+              "conversation_rename": {
+                "title": "会話の名前を変更",
+                "description": "AIは、この会話のタイトルを更新します。",
+                "id": "会話 ID"
               }
             },
             "previewBefore": "変更前",
@@ -4682,6 +4911,61 @@
             "retry": "再試行",
             "submitError": "送信できませんでした。もう一度お試しください。",
             "expiredDescription": "この操作は終了しました。現在のチャットで新しく開始してください。"
+          },
+          "editorProposedDiff": "提案された差分を表示",
+          "editorEditSkipped": "未適用の編集",
+          "changes": {
+            "diff": "差分を表示",
+            "proposedDiff": "提案された差分",
+            "addedCount": "{count} ライン追加",
+            "removedCount": "{count} ライン削除",
+            "wrap": "ラップライン",
+            "unchanged": "コンテンツは変更されません。",
+            "diffRegion": "ファイルの変更、スクロールしてレビューする",
+            "before": "変更前",
+            "after": "変更後",
+            "content": "内容",
+            "showContext": "{count} 変更されていない行を表示",
+            "hideContext": "崩壊のコンテキスト",
+            "addedLine": "追加",
+            "removedLine": "削除",
+            "contextLine": "コンテクスト",
+            "hunkCount": "地区: {count}",
+            "hunkPosition": "{total}の{current}の変更",
+            "previous": "前へ",
+            "next": "次へ",
+            "showMoreChanges": "残りの{count}行を表示",
+            "noNewline": "末尾に改行しない",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "ファイル変更",
+            "fileCount": "この実行中のファイル: {count}",
+            "operationCount": "変更: {count} の最も新しい最初",
+            "applied": "応用分野",
+            "not-applied": "変更は適用されません",
+            "cancelled": "キャンセル; この変更は適用されません",
+            "stale": "元のコンテンツが変更されました。この編集は適用されません",
+            "unverified": "結果は検証が必要です。現在のファイルを確認してください。",
+            "unverifiedShort": "ユニファイド",
+            "actualDiff": "実際のコンテンツの違い",
+            "inlineUnavailable": "エディタのプレビューは利用できません。下記の差分を確認してください。",
+            "reverted": "逆転",
+            "created": "作成されたファイル",
+            "deleted": "削除されたファイル",
+            "updated": "コンテンツ更新",
+            "undo": "この変更を逆転させる",
+            "undoLatestFirst": "このファイルへの新しい変更を最初に変換します。",
+            "undoHistoryUnsaved": "コンテンツは復元されましたが、再変換記録は保存されていません。",
+            "undoContentUnsaved": "エディタのコンテンツは復元されましたが、ファイルに保存されていません。閉じる前に保存します。",
+            "undoRefreshIncomplete": "コンテンツは復元されましたが、インターフェイスは爽やかに終了していません。ファイルを再オープンして確認します。",
+            "undoReason": {
+              "changed": "ファイルが新しい変更があったので、何も再変換されていない。",
+              "workspace": "元のワークスペースに戻り、この変更を反転させます。",
+              "unavailable": "この変更は、現在復元できません。",
+              "failed": "逆転は完了しなかった。もう一度お試しください。",
+              "busy": "再変換する前に、現在のタスクを終了するのを待ってください。"
+            },
+            "stalePreview": "コンテンツまたはエディタモードが変更されました。この提案をキャンセルし、新しい差分を生成します。"
           }
         },
         "fileLink": {
@@ -4731,7 +5015,7 @@
             }
           },
           "skills": {
-            "title": "Skills",
+            "title": "スキル",
             "scope": {
               "global": "グローバル",
               "project": "ワークスペース"
@@ -4779,14 +5063,16 @@
         }
       },
       "messageControl": {
-        "words": "字",
+        "words": "文字",
         "summary": "要約",
         "readAloud": "音声読み上げ",
         "playing": "再生中",
         "loading": "準備中",
         "stop": "停止",
         "copy": "コピー",
-        "copied": "コピーしました"
+        "copied": "コピーしました",
+        "speechFallback": "読書のためのシステムの声を使用して下さい。",
+        "speechFailed": "読み上げられません。音声設定を確認するか、後でもう一度お試しください。"
       },
       "ragSources": {
         "label": "{sources}を参照",
@@ -4805,7 +5091,9 @@
         "tagLabel": "タグ {id}",
         "skillsUsed": "{count} 個のスキルを使用",
         "expandDescription": "説明を展開",
-        "collapseDescription": "説明を折りたたむ"
+        "collapseDescription": "説明を折りたたむ",
+        "recordUnavailable": "この装置で使用できないオリジナルレコード",
+        "sourceUnavailable": "この装置で利用できなくなった元のソース"
       },
       "preview": {
         "close": "閉じる",
@@ -4943,10 +5231,201 @@
           "OPEN_FAILED": "ファイルを開けません。対応するアプリがインストールされているか確認してください。",
           "SAVE_FAILED": "選択した場所へコピーできません。再試行してください。"
         }
+      },
+      "schedule": {
+        "tab": "タスク",
+        "empty": "タスクはまだありません",
+        "emptyHint": "「毎日午前9時、ブラック・ミスのニュースを検索し、要約をノートとして保存する」とチャットで質問してみてください。",
+        "create": "タスクを作成",
+        "edit": "タスクを編集",
+        "manage": "タスクを管理",
+        "running": "実行中",
+        "paused": "一時停止中",
+        "ended": "終了",
+        "scheduled": "有効化",
+        "next": "次の実行 {time}",
+        "last": "最後の実行 {time} · {status}",
+        "status": {
+          "completed": "完了",
+          "empty": "新着なし",
+          "failed": "失敗",
+          "stopped": "停止済み"
+        },
+        "autoPaused": "3つの連続故障後に溶かします。再開前の設定をご確認ください。",
+        "run": "今すぐ実行",
+        "preview": "試しに実行",
+        "pause": "タスクを一時停止",
+        "resume": "タスクを再開",
+        "skip": "次回の実行をスキップ",
+        "remove": "タスクを削除",
+        "confirm": {
+          "run": "“{title}” を実行します。保存された指示、モデル、パーミッションを使用し、設定したようにノートを保存します。",
+          "preview": "“{title}”の保存された指示をテストしますか? 選択したモデルとパーミッションを使用します。結果は、ノートを作成せずにチャットに滞在します。",
+          "skip": "「{title}」で次の実行をスキップしますか? これが最後の実行の場合、タスクは終了します。",
+          "remove": "タスク「{title}」を削除しますか？チャットと保存済みのノートは残ります。"
+        },
+        "done": {
+          "pause": "タスクを一時停止しました",
+          "resume": "タスク再開",
+          "skip": "次はスキップされた実行",
+          "remove": "タスク削除"
+        },
+        "repeat": "リピート",
+        "frequency": {
+          "once": "あと一回",
+          "interval": "時間間隔",
+          "daily": "毎日",
+          "weekdays": "月～金",
+          "weekly": "毎週",
+          "monthly": "毎月"
+        },
+        "time": "現地時間",
+        "date": "実行日",
+        "pickTime": "時間を選択してください",
+        "pickDate": "日付を選択してください",
+        "hour": "日 時",
+        "minute": "ツイート",
+        "clearDate": "明確な日付",
+        "hours": "運行時間",
+        "everyHours": "{count}時間ごと",
+        "days": "週の日",
+        "monthDay": "月の日",
+        "lastDay": "毎月最終日",
+        "monthlyDay": "毎月の日 {day}",
+        "shortMonth": "この日付のない月はスキップされます。",
+        "prompt": "各実行の手順",
+        "example": "最近の Black Myth のニュースを探し、各ストーリーをソースリンクでまとめ、以前に報告された項目をスキップします。",
+        "access": "パーミッション",
+        "none": "ふりがな",
+        "requireWeb": "ウェブ検索",
+        "requireWebHint": "検索プロバイダにクエリを送信できるようにします。選択したモデルのWeb検索を有効にします。失敗した検索はノート作成をスキップします。",
+        "readWorkspace": "ワークスペースを読み取る",
+        "readWorkspaceHint": "ノートとレコードへの読み取り専用アクセスを付与します。関連するコンテンツは、選択したモデルに送信されます。",
+        "saveTo": "保存する",
+        "chatOnly": "チャットのみ",
+        "rootFolder": "ルートフォルダー",
+        "noteIn": "ノート · {folder}",
+        "note": "保存として Markdown ノート",
+        "folder": "ワークスペースフォルダ",
+        "createFolderTitle": "フォルダを作成し、タスクを有効にしますか?",
+        "createFolderDescription": "「{folder}」は、このワークスペースに存在しません。これは、それを作成し、任意の欠落した親フォルダを作成します。",
+        "createFolderAndSave": "作成と有効化",
+        "createFolderFailed": "フォルダを作成できません。パスとワークスペースの書き込み権限を確認します。",
+        "root": "根元のための空白を残す",
+        "fileName": "ファイル名",
+        "insertToken": "インサートファイル名変数 {token}",
+        "path": "プレビュー {path}. 重複する名前は番号を取得します。",
+        "template": "Markdownテンプレート(オプション)を選択します。",
+        "clearTemplate": "テンプレートの削除",
+        "templateHint": "テンプレートは、選択したモデルに書式参照として送信されます。",
+        "advanced": "その他の設定",
+        "optionsHint": "モデル、警報および逃された操業",
+        "until": "まで {date}",
+        "model": "チャットモデル",
+        "primary": "プライマリモデルの使用",
+        "notifications": "通知",
+        "notify": {
+          "new": "結果または失敗",
+          "always": "すべての実行",
+          "errors": "失敗だけ",
+          "silent": "オフ"
+        },
+        "missedRuns": "ミスされた実行",
+        "missed": {
+          "once": "一度だけ補完実行",
+          "skip": "5分後にスキップ",
+          "merge": "見逃された期間を結合して下さい"
+        },
+        "endDate": "終了日、包括的(オプション)",
+        "stopWhen": "停止条件(任意)",
+        "stopHint": "たとえば、リリース日が公式の場合、停止します。",
+        "runtimeInfo": "タスクの実行方法",
+        "local": "現在のワークスペースでこのデバイス上でタスクを実行します。NoteGen をモバイルで開いてフォアグラウンドに保管してください。ミスされた実行は、設定に従って実行されます。タスクを一時停止する3つの連続失敗。",
+        "checkEndDate": "次の実行は終了日を過ぎます。詳細設定で変更します。",
+        "noNext": "将来の実行時間を選択してください",
+        "confirmSave": "保存と有効化",
+        "saved": "タスクの保存と有効化",
+        "busy": "この実行が完了するとタスクを編集できます。",
+        "invalid": "日付、時刻、指示を確認してください。指示は最大32,000文字を含むことができます。",
+        "invalidPath": "フォルダとファイル名をチェックします。上記の変数のみを使用してください。",
+        "invalidFolder": "アクセス可能なワークスペースフォルダーを選択します。ファイルやシンボリックリンクを避けてください。",
+        "invalidTemplate": "16,000文字までのこのワークスペースで非空のMarkdownファイルを選択します。",
+        "noModel": "モデル設定で利用可能なチャットモデルを選択します。",
+        "noWeb": "選択したモデルのWeb検索を有効にしたり、権限下でオフに切り替えます。",
+        "changed": "チャットやワークスペースが変更されました。タスクの設定を再開します。",
+        "actionFailed": "アクションを完了できませんでした。タスクの設定を確認し、もう一度お試しください。"
+      },
+      "history": {
+        "viewAll": "すべて表示",
+        "current": "現在",
+        "activeCount": "進行中のチャット：{count, number}",
+        "unreadCount": "新しい結果：{count, number}",
+        "queued": "{count} キュート",
+        "messageCount": "メッセージ：{count, number}",
+        "actions": "管理 “{title}”",
+        "rename": "会話の名前を変更",
+        "suggest": "タイトルの提案",
+        "suggestHint": "最初のテキストメッセージからタイトルを提示するために現在のモデルを尋ねます。保存して適用します。",
+        "suggestFailed": "タイトルは提案できません。モデルとチャットのコンテンツをチェックするか、タイトルを手動で入力してください。",
+        "historyTab": "チャット",
+        "archivedTab": "アーカイブ済み",
+        "showChats": "チャットを見る ({count})",
+        "showArchive": "チャットのアーカイブ ({count})",
+        "archive": "アーカイブ",
+        "restore": "復元",
+        "undo": "元に戻す",
+        "archived": "チャットをアーカイブしました",
+        "archivedNamed": "「{title}」をアーカイブしました",
+        "archivedSchedule": "「{title}」をアーカイブし、そのタスクをパユース",
+        "restoredSchedule": "チャットを復元しました。関連するタスクは自動的には再開されません。チャット上部から管理できます。",
+        "archivedAt": "アーカイブ {time}",
+        "restoreNamed": "復元 “{title}”",
+        "restored": "チャットに復元",
+        "deletePermanently": "完全に削除",
+        "deleteTitle": "「{title}」を完全に削除しますか？",
+        "deleteDescription": "チャットとすべてのメッセージ、関連するタスクを完全に削除します。この操作は取り消せません。保存済みのノートは残ります。",
+        "deleted": "永久に削除されたチャット",
+        "deleteBusy": "このチャットはまだ進行中です。現在の実行を停止するか、チャットを削除する前に終了するのを待ちます。",
+        "deleteFailed": "チャットを削除できません。もう一度お試しください。",
+        "noArchive": "アーカイブされた会話なし",
+        "archiveHint": "チャットメニューからアーカイブを選択します。これをここに開くか、復元するか、または永久に削除することができます。",
+        "archiveNotice": "このチャットはアーカイブされています。再保存して続行します。",
+        "runSavedTask": "上記の指示を実行します",
+        "taskNotStarted": "指示はまだ実行されていません。このチャットを開き、それらを実行します。",
+        "actionFailed": "会話を更新できませんでした。もう一度お試しください。",
+        "openFailed": "会話が開けない。もう一度お試しください。",
+        "openCreated": "開く",
+        "previewFailed": "メッセージは利用できません。タイトルで検索しても構いません。",
+        "emptyHint": "保存されたチャットは、最初のメッセージを送信するとここに表示されます。",
+        "leaveTemporary": "この一時的なチャットを離れる?",
+        "switch": "チャットを切り替える",
+        "groups": {
+          "attention": "入力が必要",
+          "running": "実行中",
+          "unread": "新しい結果",
+          "pinned": "ピン留め済み",
+          "week": "最後の 7 日",
+          "earlier": "アトリエ"
+        },
+        "status": {
+          "idle": "待機中",
+          "analyzing_images": "読書イメージ",
+          "preparing_context": "プリペアリング",
+          "thinking": "思考中",
+          "calling_tool": "ツールの使用",
+          "waiting_approval": "要求の承認",
+          "waiting_answer": "返信が必要",
+          "applying_change": "編集する",
+          "recovering": "回復する",
+          "steering": "調節の調節",
+          "completed": "完了",
+          "stopped": "停止済み",
+          "failed": "失敗"
+        }
       }
     },
     "tag": {
-      "add": "添加标签",
+      "add": "タグを追加",
       "edit": "編集タグ",
       "delete": "削除タグ",
       "deleteConfirm": "本当に削除しますか？",
@@ -5031,7 +5510,12 @@
       "fileType": "キャンバスファイル",
       "defaultTitle": "読み込んだキャンバス",
       "success": "キャンバスを読み込みました",
-      "error": "このファイルを読み込めません"
+      "error": "このファイルを読み込めません",
+      "mermaid": {
+        "header": "Mermaid ダイアグラムを flowchart または graph で起動し、flowchart TD などの方向が続きます。",
+        "syntax": "行 {line} はサポートされていないか、または無効な Mermaid の構文が含まれています。",
+        "empty": "Mermaid ダイアグラムにはノードがありません。"
+      }
     },
     "untitled": "無題のキャンバス",
     "more": "その他の操作",
@@ -5084,7 +5568,7 @@
       "flowchartShapes": "フローチャート",
       "dataShapes": "データとストレージ",
       "favorites": "お気に入り",
-      "recent": "最近使用",
+      "recent": "最近使用した項目",
       "searchShapes": "図形を検索",
       "noShapes": "一致する図形がありません",
       "favorite": "お気に入りに追加",
@@ -5101,7 +5585,7 @@
       "aiDescription": "生成または変更する図を説明",
       "aiGenerate": "AI に送信",
       "aiScopes": {
-        "append": "追加",
+        "append": "追記",
         "replace": "置換",
         "selection": "選択範囲",
         "appendPrompt": "現在の内容を保持し、次の図を追加してください：",
@@ -5383,8 +5867,8 @@
     "outline": "アウトライン",
     "showLeftSidebar": "左サイドバーを表示",
     "hideLeftSidebar": "左サイドバーを非表示",
-    "showCenterPanel": "显示编辑器",
-    "hideCenterPanel": "隐藏编辑器",
+    "showCenterPanel": "エディターを表示",
+    "hideCenterPanel": "エディターを非表示",
     "showRightSidebar": "右サイドバーを表示",
     "hideRightSidebar": "右サイドバーを非表示",
     "searchPlaceholder": "ノート、記録、キャンバスを検索...",
@@ -5417,8 +5901,8 @@
     "heatmap": {
       "title": "直近 26 週間",
       "range": "{startDate} - {endDate}",
-      "less": "少",
-      "more": "多",
+      "less": "少ない",
+      "more": "多い",
       "dayCount": "件の活動",
       "emptyDay": "活動なし"
     },
@@ -5459,7 +5943,7 @@
       "description": "ファイル {fileName} にリモート更新があります",
       "commitInfo": "最新コミット情報",
       "commitMessage": "コミットメッセージ",
-      "author": "作者",
+      "author": "作成者",
       "changes": "変更",
       "confirmMessage": "リモートバージョンをプルしてローカルファイルを上書きしてもよろしいですか？この操作は元に戻せません。",
       "cancel": "キャンセル",
@@ -5473,7 +5957,7 @@
         "menuLabel": "表示と並べ替え",
         "dragHandle": "ドラッグして並べ替え：{section}",
         "reset": "初期設定に戻す",
-        "resetOnboarding": "初回ガイドをリセット",
+        "resetOnboarding": "スタートガイド",
         "sections": {
           "actions": "クイックアクション",
           "onboarding": "はじめに",
@@ -5501,73 +5985,68 @@
         }
       },
       "onboarding": {
-        "title": "初回ガイド",
-        "subtitle": "この 3 つのタスクで NoteGen の基本フローを体験できます。",
-        "start": "開始",
-        "viewHint": "ヒントを見る",
-        "continue": "次へ進む",
+        "title": "はじめに",
+        "start": "レコードボタンを探す",
+        "continue": "続行",
         "completed": "完了",
-        "allDone": "スタートガイドのタスクはすべて完了しました。NoteGen の基本フローは体験済みです。",
-        "stepLabel": "タスク ({current}/{total})",
-        "stepCompletedLabel": "完了したタスク ({current}/{total})",
+        "allDone": "ガイドは完了します。レコードを保存し、ノートを整理し、エージェントと編集します。",
         "afterOrganizeDialog": {
-          "title": "タスク完了 (2/3)",
-          "description": "記録をノートに整理できました。次は AI Agent を使って、このノートをバイリンガル版に翻訳してみますか？",
-          "confirm": "次へ進む",
-          "cancel": "今はしない"
+          "title": "練習ノート保存",
+          "description": "次に、エージェントを使用して、中国語と英語でこのノートバイリンガルを作る。",
+          "confirm": "対訳を試す",
+          "cancel": "続行後"
         },
         "agentPrompt": {
-          "label": "サンプルプロンプト",
-          "use": "このプロンプトを使う",
           "intro": "練習用ノート「{path}」を中国語と英語のバイリンガル版にしてください。原文を残し、各段落の後に対応する訳文を追加してください。このノートだけを編集してください。",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "unavailable": "スタートしたチェックリストから練習ノートを再オープンします。",
+          "retry": "エージェントは、ノートを編集し終わらなかった。サンプルを再度送ることができます。"
         },
         "steps": {
           "createRecord": {
-            "title": "最初の記録を作成",
-            "desc": "サンプル記録を保存して、記録入口を覚えます。"
+            "title": "テキストレコードを保存",
+            "desc": "サンプルを試したり、自分のテキストに置き換えたりしてください。",
+            "shortTitle": "キャプチャ"
           },
           "organizeNote": {
-            "title": "ノートに整理",
-            "desc": "記録を正式なノートに整理します。"
+            "title": "レコードをノートに変える",
+            "desc": "保存したレコードからAIを使用してMarkdownノートを作成します。",
+            "shortTitle": "整理"
           },
           "aiPolish": {
-            "title": "Agent でバイリンガル翻訳",
-            "desc": "AI Agent を使って、整理したノートをバイリンガル版に変換します。"
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "最初の記録を作成しました",
-            "desc": "クイック記録の入口がどこにあるか分かりました。"
-          },
-          "organize-note": {
-            "title": "記録をノートに整理しました",
-            "desc": "次は AI でノートを編集してみましょう。"
-          },
-          "ai-polish": {
-            "title": "Agent でノートを処理しました",
-            "desc": "記録から整理、さらに Agent による処理まで、NoteGen の基本フローを体験できました。"
+            "title": "ノートバイリンガルを作る",
+            "desc": "エージェントが作成したノートを編集できるように、チャットでサンプルを送信します。",
+            "shortTitle": "翻訳"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "ここからすぐに記録できます",
-            "desc": "この入口をクリックするとテキスト記録が開き、サンプル内容も自動で入ります。"
+            "title": "テキストキャプチャを開く",
+            "desc": "タイトルバーのテキストをクリックします。サンプルを編集し、保存します。"
           },
           "organize-note": {
-            "title": "ここで記録をノートに整理します",
-            "desc": "このボタンで、保存した記録を Markdown ノートにまとめられます。"
+            "title": "記録をAIで整理する",
+            "desc": "左側のサイドバーにあるノートの整理をクリックします。保存したレコードは、あなただけに選択されます。"
           },
           "ai-polish": {
-            "title": "ここで今作成したノートを Agent に渡せます",
-            "desc": "サンプルプロンプトをチャットに入れて送信すると、Agent が現在のノートを元にバイリンガル版を生成します。"
+            "title": "サンプルをチャットで送信する",
+            "desc": "サンプルはチャット入力がドラフト、添付ファイル、または参照を持たないときに表示されます。それを確認し、[送信]をクリックします。"
           }
-        }
+        },
+        "progress": "{completed} の {total} 完了",
+        "status": {
+          "current": "次へ",
+          "pending": "ペンディング"
+        },
+        "configureModel": "チャットモデルを選択",
+        "modelRequired": "組織化または翻訳を続けるチャットモデルを選択します。",
+        "recreateRecord": "再び記録する",
+        "recreateNote": "再び組織する",
+        "artifactMissing": "練習内容が見つかりません。このステップを繰り返して続行します。",
+        "workspaceMismatch": "練習内容が別のワークスペースにあります。スイッチを続けて、またはここから起動します。",
+        "restartInWorkspace": "詳細はこちら",
+        "openPracticeFailed": "このステップは開けません。是非一度お試しください。",
+        "dismissHint": "ヒントを却下する",
+        "sampleRecord": "今週は、書き上げる前にアイデアを追い越したいです。\n\n何かを念頭に置くと、ある文章を保存して後でソートします。\n\n金曜日は、週の記録を読んで10分の時間を費やし、関連するアイデアをグループ化し、それらのいずれかを短いノートに回します。"
       }
     },
     "unsupportedFile": {
@@ -5794,7 +6273,11 @@
         "autoCalcEnabled": "自動ベクトル計算を有効にしました",
         "autoCalcDisabled": "自動ベクトル計算を無効にしました",
         "settingFailed": "設定に失敗しました",
-        "confirmDeleteVectors": "{count} 個のファイルのベクトルを削除してもよろしいですか？"
+        "confirmDeleteVectors": "{count} 個のファイルのベクトルを削除してもよろしいですか？",
+        "copyPath": "パスをコピー",
+        "copyRelativePath": "相対パスのコピー",
+        "pathCopied": "パスをコピーしました",
+        "copyPathFailed": "パスをコピーできない"
       },
       "folderView": {
         "vectorDbNotEnabled": "ベクターデッサースが有効ではありません",
@@ -5807,7 +6290,7 @@
         "calculating": "計算中...",
         "failed": "失敗",
         "recalculateVectors": "ベクターを再計算",
-        "skills": "Skills",
+        "skills": "スキル",
         "skillNotFound": "Skill が見つかりません",
         "skillNotFoundDesc": "ID {id} の Skill が見つかりません",
         "loadingSkills": "Skills を読み込み中...",
@@ -5888,11 +6371,23 @@
         "rag": "RAG インデックス",
         "sync": "ファイル同期",
         "wikiWorking": "元の内容を編纂中",
-        "wikiIdle": "編纂は実行されていません",
         "ragWorking": "インデックスを更新中",
         "ragIndexed": "インデックスあり",
         "ragIdle": "インデックスなし",
-        "ragIndexedCount": "{count} 件のドキュメントをインデックス化済み"
+        "ragIndexedCount": "{count} 件のドキュメントをインデックス化済み",
+        "wikiUpdating": "組織・更新",
+        "wikiUnorganized": "まだ整理されていない",
+        "wikiLoading": "読書 Wiki 状態",
+        "wikiUnknown": "Wiki ステータスが未利用可能",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {整理済み：{count}} other {整理済み}}",
+          "stale": "{kind, select, folder {更新待ち：{count}} other {更新待ち}}",
+          "pending": "{kind, select, folder {整理待ち：{count}} other {整理待ち}}",
+          "failed": "{kind, select, folder {整理に失敗：{count}} other {整理に失敗}}",
+          "updateFailed": "{kind, select, folder {更新に失敗：{count}} other {更新に失敗}}",
+          "unavailable": "{kind, select, folder {ソースを利用できません：{count}} other {ソースを利用できません}}",
+          "archived": "{kind, select, folder {アーカイブ済み：{count}} other {アーカイブ済み}}"
+        }
       }
     },
     "editor": {
@@ -5923,13 +6418,13 @@
         "uploading": "画像をアップロードしています"
       },
       "saveDialog": {
-        "title": "保存文件",
-        "emptyContent": "内容为空",
-        "emptyContentDesc": "请先输入内容后再保存",
-        "success": "保存成功",
-        "successDesc": "文件已保存",
-        "error": "保存失败",
-        "errorDesc": "文件保存失败，请重试"
+        "title": "ファイルを保存",
+        "emptyContent": "内容がありません",
+        "emptyContentDesc": "内容を入力してから保存してください",
+        "success": "保存しました",
+        "successDesc": "ファイルを保存しました",
+        "error": "保存できませんでした",
+        "errorDesc": "ファイルを保存できませんでした。もう一度お試しください。"
       },
       "toolbar": {
         "mark": {
@@ -6076,8 +6571,8 @@
         },
         "tools": {
           "title": "ツール",
-          "newChat": "开始新对话",
-          "start": "开始",
+          "newChat": "新しいチャットを開始",
+          "start": "開始",
           "clear": "クリア",
           "clearChat": "チャットをクリア",
           "clearContext": "コンテキストをクリア"
@@ -6093,7 +6588,7 @@
     }
   },
   "mcp": {
-    "selectServers": "MCP Servers",
+    "selectServers": "MCP サーバー",
     "searchServers": "サーバーを検索...",
     "noServers": "MCPサービスが有効になっていません",
     "noServersFound": "一致するサーバーが見つかりません",
@@ -6138,6 +6633,35 @@
       "builtinDesc": "無料、リアルタイム認識",
       "model": "AIモデル認識",
       "modelDesc": "STTモデルが必要、より正確"
+    },
+    "voiceInput": "音声入力",
+    "partialTranscriptSaved": "トランスクリプション停止。送信前に原稿を部分的に確認します。",
+    "voiceGesture": "録音または保持するをタップ",
+    "openingMic": "マイクを起動する...",
+    "releaseTranscribe": "トランジブへのリリース、キャンセルまでのスライド",
+    "releaseCancel": "取り消しを解除し、録音を維持するためにバックアップをスライド",
+    "transcribeAndSend": "文字起こしして送信",
+    "pauseRecording": "録音の再生を一時停止",
+    "resumeRecording": "履歴書の記録",
+    "finishRecording": "停止および退会",
+    "readSelection": "選択範囲を読み上げる",
+    "readDocument": "選択または文書全体を読み込む",
+    "nothingToRead": "読み上げるテキストがありません",
+    "transcriptionLimit": "NoteGen STT 限界に達しました。後で試してみるか、自分のモデルを使うか。",
+    "transcriptionTooLarge": "NoteGen STT は、25 MB までの音声ファイルをサポートしています。",
+    "playback": {
+      "label": "録画再生",
+      "play": "録音を再生する",
+      "pause": "録音の再生を一時停止",
+      "progress": "プレイバックポジション",
+      "elapsed": "{time} 脱出",
+      "skipBackward": "バック {seconds} 秒",
+      "skipForward": "フォワード {seconds}秒",
+      "options": "再生オプション, {rate} ×",
+      "currentSpeed": "再生速度、{rate}の×",
+      "loading": "ローディングレコーディング...",
+      "unavailable": "録画を再生できませんでした",
+      "retry": "リロード録画"
     }
   },
   "quickRecord": {
@@ -6329,7 +6853,7 @@
       "accept": "受け入れ",
       "reject": "拒否",
       "undo": "元に戻す",
-      "generating": "生成中...",
+      "generating": "生成中…",
       "abort": "中止"
     },
     "canvasDrop": {
@@ -6345,9 +6869,9 @@
       "uploadSuccess": "画像は画像ホスティングにアップロードされました",
       "saveSuccess": "画像はローカルに保存されました",
       "uploadFailed": "画像の挿入に失敗しました",
-      "sizeSmall": "小 (25%)",
-      "sizeMedium": "中 (50%)",
-      "sizeLarge": "大 (75%)",
+      "sizeSmall": "小（25%）",
+      "sizeMedium": "中（50%）",
+      "sizeLarge": "大（75%）",
       "sizeOriginal": "元のサイズ",
       "source": "URL",
       "alt": "代替テキスト",
@@ -6469,8 +6993,8 @@
       },
       "imageUpload": {
         "success": "アップロード成功",
-        "saveSuccess": "保存成功",
-        "savePath": "保存先: __PATH__",
+        "saveSuccess": "保存しました",
+        "savePath": "保存先：__PATH__",
         "failed": "画像の挿入に失敗しました"
       },
       "fileInsert": {
@@ -6481,6 +7005,26 @@
         "placeholder": "AI 指示を入力",
         "submit": "実行"
       }
+    },
+    "diskReload": {
+      "action": "ディスクからのリロード",
+      "changed": "ディスク上で変更したファイルです。再読み込み前に、編集を保存する必要があります。",
+      "changedAgain": "ファイルが再び変更されました。新規バージョンをご確認ください。",
+      "copy": "あなたの編集は{fileName}で保存されます。",
+      "empty": "ディスク上のファイルは空です。再読み込みすると表示中のテキストが消えます。",
+      "keep": "現在の編集を保って下さい",
+      "reload": "再読み込み",
+      "unchanged": "ディスク上のファイルが変更されていない。",
+      "reloaded": "ディスクからのリロード。",
+      "busy": "編集または保存は進行中です。テキストは変更されません。もう一度お試しください。",
+      "collaborating": "共同編集中は同期機能が文書を管理するため、ディスクから再読み込みできません。",
+      "copyUnavailable": "あなたの編集の保存されたコピーを検証できませんでした。キャンセルされたリロード。",
+      "failed": "ファイルを読み込むことができません。テキストは変更されません。ファイルが存在し、UTF-8 のテキストが含まれていることを確認してください。"
+    },
+    "externalSave": {
+      "title": "ディスク上の注意",
+      "description": "あなたの編集は{fileName}年に別々に保存されました。",
+      "failed": "このノートを保存できません。あなたの編集は開いています。書き込みアクセスと再試行をチェックしてください。"
     }
   },
   "editorWindow": {
@@ -6637,8 +7181,8 @@
       "sessionExpiredHint": "自動同期が一時停止しています。再度ログインすると、この端末に保存済みの変更の同期が再開されます。",
       "confirmationRequired": "同期設定の確認待ち",
       "confirmationHint": "同期を開始する前に、サーバーとワークスペースの関連付けを確認してください。",
-      "offline": "サーバーへの接続待ち",
-      "offlineHint": "一時的にサーバーに接続できません。この端末に保存済みの変更は、接続が復旧すると同期が再開されます。",
+      "offline": "デバイスオフライン",
+      "offlineHint": "このデバイスはオフラインです。再接続すると、保存された変更が同期されます。",
       "statusUnavailable": "同期状況を取得できません",
       "statusUnavailableHint": "すべての変更が同期されたか確認できません。再試行するか、同期設定で接続を確認してください。",
       "attentionRequired": "対応が必要な同期項目があります",
@@ -6657,8 +7201,15 @@
       "signInAgain": "再度ログイン",
       "viewStatus": "同期状況を表示",
       "syncNow": "今すぐ同期",
-      "preparing": "同期を準備しています"
-    }
+      "preparing": "同期を準備しています",
+      "serverInstanceChanged": "サーバーのインスタンスが変更されました",
+      "serverInstanceChangedHint": "同期設定を開き、サーバーがリセットまたは置換されたかどうかを確認し、再接続します。",
+      "protocolMismatch": "互換性のない同期プロトコル",
+      "protocolMismatchHint": "NoteGen またはサーバーを互換バージョンに更新し、再度チェックを実行します。",
+      "realtimeFallback": "リアルタイム接続アドレスが無効です。同期は定期的なチェックを通して継続します。"
+    },
+    "enableSync": "同期の設定",
+    "details": "同期の詳細"
   },
   "quickRecordWindow": {
     "loadError": "記録設定を読み込めませんでした。再試行してください。",
@@ -6666,7 +7217,17 @@
     "retry": "再試行"
   },
   "editorImage": {
-    "changedOnDisk": "同期または別の操作で画像が更新されました。画像を開き直してから編集・保存してください。"
+    "changedOnDisk": "同期または別の操作で画像が更新されました。画像を開き直してから編集・保存してください。",
+    "crop": "切り抜き",
+    "applyCrop": "切り抜きを適用",
+    "moreTools": "より多くの画像ツール",
+    "rotate": "回転",
+    "flipHorizontal": "水平にフリップ",
+    "flipVertical": "縦にフリップ",
+    "reset": "リセット",
+    "preview": "画像プレビュー",
+    "loadError": "画像をロードできませんでした",
+    "saveError": "画像を保存できません"
   },
   "common": {
     "noteGenFree": "無料",
@@ -6723,7 +7284,7 @@
     "info": "情報",
     "restartToApply": "、設定を有効にするにはアプリケーションを再起動してください",
     "unsaved": "未保存",
-    "saving": "保存中...",
+    "saving": "保存中…",
     "configureSync": "同期を構成"
   },
   "agentDiffNavigation": {
@@ -6734,25 +7295,36 @@
     "jump": "変更 {index} に移動",
     "inserted": "追加",
     "removed": "削除",
-    "replaced": "置換"
+    "replaced": "置換",
+    "attributes": "属性変更",
+    "before": "変更前",
+    "after": "変更後",
+    "imageLoading": "ローディングイメージ...",
+    "imageError": "画像は利用できません。ソースパスを確認します。",
+    "linkUrl": "リンクアドレス",
+    "imageSource": "画像ソース",
+    "imageDescription": "イメージの記述",
+    "title": "タイトル",
+    "reviewing": "エージェントの変更の見直し。ドキュメントは一時的に読み込み専用です。",
+    "returnToEditing": "キャンセルと編集に戻る"
   },
   "wiki": {
     "title": "ナレッジベース",
-    "description": "LLM Wiki で資料を Markdown ファイルに整理します。資料が増えたら、RAG 意味検索を別途有効にできます。",
+    "description": "ノートをMarkdownファイルに整理するLLM Wiki. あなたのコレクションが成長するときに別々にRAGのセマンティック検索を有効にします。",
     "open": "Wiki フォルダーを開く",
     "enabled": "LLM Wiki を有効化",
     "model": "整理用モデル",
     "modelDescription": "既定ではメインモデルを使用します。専用モデルも選択できます。",
     "inheritModel": "メインモデルを使用",
     "scopeTitle": "資料の範囲",
-    "scopeDescription": "AI が整理する資料を選択します。開始後は、新しい内容や編集が Wiki に自動反映されます。",
+    "scopeDescription": "整理するノートやフォルダを選択します。開始すると、新しく編集されたノートはWikiを自動的に更新します。",
     "scopeKind": "資料の種類",
     "scopeItem": "資料を選択",
     "scopeSearch": "資料を絞り込む",
     "addScope": "範囲に追加",
     "removeScope": "範囲から除外",
     "scopeEmpty": "資料が選択されていません",
-    "scopeEmptyDescription": "フォルダー、ノート、記録タグ、キャンバスを追加して整理を開始してください。",
+    "scopeEmptyDescription": "ノートやフォルダを追加し、整理を開始します。",
     "start": "整理を開始",
     "refreshEstimate": "見積もりを更新",
     "estimate": "資料 {count} 件、入力トークン約 {tokens}",
@@ -6816,7 +7388,7 @@
       "WIKI_INVALID_RESPONSE": "モデルが無効な形式を返しました。再試行するか、別のモデルを選択してください。",
       "WIKI_MODEL_NOT_CONFIGURED": "まずメインモデルまたは整理用モデルを設定してください。",
       "WIKI_OUTPUT_TRUNCATED": "モデルの出力が途中で切れました。再試行するか、出力上限を調整してください。",
-      "WIKI_EMPTY_SOURCE": "資料に整理できるテキストがありません。",
+      "WIKI_EMPTY_SOURCE": "テキストを含まないため、このソースをスキップしました。",
       "WIKI_SOURCE_CHANGED": "資料が変更され、再整理を待っています。",
       "WIKI_SUMMARY_TOO_LARGE": "資料の要約が大きすぎます。モデルを調整して再試行してください。",
       "WIKI_TOPIC_TOO_LARGE": "トピックがモデルの処理能力を超えています。モデルを調整して再試行してください。",
@@ -6825,28 +7397,34 @@
       "WIKI_FILE_EDITED": "この Wiki ファイルは手動で編集されています。自動整理では変更を保持しています。再生成するには、Wiki ファイルを右クリックして「再整理」を選択してください。既存のファイルは先にバックアップされます。",
       "WIKI_FILE_DELETED": "この Wiki ファイルは削除されたため、整理を停止しました。資料を選択し直すか、「再整理」で再生成してください。",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "端末の識別子を取得できません。アプリを開き直して再試行してください。",
-      "WIKI_INVALID_MARKDOWN_METADATA": "この Wiki ファイルの資料メタデータまたはセクションマーカーが変更されています。元のファイルは保持されています。ファイルメニューの「再整理」で現在の内容をバックアップし、再生成してください。"
+      "WIKI_INVALID_MARKDOWN_METADATA": "この Wiki ファイルの資料メタデータまたはセクションマーカーが変更されています。元のファイルは保持されています。ファイルメニューの「再整理」で現在の内容をバックアップし、再生成してください。",
+      "WIKI_UNSUPPORTED_SCOPE": "ノートまたはフォルダをWikiソースとして選択します。",
+      "WIKI_SYNC_INCOMPLETE": "ソースを整理する前にWikiの同期を終了するのを待ってください。",
+      "WIKI_SYNC_FILE_CONFLICT": "ローカルコピーとリモートコピーは異なります。リストされたノートをファイルの同期で解決し、再試行します。",
+      "WIKI_SYNC_TRANSFER_FAILED": "一部のWikiファイルは同期できませんでした。",
+      "WIKI_SYNC_ACCESS_REVOKED": "このワークスペースにアクセスできないアカウント。",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "同期プロトコルに互換性がありません。NoteGen と同期サービスのバージョンを確認してください。"
     },
-    "syncFailed": "Wiki ファイルを保存できませんでした",
-    "retrySync": "保存を再試行",
+    "syncFailed": "Wiki 同期失敗",
+    "retrySync": "再試行同期",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "標準の方法",
     "optionalMode": "任意の拡張機能",
     "sharedMode": "共通設定",
-    "wikiDescription": "チャットモデルを使い、資料を Markdown の要約やトピックノートに整理します。資料の変更に合わせて更新されます。埋め込みモデルは不要です。",
+    "wikiDescription": "チャットモデルを使用して、元の更新するMarkdownの要約とトピックノートにノートを整理します。埋め込むモデルは必要ありません。",
     "folderManagementHint": "ファイルツリーでフォルダーを開くと、詳細画面で Wiki の整理を管理できます。",
     "wikiAdvanced": "Wiki の詳細設定とタスク",
     "outputLanguage": "Wiki の言語",
     "outputLanguageDescription": "整理の初回開始時は、インターフェース言語が既定で使用されます。変更すると、選択した資料が再整理されます。",
     "failedTasks": "{count} 件のタスクが失敗しました。詳細設定を展開して原因を確認してください。",
     "chatSettingsTitle": "資料とチャット",
-    "chatSettingsDescription": "資料の種類と除外設定は Wiki の整理と RAG 検索の両方に適用されます。チャットでの資料の自動利用は別途設定します。",
+    "chatSettingsDescription": "Wiki 組織は有効なノートを使用し、パスの除外を尊重します。RAG は有効なノート、記録およびキャンバスを取除くことができます。チャット内の材料の自動使用は別々に制御されます。",
     "chatAdvanced": "検索方式と除外設定",
     "topicTask": "トピックの整理",
     "sourceTask": "資料の整理",
     "folder": {
       "title": "Wiki ナレッジスペース",
-      "description": "AI が選択した資料を相互にリンクした Markdown ノートに整理します。元のフォルダーで資料の範囲を管理してください。",
+      "description": "要約とトピックをブラウズし、ソースを選択し、コンパイルの進捗をフォローします。",
       "outputLabel": "AI が整理した知識",
       "overviewTitle": "Wiki スペースの概要",
       "overviewDescription": "これらの件数は Wiki 全体のものです。資料の要約は要点を保持し、トピックノートは複数の資料の知識をまとめます。どちらも通常の Markdown ファイルです。",
@@ -6866,7 +7444,232 @@
       "pendingTasks": "待機中と処理中",
       "failedTasks": "失敗したタスク",
       "scopeTitle": "元のフォルダーで資料を管理",
-      "scopeDescription": "フォルダーの詳細で、元の資料を Wiki に含めるか除外するか設定します。このフォルダーは整理結果を保存する場所で、資料として再利用されることはありません。"
+      "scopeDescription": "フォルダーの詳細で、元の資料を Wiki に含めるか除外するか設定します。このフォルダーは整理結果を保存する場所で、資料として再利用されることはありません。",
+      "maintenanceSettings": "メンテナンス設定",
+      "graph": {
+        "title": "ナレッジグラフ",
+        "topics": "トピック",
+        "sources": "ソース",
+        "topic": "トピック",
+        "source": "提供元",
+        "relatedSources": "引用された源({count})",
+        "relatedTopics": "関連トピック ({count})",
+        "summaryHeading": "要約",
+        "summaryLoading": "読み込み要約...",
+        "noSummary": "要約はありません。",
+        "summaryError": "要約をロードできませんでした。",
+        "expandSummary": "完全な要約を表示",
+        "collapseSummary": "崩壊の要約",
+        "noRelatedSources": "このトピックには、引用されたソースはありません。",
+        "noRelatedTopics": "まだこのソースを引用するトピックはありません。",
+        "previousNode": "前のノードに戻る",
+        "chooseTopic": "トピックを選択する",
+        "selectedTopic": "選択されたトピック: {title}",
+        "allTopics": "すべてのトピック",
+        "searchTopics": "タイトルまたはパスでトピックを検索する",
+        "showMore": "もっと表示",
+        "noTopicsFound": "トピックが見つかりません",
+        "links": "関連：{count, number}",
+        "openTopic": "トピックを読む",
+        "openSummary": "概要を読む",
+        "fit": "フルグラフを表示する",
+        "fitView": "見るために適合して下さい",
+        "zoomIn": "拡大",
+        "zoomOut": "縮小",
+        "close": "ノードの詳細を閉じる",
+        "empty": "ソースを整理して、トピックに接続する方法を確認します。",
+        "loading": "知識グラフの読み込み...",
+        "loadError": "グラフをロードできませんでした",
+        "retry": "再試行"
+      },
+      "sync": {
+        "label": "同期状態",
+        "local": "ローカルのみ",
+        "localDescription": "このWikiは、ローカルのワークスペースに保存されます。",
+        "unknown": "ステータスを同期しない",
+        "idle": "同期アイドル",
+        "manual": "手動同期",
+        "waiting": "同期待ち",
+        "syncing": "同期",
+        "failed": "同期に失敗しました",
+        "synced": "同期済み",
+        "lastCheck": "最終チェック {time}"
+      },
+      "player": {
+        "disabled": "自動維持は消えます",
+        "ready": "始める準備ができました",
+        "paused": "メンテナンスを一時停止中",
+        "idle": "ソース変更の待ち合わせ",
+        "completed": "完成した組織化",
+        "needsAttention": "要確認のタスク：{count, number}",
+        "retryResumesQueue": "タスクを再試行または再構築は、自動メンテナンスを再開します。",
+        "queued": "組織の待ち合わせ",
+        "configure": "メンテナンスの設定",
+        "queue": "キュー",
+        "issues": "問題",
+        "clear": "解決する問題無し"
+      },
+      "openIndex": "インデックスを開く",
+      "selectSources": "ソースの選択",
+      "noMatchingSources": "マッチングソースなし",
+      "emptySelection": "まだこの選択の対象となるソースはありません。",
+      "files": "フォルダの内容",
+      "backups": "バックアップ",
+      "upFolder": "親フォルダ",
+      "emptyFolder": "このフォルダは空です",
+      "emptyResults": "まだ表示されていない項目",
+      "progress": "整理済みのソース：{ready, number} · 保留中：{pending, number} · 失敗：{failed, number}",
+      "workingOn": "{title} の作業",
+      "issues": "対応が必要",
+      "showMore": "もっと表示"
+    },
+    "retryAll": "全てを試す",
+    "originalEvidence": "元の源",
+    "compiledAt": "Wiki 更新済み {date}",
+    "sourceUpdatedAt": "ソース更新 {date}",
+    "syncProgress": "{total} ファイルの {checked} チェック",
+    "syncInProgress": "同期 Wiki...",
+    "syncWaiting": "Wiki 同期待ち",
+    "syncMissingPages": "一部のWikiファイルが欠落しているか、未読である。ファイルが利用可能になったら再試行してください。",
+    "syncManual": "自動Wikiのダウンロードはオフです。",
+    "syncNow": "シンク Wiki",
+    "includeAndOrganize": "含まれ、整理して下さい",
+    "showingLastResult": "コンパイル済みのバージョンがまだ使用可能です。",
+    "backupAndRebuild": "バックアップと再編成",
+    "folderManagementMobileHint": "書き込みでは、ソースフォルダを開き、検索フィールドの横にあるLLM Wikiをタップして、それを含めて整理を開始します。",
+    "relatedEmpty": "このソースにリンクされていないWikiファイルはありません。",
+    "relatedPending": "このソースはキューの中にあります。準備ができたら、Wikiファイルがここに表示されます。",
+    "relatedFailed": "このソースは整理できませんでした。ナレッジベースの設定を開き、理由と再試行を確認します。",
+    "citation": {
+      "title": "引用 [ {number} ]",
+      "excerpts": "このトピックに関するこのソースからの抜粋",
+      "unavailable": "支持の抜粋は利用できます。",
+      "openSummary": "オープンソースの要約"
+    },
+    "waitingForSource": "「{source}」を整理するのを待ちます。"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "このタスクのモデルは利用できません。タスクを編集して別のモデルを選択します。",
+    "webUnavailable": "このモデルのWeb検索はオフです。モデル設定を確認してください。",
+    "invalidOutput": "フォルダやテンプレートは利用できません。タスクの出力設定を確認してください。",
+    "noSearch": "Web 検索に失敗したため、ノートは作成されませんでした。",
+    "noteFailed": "ノートを保存できませんでした。レポートはチャットに残っています。",
+    "autoPaused": "3 回連続で失敗したため、タスクを一時停止しました。",
+    "scheduled": "自動実行",
+    "preview": "試しに実行",
+    "manual": "手動実行",
+    "previewDone": "プレビュー終了。ノートは自動的に保存されませんでした。",
+    "goalReached": "停止条件を満たしました",
+    "completed": "完了",
+    "empty": "新着なし",
+    "running": "実行中",
+    "stopped": "停止済み",
+    "interrupted": "最後の実行は中断されました。タスクメニューから今すぐ実行して、もう一度試してみてください。",
+    "failed": "実行失敗",
+    "range": "{first} – {last}",
+    "emptyRuns": "更新のなかった実行回数：{count, number}",
+    "openChat": "チャットを表示",
+    "openNote": "ノートを開く",
+    "useHistory": "タスク結果のチャット履歴を後で確認します。",
+    "saved": "{path} に保存しました",
+    "saveAs": "プレビューを{path}に保存する"
+  },
+  "scheduleSettings": {
+    "title": "タスクの既定値",
+    "description": "このデバイス上の新しいタスクに適用されます。既存のタスクは、設定を維持します。",
+    "saveFailed": "タスクのデフォルトを保存できません。もう一度お試しください。",
+    "summary": "過去30日間 · 実行：{runs, number} · 成功：{successful, number} · 作成したノート：{notes, number}",
+    "tokens": "報告されたトークン数：{count, number}",
+    "statsFailed": "過去30日間の統計を実行することはできません。"
+  },
+  "initialSetup": {
+    "back": "戻る",
+    "steps": {
+      "workspace": "ワークスペース",
+      "model": "AIモデル",
+      "knowledge": "ナレッジベース",
+      "sync": "同期方法"
+    },
+    "welcome": {
+      "title": "まず記録、整理はあとから",
+      "description": "アイデアを捨てて、AIを使ってノートに変えます。",
+      "capture": "記録を始めて下さい",
+      "practice": "ガイドを試す",
+      "continuePractice": "ガイドを再開",
+      "viewPractice": "進捗状況を見る",
+      "enterApp": "アプリを開く",
+      "enter": "ワークスペースのオープン",
+      "close": "ガイドを閉じる",
+      "preferences": "オプションの設定",
+      "defaultFolder": "デフォルトフォルダ",
+      "noModel": "機種選択なし"
+    },
+    "workspace": {
+      "title": "ノートはどこに行けばいいですか?",
+      "description": "NoteGen は Markdown ファイルを保存します。デフォルトの場所を使用して、またはすでにノートを保持しているフォルダを開きます。",
+      "default": "デフォルトのワークスペースを使用する",
+      "defaultDescription": "フォルダNoteGenで書き込みを開始すると、あなたのために設定します。",
+      "custom": "ローカルフォルダを開く",
+      "customDescription": "すでに持っているフォルダとノートを使用してください。",
+      "location": "ノートが保存される場所",
+      "notSelected": "フォルダー未選択",
+      "browse": "フォルダーを選択",
+      "chooseFolder": "ワークスペースフォルダーを選択します。",
+      "unsupportedDirectory": "このフォルダは直接使用できません。アクセス可能なローカルフォルダを選択するか、デフォルトのワークスペースを使用します。",
+      "invalidDirectory": "有効なフォルダーを選択します。シンボリックリンクフォルダはサポートされていません。",
+      "failed": "このワークスペースは使用できません。再試行するか、デフォルトのワークスペースを選択します。",
+      "changeFolder": "変更",
+      "apply": "このワークスペースを使用する"
+    },
+    "model": {
+      "title": "チャットモデルを選択",
+      "description": "このモデルを使って会話をしたり、キャプチャをノートに変換したりできます。",
+      "chatHint": "チャットを開始するAIモデルを選択します。",
+      "chatAction": "モデルを選ぶ",
+      "save": "このモデルを使う",
+      "choose": "モデルの構成方法の選択",
+      "free": "ビルトインNoteGenモデル",
+      "freeDescription": "必要なAPIキー無し。毎日の手当がなくなったら、NoteGen はフォールバックモデルに切り替わります。",
+      "custom": "自分のモデルを接続する",
+      "customDescription": "プロバイダーを選択するか、ローカルモデルを接続します。",
+      "settingsSavedFocusedHint": "プロバイダの設定は自動的に保存されます。チャットモデルを選択し、このモデルを使用します。",
+      "saveFailed": "モデル設定を保存できません。是非一度お試しください。"
+    },
+    "knowledge": {
+      "title": "知識ベース機能の選択",
+      "description": "スタートガイドでいつでも変更できます。",
+      "ragDescription": "組み込みモデルを使用して、ソースをインデックス化し、関連材料を意味で見つけます。",
+      "save": "設定を保存",
+      "loadFailed": "知識ベース設定をロードできませんでした。",
+      "saveFailed": "知識ベース設定を保存できません。是非一度お試しください。",
+      "retry": "再試行",
+      "disabled": "無効"
+    },
+    "sync": {
+      "title": "どのように同期したいですか?",
+      "description": "ノートをこのデバイスに保管するか、サービスを接続して、他のデバイスに書き続けることができます。",
+      "remoteTitle": "デバイス間で同期",
+      "remoteDescription": "クラウドストレージを使用して、または独自のサービスを接続します。",
+      "done": "完了",
+      "settingsSavedHint": "接続を設定すると、同期を有効にするために確認します。",
+      "loadFailed": "同期の設定をロードできませんでした。このページをリニューアルしました。",
+      "connectionFailed": "接続できません。アドレス、認証情報、ネットワークをチェックします。",
+      "activationFailed": "同期は未対応です。同期タスクを開き、それをレビューします。",
+      "selfHostedSetupLaterHint": "同期設定の進捗を保存しました。今すぐ NoteGen を開き、後で同期設定から再開できます。",
+      "cloudWorkspaceRequired": "同期を有効にする前に、現在のワークスペースを選択したクラウドフォルダに移動または切り替えます。",
+      "taskHint": "同期タスクが実行されているか、入力を待ちます。セットアップを離れ、進捗を後で返すことができます。",
+      "categories": {
+        "local": {
+          "title": "ノートをこのデバイスに保存する",
+          "description": "現在のワークスペースでノートを保存します。"
+        }
+      },
+      "useLocal": "ローカルのみへの切り替え"
+    },
+    "reopen": {
+      "title": "はじめに",
+      "description": "ノートをキャプチャして整理したり、ワークスペース、チャットモデル、ナレッジベース、および同期設定を調整したりします。",
+      "action": "ガイドを開く"
     }
   }
 }

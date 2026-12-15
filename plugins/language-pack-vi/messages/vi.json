@@ -7,7 +7,18 @@
     "jump": "Đi thay đổi {index}",
     "inserted": "Đã thêm",
     "removed": "Xóa",
-    "replaced": "Thay thế"
+    "replaced": "Thay thế",
+    "attributes": "Thay đổi thuộc tính",
+    "before": "Trước",
+    "after": "Sau",
+    "imageLoading": "Đang tải ảnh...",
+    "imageError": "Không có ảnh. Hãy xem lại nguồn gốc của nó.",
+    "linkUrl": "Địa chỉ liên kết",
+    "imageSource": "Nguồn ảnh",
+    "imageDescription": "Mô tả Ảnh",
+    "title": "Tựa",
+    "reviewing": "Đang xem lại các thay đổi của đặc vụ. Tài liệu chỉ được đọc tạm thời.",
+    "returnToEditing": "Hủy và trở lại để sửa"
   },
   "screenshotPin": {
     "title": "Ảnh chụp màn hình đã pined",
@@ -115,7 +126,7 @@
     "newFolder": "Thư mục mới",
     "settings": "Thiết lập",
     "window": "Cửa sổ",
-    "pinToggle": "Pin/ Unpin",
+    "pinToggle": "Ghim / Bỏ ghim",
     "hideWindow": "Ẩn vào khay",
     "quit": "Thoát NoteGen"
   },
@@ -1782,10 +1793,10 @@
       "tts": {
         "title": "Văn bản sang Tiếng nói (TTS)",
         "desc": "Cấu hình khả năng đọc lớn tiếng để phát lại giọng nói cho nội dung trò chuyện.",
-        "modeDesc": "Thích trình duyệt và giọng nói hệ thống theo mặc định, và chỉ sử dụng một mô hình chỉ khi cần thiết cho một kinh nghiệm tốt hơn.",
+        "modeDesc": "Chế độ tự động sử dụng mô hình đã chọn trước và giảm về giọng nói hệ thống.",
         "model": {
           "title": "Mô hình TTS",
-          "desc": "Tùy chọn. Cấu hình mô hình để tăng cường chế độ tự động hoặc chế độ chỉ mô hình năng lượng."
+          "desc": "Mô hình cấu hình của bạn được ưu tiên theo mặc định. Nếu không, NoteGen TTS gửi văn bản lên mây để tổng hợp giọng nói."
         },
         "speed": {
           "title": "Tỷ lệ phát âm",
@@ -1798,24 +1809,32 @@
         "modeDesc": "Thích sự nhận diện trình duyệt bản địa theo mặc định, và quay trở lại một mô hình khi không có hỗ trợ cục bộ.",
         "model": {
           "title": "Mô hình STT",
-          "desc": "Tùy chọn. Cấu hình một mô hình cho sự sao lưu tự động hoặc cho chế độ chỉ mô hình."
+          "desc": "Mô hình được cấu hình của bạn được ưu tiên hàng đầu. Nếu không, NoteGen STT bản tải lên đám mây để ghi âm."
+        },
+        "dictation": {
+          "title": "Nhập tin nhắn bằng giọng nói",
+          "desc": "Dòng chảy tự động với các mô hình thời gian thực và sao chép các bản thu âm khác sau khi bạn dừng lại. Khả năng phát hiện tạm dừng tải lên mỗi đoạn văn, mỗi lần đếm như một yêu cầu. Hủy bỏ không thể thu lại âm thanh đã được gửi vào chế độ trực tiếp.",
+          "auto": "Tự động",
+          "realtime": "OpenAI Realtime",
+          "segmented": "Chia ra khi dừng",
+          "file": "Sau khi thu"
         }
       }
     },
     "readAloud": {
       "title": "Đọc Aoud",
-      "desc": "Cấu hình cách đọc lớn tiếng. Giọng nói hệ thống được ưu tiên theo mặc định, với giọng nói kiểu mẫu như một sự tăng cường.",
+      "desc": "Chọn một chế độ giọng nói và phát lại.",
       "options": {
         "mode": {
           "title": "Phương thức",
-          "desc": "Chế độ tự động thích giọng nói hệ thống hơn và chỉ thử một mô hình khi không có khả năng phát âm cục bộ.",
+          "desc": "Chế độ tự động sử dụng mô hình đã chọn trước và giảm về giọng nói hệ thống.",
           "auto": "Tự động (dùng)",
           "local": "Chỉ cục bộ",
           "model": "Chỉ mô hình"
         },
         "audioModel": {
           "title": "Đọc Mô hình Aloud",
-          "desc": "Tùy chọn. Cấu hình mô hình để tăng cường chế độ tự động hoặc chế độ chỉ mô hình năng lượng."
+          "desc": "Mô hình cấu hình của bạn được ưu tiên theo mặc định. Nếu không, NoteGen TTS gửi văn bản lên mây để tổng hợp giọng nói."
         },
         "speed": {
           "title": "Tốc độ",
@@ -1895,11 +1914,11 @@
         "description": "Ghi chú, hồ sơ và thiết lập đều ở trên thiết bị này. Việc bảo tồn thiết lập từ xa được giữ lại để bạn có thể chuyển đổi bất cứ lúc nào."
       },
       "selfHosted": {
-        "title": "Tự chủ",
-        "experimentalWarningTitle": "Đồng bộ tự chủ là thử nghiệm",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen Đồng bộ là thử nghiệm",
         "experimentalWarningDescription": "Tính năng này có thể chứa các khiếm khuyết không rõ. Sự an toàn của dữ liệu trong việc đồng bộ hóa hay trong kho từ xa hiện thời không thể được đảm bảo.",
         "experimentalBackupTitle": "Lùi lại dữ liệu trước khi tiếp tục",
-        "experimentalBackupDescription": "Tạo một bản sao lưu hoàn toàn của vùng làm việc trước khi hiệu lực tính năng này và giữ bản sao có thể phục hồi trong khi sử dụng nó. Đừng sử dụng đồng bộ tự chủ là bản sao lưu duy nhất cho dữ liệu quan trọng.",
+        "experimentalBackupDescription": "Tạo bản sao lưu riêng của vùng làm việc trước khi bật đồng bộ, và giữ bản sao có thể phục hồi trong khi sử dụng.",
         "experimentalAcknowledge": "Tôi hiểu những rủi ro và muốn tiếp tục",
         "deploymentGuide": "Xem hướng dẫn triển khai máy phục vụ",
         "transferTarget": "Chọn một vùng làm việc có khả năng ghi",
@@ -1912,7 +1931,6 @@
         "instanceChangeDescription": "Nhận dạng ví dụ ở {server}  đã thay đổi. Tiếp tục chỉ sau khi xác nhận bạn đặt lại hay thay thế máy phục vụ. Sau khi thành công, tổ hợp đồng bộ cũ, ủy nhiệm và các phím đồng bộ sẽ được nghỉ hưu. Ghi chú cục bộ được bảo tồn, và bạn cần phải xem lại sự khác biệt dữ liệu trước khi đồng bộ hoá.",
         "instanceChangeConfirm": "Xác nhận và tái kết nối",
         "instanceChangeCancel": "Thôi",
-        "connectedToast": "Xác nhận dữ liệu của anh để bắt đầu đồng bộ.",
         "connectionFailed": "Kết nối thất bại",
         "disconnectedToast": "Comment",
         "connectionTitle": "Kết nối tới đồng bộ tự chủ",
@@ -1923,16 +1941,16 @@
         "insecureDescription": "Đây là địa chỉ không phải HTTP. Có thể hiển thị thông tin đăng nhập và đồng bộ trên mạng.",
         "login": "Tài khoản",
         "password": "Mật khẩu",
-        "totp": "Mã hai mặt (tùy chọn)",
+        "totp": "Mã hai mặt",
         "connected": "Đã kết nối",
-        "browserAuthorization": "Cho phép trong trình duyệt",
-        "passwordLogin": "Đăng nhập bằng mật khẩu",
-        "usePassword": "Dùng mật khẩu hay TOPS",
+        "browserAuthorization": "Đăng nhập với trình duyệt",
+        "passwordLogin": "Đăng nhập",
+        "usePassword": "Ký tên người dùng và mật khẩu",
         "disconnectTitle": "& Ngắt kết nối máy phục vụ",
         "disconnectDescription": "Giấy tờ và khóa vùng làm việc bị gỡ bỏ khỏi kho lưu trữ bảo mật; các tập tin địa phương được tải về được cất giữ.",
         "disconnect": "Ngắt kết nối",
         "reauthenticationTitle": "Comment",
-        "reauthenticationDescription": "Cho phép một lần nữa trong trình duyệt của bạn. Việc tồn tại dữ liệu cục bộ và kết hợp vùng làm việc sẽ được bảo tồn.",
+        "reauthenticationDescription": "Ký vào tài khoản hiện thời của bạn để tiếp tục đồng bộ.",
         "personalDataTitle": "Dữ liệu cá nhân",
         "personalDataDescription": "Chọn miền không gian cá nhân nào đồng bộ. Đường dẫn, bí mật, bộ nhớ tạm, chỉ mục, và tùy chọn phần cứng luôn luôn ở lại địa phương.",
         "domains": {
@@ -2059,7 +2077,77 @@
           "viewer": "Bộ xem",
           "editor": "Trình biên soạn",
           "manager": "Quản lý"
-        }
+        },
+        "accountUnavailable": "Không có chi tiết tài khoản",
+        "currentSyncAccount": "Hiện thời đồng bộ với {login}",
+        "currentLinkedAccount": "Hiện tại tài khoản đã liên kết · {login}",
+        "pendingAccount": "Đang đợi tài khoản · {login}",
+        "signInAgain": "Đăng nhập lại",
+        "reauthenticationAccountHint": "Ký tên lần nữa là {login} để tiếp tục. Nếu trình duyệt được ký vào tài khoản khác, hãy chuyển tài khoản ở đó trước.",
+        "reauthenticationAccountMismatch": "Anh cho phép một tài khoản khác. Chuyển sang tài khoản được hiển thị ở đây trong trình duyệt của bạn và bắt đầu lại quyền truy cập.",
+        "initializeServer": "Mở thiết lập máy phục vụ",
+        "serverCheckFailedHint": "Kiểm tra mạng và địa chỉ máy chủ, rồi kiểm tra lại lần nữa.",
+        "serverNotReadyHint": "Máy phục vụ có khả năng truy cập nhưng không thể đồng bộ hoá được. Hãy kiểm tra lại việc triển khai hoặc liên lạc với nhà quản trị, rồi thử lại.",
+        "serverProtocolMismatchHint": "Cập nhật NoteGen hoặc máy phục vụ của bạn vào phiên bản tương thích, rồi kiểm tra lại lần nữa.",
+        "serviceUnavailableHint": "Hãy kiểm tra xem máy phục vụ đang chạy và thiết bị này có thể với tới nó, rồi thử lại. Lưu các thay đổi sẽ đồng bộ khi kết nối trở lại.",
+        "editServerAddress": "Sửa địa chỉ máy phục vụ",
+        "cancelSetup": "Hủy bỏ sự kết nối đang chờ",
+        "cancelSetupDescription": "Việc này kết thúc thiết lập tạm thời. Bạn có thể tiếp tục sử dụng tài khoản liên kết và dữ liệu địa phương.",
+        "cancelSetupConfirm": "Bỏ thiết lập",
+        "setupCancelledToast": "Đang chờ thiết lập đồng bộ bị thôi",
+        "keepConnection": "Giữ kết nối",
+        "initialLibraryChoose": "Chọn không gian làm việc trong mây",
+        "initialLibraryRequired": "Chọn không gian làm việc trong mây để tiếp tục.",
+        "initialLibraryAutomaticExisting": "Dùng {name} tự động",
+        "initialLibraryAutomaticNew": "Tạo không gian làm việc từ mây sau khi xác nhận",
+        "initialLibraryBoundToOtherAccount": "{name} (liên lạc tới một tài khoản đồng bộ khác trên thiết bị này)",
+        "personalDataLoading": "Đang nạp các tùy chọn dữ liệu cá nhân...",
+        "personalDataLoadFailed": "Không thể nạp dữ liệu cá nhân. Thử lại đi.",
+        "personalDataEnabledCount": "Đã bật {enabled} của {total}",
+        "officialSource": "Đồng bộ chính thức (Beta)",
+        "customSource": "Máy chủ tự chủ",
+        "serviceSource": "Chọn dịch vụ đồng bộ",
+        "changeConnection": "Đổi dịch vụ hay tài khoản",
+        "officialDescription": "Đồng bộ hóa thư viện và dữ liệu cá nhân qua các thiết bị với dịch vụ NoteGen beta chính thức.",
+        "officialServiceDetails": "Về dịch vụ thử nghiệm",
+        "checkServer": "Kiểm tra máy phục vụ",
+        "serverCheckPassed": "Máy phục vụ sẵn sàng",
+        "serverCheckFailed": "Việc kiểm tra máy phục vụ bị lỗi",
+        "serverNotReady": "Máy phục vụ chưa sẵn sàng",
+        "serverProtocolMismatch": "Giao thức đồng bộ tương ứng",
+        "serverSetupRequired": "Cần thiết thiết lập máy phục vụ",
+        "openAccountPage": "Mở trang tài khoản",
+        "registerInBrowser": "Đăng ký",
+        "invitationRegistrationHint": "Mở liên kết mời từ nhà quản trị trong trình duyệt. Sau khi đăng ký, hãy trở về số NoteGen để ký.",
+        "closedRegistrationHint": "Đăng ký đóng cửa rồi. Người dùng tồn tại có thể đăng ký.",
+        "associatedAccount": "Đã kết nối tài khoản {login}",
+        "manageDevices": "Quản lý thiết bị",
+        "waitingForBrowser": "Xác nhận thiết bị này trong trình duyệt của bạn",
+        "deviceCode": "Mã {code}. Còn {seconds} giây.",
+        "reopenBrowser": "Mở lại trình duyệt",
+        "copyDeviceCode": "Chép mã thiết bị",
+        "copyRequestId": "Yêu cầu sao chép ID {id}",
+        "copied": "Sao chép",
+        "authorizationDenied": "Thiết bị này bị từ chối trong trình duyệt.",
+        "authorizationExpired": "Thiết bị cho phép hết hạn. Chạy một kết nối trình duyệt mới.",
+        "authorizationInProgress": "Một nỗ lực ra dấu đã được tiến hành.",
+        "credentialsInvalid": "Tên người dùng hay mật khẩu không đúng.",
+        "totpRequired": "Nhập mã 6 số từ máy xác thực của bạn.",
+        "officialOriginMismatch": "Dịch vụ đồng bộ chính thức đã trả lại một địa chỉ bất ngờ. Kết nối đã bị chặn.",
+        "browserUnavailable": "Máy phục vụ này bị tắt. Kết nối với tên người dùng và mật khẩu của bạn.",
+        "dismissExperimentalNotice": "Giải tán thông báo đồng bộ thử nghiệm",
+        "recentAccounts": "Tài khoản đã dùng gần đây",
+        "initialLibraryTitle": "Miền mây làm việc cho đồng bộ thứ nhất",
+        "initialLibraryDescription": "Chọn một vùng làm việc trong mây bạn sở hữu để liên kết với thư mục cục bộ hiện thời. Lựa chọn của bạn có hiệu quả sau khi xác nhận đồng bộ.",
+        "initialLibraryLocalRoot": "Thư mục cục bộ",
+        "initialLibraryAutomatic": "Chọn tự động",
+        "initialLibraryLoading": "Đang nạp vùng làm việc đám mây...",
+        "initialLibraryUnavailable": "Không có vùng làm việc đã chọn",
+        "initialLibraryLoadFailed": "Không thể tải vùng làm việc đám mây.",
+        "initialLibrarySaveFailed": "Không thể lưu vùng làm việc chọn. Thử lại đi.",
+        "initialLibraryRetry": "Tải lại vùng làm việc",
+        "setupDialogTitle": "Kết thúc thiết lập đồng bộ",
+        "setupLater": "Để sau đi."
       },
       "connectionTab": "Kết nối",
       "syncOptionsTab": "Tùy chọn đồng bộ",
@@ -2326,7 +2414,11 @@
         "statusConnectedDescription": "Tài khoản và không gian làm việc tại địa phương đã sẵn sàng để đồng bộ hóa.",
         "statusDisconnectingTitle": "Ngắt kết nối một lái",
         "statusDisconnectingDescription": "Đảm bảo gỡ bỏ thẻ ủy nhiệm Microsoft trên thiết bị này.",
-        "statusErrorTitle": "Thao tác OneDrive thất bại"
+        "statusErrorTitle": "Thao tác OneDrive thất bại",
+        "statusSignInRequiredTitle": "Ký tên vào tờ OneDrive lần nữa",
+        "statusSignInRequiredDescription": "Ký vào cùng tài khoản Microsoft để tiếp tục đồng bộ hóa không gian làm việc của bạn.",
+        "credentialStorageUnavailable": "NoteGen không thể truy cập vào thẻ tín dụng OneDrive được lưu trên thiết bị này. Mở khóa thiết bị của bạn và thử lại.",
+        "signInAgain": "Đăng nhập lại"
       },
       "iCloud": {
         "title": "iCuloud",
@@ -2648,7 +2740,7 @@
         "invalidJsonFile": "Dữ liệu từ xa “{path}, có chứa JSON không hợp lệ hoặc bị cắt đứt. Hãy sửa chữa tập tin và thử lại; nội dung thối nát sẽ không được xem là dữ liệu rỗng.",
         "selfHostedInvalidResponse": "Tự tồn tại API  trả lời trống hoặc không hợp lệ{path} ). Hãy kiểm tra xem máy phục vụ đang chạy và các điểm địa chỉ API  phục vụ, sau đó thử lại.",
         "selfHostedAuthenticationRequired": "Phiên chạy tự chủ của bạn đã hết hạn ({path}). Hãy tự xác nhận lại những thiết lập tự cài đặt, rồi thử lại.",
-        "selfHostedSecureStorageUnavailable": "Không truy cập được cửa sổ nhận diện hệ thống. Đồng bộ tự động bị dừng. Nhấn vào “Hãy thử lại truy cập vào máy để được truy cập lại.",
+        "selfHostedSecureStorageUnavailable": "Không có thẻ đồng bộ cục bộ. Đồng bộ tự động bị dừng. Thử lại hành động hiện thời.",
         "emptyJsonFile": "Dữ liệu từ xa “{path}01, nội dung rỗng. Đồng bộ hoá: dừng lại. Hãy kiểm tra xem tập tin hoặc trả lời hoặc thử lại.",
         "invalidSchemaFile": "Dữ liệu từ xa “{path}, có cấu trúc không hợp lệ. Đồng bộ hoá: dừng lại. Hãy sửa chữa tập tin và thử lại; không xóa được dữ liệu cục bộ.",
         "conditionalUnsupported": "Nhà cung cấp hay phiên bản tập tin này không thể hỗ trợ khả năng ghi đáng tin cậy. Thao tác này dừng lại. Hãy chọn “Chỉ dùng từ xa thư viện để đọc, hoặc sử dụng nhà cung cấp có điều kiện phiên bản.",
@@ -2741,7 +2833,48 @@
         "nativeBootstrapIncomplete": "{path}  Không thể áp dụng các đối tượng ảnh chụp tại địa phương. Khởi tạo vẫn chưa đầy đủ và các mục bị lỗi sẽ được lấy lại.",
         "nativeLocalSnapshotPending": "Máy phục vụ chấp nhận các thay đổi cục bộ, nhưng bản sao cục bộ vẫn cần phục hồi. Nó sẽ được khôi phục lại; còn tồn tại bản sao lưu.",
         "nativeTagIdentityMissing": "Thẻ này không có ID đồng bộ cục bộ. Hãy khởi động lại. NoteGen  để hoàn tất dữ liệu bắt đầu lại, sau đó thử lại.",
-        "nativeStorageBudgetExceeded": "Tài khoản hoặc ví dụ ngân sách lưu trữ bị cạn kiệt. Hãy yêu cầu quản trị điều chỉnh nó hoặc kiểm tra lại dữ liệu trước khi thử lại."
+        "nativeStorageBudgetExceeded": "Tài khoản hoặc ví dụ ngân sách lưu trữ bị cạn kiệt. Hãy yêu cầu quản trị điều chỉnh nó hoặc kiểm tra lại dữ liệu trước khi thử lại.",
+        "targetAccount": "Mục tiêu",
+        "targetService": "Mục tiêu sẵn sàng.",
+        "editSyncScope": "Đổi phạm vi đồng bộ",
+        "returnToSetup": "Trở lại thiết lập đồng bộ",
+        "returnToConnection": "Kiểm tra thiết lập kết nối",
+        "signInToContinue": "Hãy đăng ký lại để tiếp tục",
+        "searchDifferences": "Tìm kiếm khác nhau",
+        "noMatchingDifferences": "Không có khác biệt khớp",
+        "showMoreDifferences": "Hiển thị khác biệt",
+        "differenceSearchCount": "Hiển thị {shown} của {matched} trận đấu ({total} sự khác biệt)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "Tải lên nội dung cục bộ và đồng bộ hoá",
+            "description": "Máy phục vụ không có ghi chú hay nội dung khác. Xác nhận tải lên nội dung trong phạm vi đồng bộ hiện thời."
+          },
+          "download": {
+            "action": "Tải về và đồng bộ hoá nội dung",
+            "description": "Thiết bị này không có ghi chú hay nội dung khác. Xác nhận để đồng bộ nội dung của máy phục vụ với thiết bị này."
+          },
+          "merge": {
+            "action": "Nhập nội dung và bật đồng bộ",
+            "description": "Cả hai bên đều có nội dung. Đồng bộ hoá sẽ giữ nội dung ở cả hai bên và sử dụng phiên bản đồng bộ để xử lý mục được chia sẻ và xoá."
+          },
+          "enable": {
+            "action": "Bật đồng bộ hai chiều",
+            "description": "Không có ghi chú hay nội dung khác. Nội dung mới sẽ đồng bộ hoá tự động, và tùy thích sẽ theo thiết lập đồng bộ."
+          }
+        },
+        "officialMergeRequired": "NoteGen bản đồng bộ chính thức sử dụng hai chiều hợp nhất. Xem lại dữ liệu và xác nhận tiếp tục.",
+        "localLibraryFolder": "Thư mục cục bộ",
+        "remoteLibrary": "Địa điểm làm việc của đám mây",
+        "newRemoteLibrary": "Tạo không gian làm việc từ mây sau khi xác nhận",
+        "initialLibraryInvalid": "Không gian làm việc trong mây đã chọn không còn sẵn sàng cho thư mục này. Trở lại các thiết lập đồng bộ chính thức, chọn một không gian làm việc và quét lại.",
+        "nativeEpochReviewRequired": "Phiên bản đồng bộ của dịch vụ chính thức đã thay đổi. Đồng bộ cho không gian làm việc này bị tạm dừng. Các tập tin địa phương và các thay đổi đang chờ được bảo tồn. Liên lạc với NoteGen hỗ trợ xem xét các lựa chọn phục hồi.",
+        "nativeWorkspaceProfileMismatch": "Thư viện này đã được liên kết tới một tài khoản đồng bộ khác. Chọn thư viện khác.",
+        "nativeRateLimited": "Quá nhiều yêu cầu. Hãy thử lại sau.",
+        "nativeMaintenance": "Máy chủ đang được bảo trì. Các thay đổi cục bộ được lưu và có thể đồng bộ khi dịch vụ trở lại.",
+        "nativeAccountQuota": "Tài khoản của anh đã hết thời gian lưu trữ. Giải phóng không gian trong tài khoản web của bạn, sau đó thử lại.",
+        "nativeServerQuota": "Máy chủ không còn đồng bộ lưu trữ. Hãy liên lạc với nhà quản trị hoặc thử lại sau.",
+        "nativeAttachmentTooLarge": "Một đính kèm vượt quá giới hạn kích cỡ tập tin của máy phục vụ. Giảm kích cỡ của nó, sau đó thử lại.",
+        "selfHostedSessionRequired": "Ký vào tài khoản đồng bộ của bạn để tiếp tục."
       }
     },
     "imageHosting": {
@@ -2866,7 +2999,7 @@
         "endpointRequired": "Cần thiết điểm kết thúc",
         "endpointAutomaticDesc": "Để trống để sử dụng {endpoint}; nhập vào một giá trị ghi đè lên điểm kết thúc tạo ra.",
         "endpointRequiredDetails": {
-          "cloudflare-r2": "Yêu cầu sử dụng https://<ACCOUNT_ID>.r2.cloudflarestorage.com.",
+          "cloudflare-r2": "Bắt buộc. Dùng https://'<ACCOUNT_ID>'.r2.cloudflarestorage.com",
           "minio": "Cần thiết. Hãy nhập địa chỉ và cảng MinIO API, chẳng hạn như http://127.0.0.1:9000.",
           "custom": "Yêu cầu. Hãy nhập địa chỉ URL đầy đủ của S3 tương ứng với API."
         },
@@ -2924,7 +3057,7 @@
         "title": "Tự chọn HTTP",
         "description": "Kết nối bất kỳ dịch vụ nào cung cấp một điểm tải lên PST hay PUT",
         "url": "Tải lên URL",
-        "urlDesc": "Địa chỉ URL có thể chứa ’{filename}’ và ’{originalName}’",
+        "urlDesc": "URL có thể chứa các biến '{filename}' và '{originalName}'.",
         "method": "Phương pháp yêu cầu",
         "fileField": "trường tập tin",
         "headers": "Đầu đề yêu cầu",
@@ -3169,7 +3302,7 @@
       "clearFilesConfirm": "Việc này sẽ xoá vĩnh viễn ảnh, bài và tập tin tạm thời. Không thể chạy lại hành động này. Tiếp tục không?",
       "filesCleared": "Tập tin đã xoá",
       "dataClearedRestartTitle": "Khởi động lại cần thiết",
-      "dataClearedRestartDesc": "Dữ liệu đã được dọn sạch và ứng dụng sẽ đóng. Xin hãy bắt đầu lại.",
+      "dataClearedRestartDesc": "Khởi động tiếp theo sẽ dọn sạch thiết lập và cơ sở dữ liệu và hiển thị hướng dẫn khởi động.",
       "cancelButton": "Thôi",
       "confirmClearButton": "Xoá hoàn toàn",
       "clearButton": "& Xoá",
@@ -3181,21 +3314,22 @@
       "importConfigSuccessMobile": "Cấu hình đã tải về thành công, xin hãy khởi chạy lại ứng dụng bằng tay",
       "exportConfigSuccess": "Xuất thành công",
       "importButton": "Nhập",
-      "exportButton": "Xuất"
+      "exportButton": "Xuất",
+      "clearDataFailed": "Không thể khởi chạy dọn dẹp dữ liệu"
     },
     "localMcp": {
       "title": "Hãy cho AI truy cập NoteGen",
-      "desc": "Cho phép các công cụ AI khác của địa phương truy cập vào vùng làm việc hiện thời qua MCP.",
+      "desc": "Cho phép các công cụ AI truy cập vào vùng làm việc hiện thời qua MCP. Truy cập là địa phương theo mặc định.",
       "serviceTitle": "NoteGen MCP  Máy phục vụ",
       "running": "Đang chạy",
       "stopped": "Bị dừng",
-      "error": "Lỗi cổng",
+      "error": "Lỗi khởi chạy",
       "portErrorTitle": "Không thể khởi chạy máy chủ cục bộ MCP",
       "permissionDesc": "AI bên ngoài có thể quản lý mỗi Markdown tập tin trong vùng làm việc hiện thời ({workspace}) và tự động theo thay đổi không gian làm việc.",
       "defaultWorkspace": "Miền làm việc mặc định",
       "defaultConnectionName": "NoteGen",
       "portTitle": "Cổng dịch vụ",
-      "portDesc": "Chỉ lắng nghe thiết bị này và có hiệu lực ngay lập tức. Các đặc vụ hiện thời phải cập nhật địa chỉ kết nối của họ.",
+      "portDesc": "Có hiệu quả ngay lập tức. Các đặc vụ tồn tại phải cập nhật địa chỉ kết nối.",
       "save": "Lưu",
       "portInvalid": "Cổng phải là một số nguyên giữa 1024 và 65535",
       "portSaved": "Cập nhật cổng dịch vụ",
@@ -3215,7 +3349,22 @@
       "done": "Hoàn tất",
       "loadFailed": "Không thể tải cục bộ MCP  thiết lập",
       "updateFailed": "Không thể cập nhật người dùng cục bộ MCP  Máy phục vụ",
-      "actionFailed": "Hành động kết nối thất bại"
+      "actionFailed": "Hành động kết nối thất bại",
+      "hostTitle": "Nghe này.",
+      "hostDesc": "Quyền truy cập địa phương dùng 127.0.0.1. Với các thiết bị khác, sử dụng máy tính này là LAN IP.",
+      "localOnly": "Thiết bị này chỉ có",
+      "unsavedHost": "Thay đổi chưa được lưu. Địa chỉ lưu là {host}.",
+      "allIpv4": "Tất cả các giao diện IPv4 (0.0.0.0)",
+      "customHost": "Tự chọn IP",
+      "hostInvalid": "Nhập một địa chỉ IPv4 hoặc IPv6 hợp lệ",
+      "hostSaved": "Nghe cập nhật địa chỉ",
+      "hostUpdateFailed": "Không thể cập nhật địa chỉ lắng nghe",
+      "confirmTitle": "Cho phép truy cập vào số MCP?",
+      "confirmDesc": "Máy chủ sẽ lắng nghe tại {host}. Địa chỉ 0.0.0.0 và :: lần lượt áp dụng cho mọi giao diện IPv4 và IPv6. HTTP gửi khóa và ghi chú mà không mã hóa. Bất kỳ ai có khóa đều có thể đọc, sửa và xóa ghi chú. Hãy dùng mạng đáng tin cậy và chuyển về truy cập cục bộ trước khi đổi mạng.",
+      "enableServer": "Bật máy phục vụ",
+      "exposedTitle": "Truy cập mạng được bật",
+      "exposedDesc": "Đang lắng nghe tại {host}. HTTP gửi khóa và ghi chú mà không mã hóa. Chỉ dùng mạng đáng tin cậy.",
+      "wildcardHint": "Các cấu hình sao chép sử dụng URL {endpoint}. Trên các thiết bị khác, thay thế địa chỉ vòng lặp bằng máy tính này là LAN IP."
     },
     "chat": {
       "title": "Thiết lập trò chuyện",
@@ -3448,7 +3597,32 @@
       "addModel": "Thêm Mô hình",
       "newModel": "Mô hình mới",
       "checkConnection": "Kết nối",
-      "model": "Mô hình"
+      "model": "Mô hình",
+      "speech": {
+        "convertRecordingToWav": "Chuyển đổi các bản thu âm thành WAV trước khi tải lên",
+        "connected": "Kết thúc bài thuyết trình trả lời. Mẫu im lặng không đo chính xác.",
+        "auto": "Tự động",
+        "playback": "Giao bài diễn văn",
+        "pcm": "PCM luồng (OpenAI)",
+        "sse": "SSE (stream_format)",
+        "gateway": "Cổng đang chảy (stream=true)",
+        "file": "Tập tin âm thanh",
+        "format": "Định dạng âm thanh",
+        "formatHint": "Auto thử 24 kHz mono PCM trước tiên trong chế độ phát lại tự động. Chọn định dạng tập tin cho phép phát lại theo từng đoạn.",
+        "omitVoice": "Giọng Omit và dùng mặc định máy phục vụ",
+        "omitSpeed": "Tốc độ Trẻ",
+        "inherit": "Dùng thiết lập giọng nói",
+        "handshake": "Tham số kết nối thời gian thực",
+        "intent": "OpenAI (ý định)",
+        "model": "Cổng (chỉ định + mô hình)",
+        "language": "Ngôn ngữ phiên âm",
+        "languageHint": "Tự động phát hiện nếu rỗng, ví dụ. Chính xác hay en",
+        "prompt": "Nhắc viết hoa",
+        "temperature": "Nhiệt độ chuyển đổi tập tin (0–1)",
+        "parameters": "Tham số yêu cầu thêm (JSON)",
+        "parametersHint": "Thêm trường cụ thể nhà cung cấp. Thẻ tín dụng và trường học Omit đã được cấu hình ở trên.",
+        "invalid": "Nhập một đối tượng JSON mà không có mô hình, âm thanh hoặc các trường riêng khác."
+      }
     },
     "file": {
       "title": "Thiết lập tập tin",
@@ -3759,7 +3933,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "Quản lý thẻ",
+      "manage": "Sửa thẻ",
       "help": "Chọn nhiều thẻ. Dùng / để làm tổ, như ý tưởng/ nhạc. Thẻ chính còn lại đích; dùng Thẻ Di chuyển để thay đổi nó. Thay đổi áp dụng khi lưu.",
       "primary": "Chính",
       "search": "Tìm kiếm hay tạo thẻ",
@@ -3904,8 +4078,38 @@
         "moreActions": "Thêm hành động",
         "tag": "Thẻ",
         "discardTitle": "Bỏ các thay đổi chưa lưu?",
-        "discardDescription": "Các thay đổi của bạn sẽ không được giữ lại sau khi rời trang này.",
-        "discard": "Bỏ các thay đổi"
+        "discardDescription": "Bạn có thể tiếp tục soạn thảo hoặc hủy bỏ bản nháp này.",
+        "discard": "Bỏ các thay đổi",
+        "bodyTools": "Công cụ nội dung",
+        "copyBody": "Chép nội dung",
+        "exportBody": "Xuất nội dung",
+        "openOriginalPage": "Mở trang đầu",
+        "recognizeText": "Nhận dạng văn bản",
+        "recognitionChanged": "Lời tường thuật đã thay đổi khi được công nhận. Xem lại và thử lại lần nữa.",
+        "regeneratingDescription": "Tạo lại mô tả...",
+        "imageBody": "Văn bản",
+        "imageView": "Ảnh",
+        "imageViewMode": "Xem bản ghi",
+        "showImageDescription": "Hiện mô tả ảnh",
+        "hideImageDescription": "Ẩn mô tả ảnh",
+        "editImageConflict": "Hình ảnh đã thay đổi. Mở lại hồ sơ này để tải ảnh mới nhất.",
+        "editImageProcessing": "Hình ảnh vẫn đang được xử lý. Cố gắng tiết kiệm một lần nữa trong một thời điểm.",
+        "editDescription": "Mô tả",
+        "descriptionHelp": "Mô tả xuất hiện trong danh sách và các thẻ ghi chép.",
+        "descriptionLoadFailed": "Không thể nạp mô tả tập tin.",
+        "descriptionChanged": "Có lẽ lời miêu tả đã thay đổi. Mở lại trình soạn thảo để tải phiên bản mới nhất.",
+        "backToTop": "Quay lại đỉnh",
+        "classification": "Thẻ",
+        "copySource": "Sao chép đường dẫn",
+        "todoTitle": "Tựa",
+        "todoNotes": "Ghi chú",
+        "todoNotesPlaceholder": "Thêm ghi chú...",
+        "linkUrl": "URL",
+        "readOnly": "Chỉ đọc",
+        "emptyContent": "Không có nội dung",
+        "saveFailed": "Không thể lưu",
+        "retrySave": "Thử lại lưu",
+        "previewImage": "Xem thử ảnh"
       },
       "type": {
         "scan": "Quét",
@@ -3986,7 +4190,10 @@
         "cancel": "Thôi",
         "selectTag": "Chọn thẻ",
         "completed": "Hoàn tất",
-        "uncompleted": "Chưa hoàn tất"
+        "uncompleted": "Chưa đầy đủ",
+        "status": "Trạng thái",
+        "markCompleted": "Đánh dấu hoàn tất",
+        "markUncompleted": "Đánh dấu chưa hoàn tất"
       },
       "clipboard": {
         "detectedImage": "Phát hiện ảnh bảng tạm",
@@ -4262,11 +4469,10 @@
         "noPrompt": "Chưa đặt dấu nhắc",
         "configureModel": "Cấu hình Mô hình",
         "recentConversations": "Những cuộc trò chuyện gần đây",
-        "deleteConversation": "Xoá trò chuyện",
         "conversationHistory": "Lịch sử",
         "viewMore": "Xem thêm",
         "messages": "tin nhắn",
-        "searchPlaceholder": "Tìm kiếm các cuộc đối thoại...",
+        "searchPlaceholder": "Tìm kiếm tựa đề hay tin nhắn",
         "noMatchingConversations": "Không tìm thấy cuộc đối thoại nào khớp",
         "noConversationHistory": "Chưa có lịch sử trò chuyện",
         "quickPrompts": {
@@ -4377,13 +4583,19 @@
         "unlockContext": "Bỏ khoá văn cảnh",
         "removeContext": "Xóa văn cảnh",
         "placeholder": {
-          "default": "Gõ tin nhắn...",
+          "default": "Hỏi một câu hỏi hoặc biến ghi chú của bạn thành một bài báo...",
           "pending": "Gõ một thông điệp, rồi điều chỉnh nó trong danh sách đang đợi...",
           "approval": "Gõ hướng dẫn hiệu chỉnh để thay thế hành động đang chờ...",
           "noApiKey": "Không API  Đã cấu hình khóa, không thể sử dụng AI chat...",
           "on": "Đề nghị AI trên",
           "off": "Không có gợi ý AI",
-          "noPrimaryModel": "Không có mô hình chính nào được cấu hình, không thể sử dụng AI chat..."
+          "noPrimaryModel": "Không có mô hình chính nào được cấu hình, không thể sử dụng AI chat...",
+          "chat": "Anh muốn nói về chuyện gì?",
+          "write": "Anh muốn viết gì hôm nay?",
+          "create": "Hỏi một câu hỏi, sắp xếp ghi chú, hoặc viết một bài báo...",
+          "task": "Hỏi hay mô tả một nhiệm vụ...",
+          "help": "Tôi có thể giúp gì?",
+          "shortcuts": "Hỏi một câu hỏi, gõ @ để tham khảo nội dung hoặc / để sử dụng một kỹ năng"
         },
         "translate": {
           "tooltip": "Dịch",
@@ -4467,6 +4679,14 @@
           "clipboard": {
             "title": "Bộ theo dõi bảng tạm",
             "description": "Tự động đọc nội dung bảng tạm"
+          },
+          "autoTitle": {
+            "title": "Tạo ra tựa đề tán gẫu bằng AI",
+            "description": "tán gẫu mới tạo thêm một yêu cầu cho mô hình hiện thời bằng thông điệp văn bản đầu tiên. Cuộc trò chuyện tạm thời bị loại trừ."
+          },
+          "autoLink": {
+            "title": "Mở nội dung tự động",
+            "description": "Bao gồm ghi chú, ghi chép, vải hoặc trang mạng hiện tại trong trò chuyện."
           }
         },
         "addAttachment": {
@@ -4751,6 +4971,26 @@
               "install_skill_node_dependencies": {
                 "title": "Cài đặt các gói « Kỹ năng Node.js ».",
                 "description": "Tải những gói npm được liệt kê vào môi trường riêng của Kĩ năng này mà không cần chạy văn lệnh cài đặt gói."
+              },
+              "conversation_archive": {
+                "title": "Trò chuyện kho lưu",
+                "description": "Trợ lý sẽ chuyển cuộc trò chuyện này tới kho lưu trữ và giữ mọi tin nhắn. Bất cứ cuộc chạy nào cũng sẽ tiếp tục, nhưng chạy tự động trong tương lai sẽ dừng lại."
+              },
+              "conversation_restore": {
+                "title": "Cuộc trò chuyện phục hồi",
+                "description": "Trợ lý sẽ chuyển cuộc trò chuyện này về danh sách trò chuyện của bạn. Anh sẽ cần phải tiếp tục bất kỳ nhiệm vụ liên kết nào bằng tay."
+              },
+              "conversation_create": {
+                "title": "Tạo cuộc đối thoại",
+                "description": "Trợ lý sẽ làm theo hướng dẫn này trong một cuộc trò chuyện mới. Anh có thể theo dõi sự tiến triển của nó ở đây.",
+                "handoff": "Trợ lý sẽ lưu thông điệp này vào một cuộc trò chuyện mới mà không chạy nó.",
+                "conversationTitle": "Tên trò chuyện",
+                "content": "Thông điệp đầu tiên"
+              },
+              "conversation_rename": {
+                "title": "Thay tên cuộc trò chuyện",
+                "description": "AI sẽ cập nhật tiêu đề cuộc nói chuyện này.",
+                "id": "Cuộc trò chuyện ID"
               }
             },
             "previewBefore": "Trước khi thay đổi",
@@ -4779,6 +5019,61 @@
             "retry": "Thử lại",
             "submitError": "Không thể đệ trình nên thử lại.",
             "expiredDescription": "Tương tác này đã kết thúc. Hãy bắt đầu một giao tiếp mới trong cuộc trò chuyện hiện thời."
+          },
+          "editorProposedDiff": "Xem đề nghị phân cách",
+          "editorEditSkipped": "Sửa không được áp dụng",
+          "changes": {
+            "diff": "Khoảng cách xem",
+            "proposedDiff": "Thay đổi được đề xuất",
+            "addedCount": "Thêm {count} dòng",
+            "removedCount": "Đã gỡ bỏ {count} dòng",
+            "wrap": "& Ngắt dòng",
+            "unchanged": "Nội dung không thay đổi.",
+            "diffRegion": "Thay đổi tập tin, cuộn để xem xét",
+            "before": "Trước",
+            "after": "Sau",
+            "content": "Nội dung",
+            "showContext": "Hiện các dòng không thay đổi {count}",
+            "hideContext": "Hoàn cảnh co lại",
+            "addedLine": "Đã thêm",
+            "removedLine": "Đã gỡ bỏ",
+            "contextLine": "Văn cảnh",
+            "hunkCount": "Vùng khác nhau: {count}",
+            "hunkPosition": "Thay đổi {current} của {total}",
+            "previous": "Trước",
+            "next": "Tiếp theo",
+            "showMoreChanges": "Hiển thị các dòng {count} còn lại",
+            "noNewline": "Không có dòng mới cuối",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "Thay đổi tập tin",
+            "fileCount": "Tập tin trong lần chạy này: {count}",
+            "operationCount": "Thay đổi: {count}, trước tiên mới nhất",
+            "applied": "Ứng dụng",
+            "not-applied": "Thay đổi không áp dụng",
+            "cancelled": "Thôi; thay đổi này chưa được áp dụng",
+            "stale": "Nội dung gốc đã thay đổi; sửa đổi này không được áp dụng",
+            "unverified": "Kết quả cần được kiểm chứng. Kiểm tra tập tin hiện thời.",
+            "unverifiedShort": "Không thể sửa đổi",
+            "actualDiff": "Khác biệt nội dung thật",
+            "inlineUnavailable": "Xem thử trình soạn thảo không sẵn sàng. Hãy xem lại sự khác biệt bên dưới.",
+            "reverted": "Hoàn nguyên",
+            "created": "Tập tin đã được tạo",
+            "deleted": "Tập tin đã xoá",
+            "updated": "Cập nhật nội dung",
+            "undo": "Hoàn nguyên thay đổi này",
+            "undoLatestFirst": "Hoàn nguyên các thay đổi trong tập tin này trước.",
+            "undoHistoryUnsaved": "Nội dung đã được khôi phục, nhưng thành tích trở lại chưa được lưu lại.",
+            "undoContentUnsaved": "Nội dung của trình soạn thảo đã được khôi phục nhưng chưa lưu vào tập tin. Để dành nó trước khi đóng cửa.",
+            "undoRefreshIncomplete": "Nội dung đã được phục hồi, nhưng giao diện chưa hoàn tất làm tươi tỉnh. Mở lại hồ sơ để kiểm tra.",
+            "undoReason": {
+              "changed": "Tập tin có thay đổi mới hơn, nên không có gì được trả lại.",
+              "workspace": "Trở lại không gian làm việc ban đầu để hoàn nguyên thay đổi này.",
+              "unavailable": "Sự thay đổi này không thể phục hồi ngay bây giờ.",
+              "failed": "Sự trở lại chưa hoàn tất. Hãy thử lại sau.",
+              "busy": "Đợi tác vụ hiện thời kết thúc trước khi quay lại."
+            },
+            "stalePreview": "Chế độ nội dung hay chế độ soạn thảo đã thay đổi. Hủy bỏ đề nghị này và tạo ra một sự khác biệt mới."
           }
         },
         "fileLink": {
@@ -4883,7 +5178,9 @@
         "loading": "Đang nạp",
         "stop": "Dừng lại",
         "copy": "Chép",
-        "copied": "Sao chép"
+        "copied": "Sao chép",
+        "speechFallback": "Dùng một giọng nói hệ thống cho việc đọc sách này.",
+        "speechFailed": "Không thể đọc lớn tiếng. Kiểm tra thiết lập giọng nói của bạn hoặc thử lại sau."
       },
       "ragSources": {
         "label": "Tham khảo {sources}",
@@ -4902,7 +5199,9 @@
         "tagLabel": "Thẻ {id}",
         "skillsUsed": "{count, plural, other {Đã dùng # kỹ năng}}",
         "expandDescription": "Mở rộng mô tả",
-        "collapseDescription": "Mô tả Co lại"
+        "collapseDescription": "Mô tả Co lại",
+        "recordUnavailable": "Không có đĩa gốc trên thiết bị này",
+        "sourceUnavailable": "Không có nguồn gốc trên thiết bị này"
       },
       "preview": {
         "close": "Đóng",
@@ -4952,6 +5251,197 @@
           "UNSUPPORTED_PLATFORM": "Mở hoặc lưu các tập tin tạo ra trong ứng dụng môi trường.",
           "OPEN_FAILED": "Hệ thống không thể mở tập tin này. Hãy kiểm tra xem đã cài đặt một ứng dụng tương thích.",
           "SAVE_FAILED": "Không thể sao chép tập tin vào vị trí đã chọn. Hãy thử lại."
+        }
+      },
+      "schedule": {
+        "tab": "Tác vụ",
+        "empty": "Chưa có tác vụ",
+        "emptyHint": "Thử hỏi trong một cuộc trò chuyện, \"Mỗi ngày lúc 9 giờ sáng, hãy tìm kiếm tin tức huyền thoại đen và lưu lại một bản tóm tắt.\"",
+        "create": "Tạo tác vụ",
+        "edit": "Sửa tác vụ",
+        "manage": "Quản lý tác vụ",
+        "running": "Đang chạy",
+        "paused": "Đã tạm dừng",
+        "ended": "Đã kết thúc",
+        "scheduled": "Bật",
+        "next": "Tiếp theo chạy {time}",
+        "last": "Lần chạy cuối {time}. {status}",
+        "status": {
+          "completed": "Đã hoàn tất",
+          "empty": "Không có cập nhật",
+          "failed": "Thất bại",
+          "stopped": "Đã dừng"
+        },
+        "autoPaused": "Dừng lại sau ba thất bại liên tiếp. Kiểm tra thiết lập trước khi tiếp tục lại.",
+        "run": "Chạy ngay",
+        "preview": "Chạy thử",
+        "pause": "Tạm dừng tác vụ",
+        "resume": "Tiếp tục tác vụ",
+        "skip": "Bỏ qua lần chạy tiếp theo",
+        "remove": "Xóa tác vụ",
+        "confirm": {
+          "run": "Chạy “{title}” ngay bây giờ? Điều này sử dụng các hướng dẫn lưu, mô hình, và quyền hạn và lưu các ghi chú như cấu hình.",
+          "preview": "Kiểm tra hướng dẫn tiết kiệm từ “{title}”? Dùng mô hình và quyền hạn đã chọn. Kết quả vẫn là cuộc trò chuyện mà không tạo ra một nốt nhạc.",
+          "skip": "Bỏ qua màn tiếp theo cho “{title}”? Nếu đây là lần cuối cùng, nhiệm vụ sẽ kết thúc.",
+          "remove": "Xóa tác vụ “{title}”? Cuộc trò chuyện và các ghi chú đã lưu vẫn được giữ lại."
+        },
+        "done": {
+          "pause": "Tác vụ bị dừng",
+          "resume": "Tác vụ đã hoàn tất",
+          "skip": "Lần chạy tiếp theo bị bỏ qua",
+          "remove": "Xoá tác vụ"
+        },
+        "repeat": "Lặp lại",
+        "frequency": {
+          "once": "Một lần",
+          "interval": "Khoảng giờ",
+          "daily": "Hằng ngày",
+          "weekdays": "Thứ Hai – Thứ Sáu",
+          "weekly": "Mỗi tuần",
+          "monthly": "Hàng tháng"
+        },
+        "time": "Thời gian cục bộ",
+        "date": "Chạy ngày",
+        "pickTime": "Chọn thời gian",
+        "pickDate": "Chọn ngày",
+        "hour": "Giờ",
+        "minute": "Phút",
+        "clearDate": "Xoá ngày",
+        "hours": "Giờ giữa giờ chạy",
+        "everyHours": "Mỗi {count} giờ",
+        "days": "Những ngày trong tuần",
+        "monthDay": "Ngày của tháng",
+        "lastDay": "Ngày cuối cùng của mỗi tháng",
+        "monthlyDay": "Hàng tháng vào ngày {day}",
+        "shortMonth": "Những tháng không có ngày này sẽ bị bỏ qua.",
+        "prompt": "Hướng dẫn cho mỗi lần chạy",
+        "example": "Tìm tin tức Black Myth gần đây, tóm tắt mỗi câu chuyện với các liên kết mã nguồn và bỏ qua những mục đã báo trước.",
+        "access": "Quyền hạn",
+        "none": "Không có",
+        "requireWeb": "Tìm kiếm trên Mạng",
+        "requireWebHint": "Cho phép gửi các yêu cầu cho nhà cung cấp tìm kiếm. Bật tìm kiếm web để tìm mô hình đã chọn. Việc tìm kiếm bị lỗi sẽ bỏ qua khả năng tạo tập tin.",
+        "readWorkspace": "Đọc không gian làm việc",
+        "readWorkspaceHint": "Grant chỉ có quyền đọc ghi chép và hồ sơ. Nội dung thích hợp sẽ được gửi cho mô hình đã chọn.",
+        "saveTo": "Lưu vào",
+        "chatOnly": "Chỉ trò chuyện",
+        "rootFolder": "Thư mục gốc",
+        "noteIn": "Ghi chú · {folder}",
+        "note": "Lưu dạng ghi chú Markdown",
+        "folder": "Thư mục vùng làm việc",
+        "createFolderTitle": "Tạo thư mục và bật tác vụ?",
+        "createFolderDescription": "“{folder}” không tồn tại trong không gian làm việc này. Việc này sẽ tạo nó và mọi thư mục cha còn thiếu.",
+        "createFolderAndSave": "Tạo và bật",
+        "createFolderFailed": "Không thể tạo thư mục. Kiểm tra lại đường dẫn và không gian làm việc cho phép ghi.",
+        "root": "Để trống cho người chủ",
+        "fileName": "Tên",
+        "insertToken": "Chèn tên tập tin biến {token}",
+        "path": "Xem thử {path}. Tên bản sao có số điện thoại.",
+        "template": "Chọn một mẫu Markdown (tùy chọn)",
+        "clearTemplate": "Xóa mẫu",
+        "templateHint": "Mẫu sẽ được gửi đến mô hình đã chọn để tham chiếu định dạng.",
+        "advanced": "Thiết lập thêm",
+        "optionsHint": "Mô hình, cảnh báo và bỏ chạy",
+        "until": "Cho đến năm {date}",
+        "model": "Mô hình trò chuyện",
+        "primary": "Dùng mô hình chính",
+        "notifications": "Thông báo",
+        "notify": {
+          "new": "Kết quả hoặc thất bại",
+          "always": "Mỗi lần chạy",
+          "errors": "Chỉ thất bại",
+          "silent": "Tắt"
+        },
+        "missedRuns": "Trượt chạy",
+        "missed": {
+          "once": "Bắt kịp một lần.",
+          "skip": "Nhảy sau 5 phút",
+          "merge": "Kết hợp các khoảng thời gian bị mất"
+        },
+        "endDate": "Kết thúc ngày, bao gồm (tùy chọn)",
+        "stopWhen": "Dừng điều kiện (tùy chọn)",
+        "stopHint": "Ví dụ, dừng lại khi ngày phát hành được chính thức",
+        "runtimeInfo": "Công việc chạy như thế nào",
+        "local": "Tác vụ chạy trên thiết bị này trong vùng làm việc hiện tại. Giữ NoteGen mở và di động ở phía trước. Thiếu chạy theo thiết lập của bạn. Ba thất bại liên tục dừng lại.",
+        "checkEndDate": "Cuộc chạy tiếp theo là quá ngày kết thúc. Thay đổi nó trong nhiều thiết lập hơn.",
+        "noNext": "Chọn thời gian chạy trong tương lai",
+        "confirmSave": "Lưu và bật",
+        "saved": "Đã lưu và đã bật tác vụ",
+        "busy": "Bạn có khả năng chỉnh sửa tác vụ khi chạy xong.",
+        "invalid": "Kiểm tra ngày tháng, thời gian và hướng dẫn. Hướng dẫn có thể chứa đến 32,000 ký tự.",
+        "invalidPath": "Kiểm tra tên tập tin và thư mục. Chỉ dùng các biến số được hiển thị ở trên.",
+        "invalidFolder": "Chọn một thư mục vùng làm việc có thể truy cập. Tránh tập tin và liên kết tượng trưng.",
+        "invalidTemplate": "Chọn một tập tin « nompty Markdown » trong vùng làm việc này có tới 16,000 ký tự.",
+        "noModel": "Hãy chọn một mô hình chat sẵn sàng trong thiết lập mô hình.",
+        "noWeb": "Bật khả năng tìm kiếm trên web mô hình đã chọn hoặc tắt nó theo quyền hạn.",
+        "changed": "Cuộc trò chuyện hoặc không gian làm việc đã thay đổi. Mở lại thiết lập tác vụ.",
+        "actionFailed": "Không thể hoàn tất hành động. Kiểm tra thiết lập tác vụ và thử lại."
+      },
+      "history": {
+        "viewAll": "Xem tất cả",
+        "current": "Hiện tại",
+        "activeCount": "Cuộc trò chuyện đang diễn ra: {count, number}",
+        "unreadCount": "Kết quả mới: {count, number}",
+        "queued": "Đã xếp hàng {count}",
+        "messageCount": "Tin nhắn: {count, number}",
+        "actions": "Quản lý “{title}”",
+        "rename": "Thay tên cuộc trò chuyện",
+        "suggest": "Đề nghị tựa đề",
+        "suggestHint": "Yêu cầu mô hình hiện thời gợi ý tiêu đề từ tin nhắn đầu tiên. Để áp dụng nó.",
+        "suggestFailed": "Không thể đề nghị một cái tên. Kiểm tra nội dung của mô hình và trò chuyện, hoặc nhập tiêu đề bằng tay.",
+        "historyTab": "Trò chuyện",
+        "archivedTab": "Đã lưu trữ",
+        "showChats": "Xem chats ({count})",
+        "showArchive": "Xem cuộc trò chuyện đã lưu ({count})",
+        "archive": "Lưu trữ",
+        "restore": "Khôi phục",
+        "undo": "Hoàn tác",
+        "archived": "Đã lưu trữ cuộc trò chuyện",
+        "archivedNamed": "Đã lưu giữ “{title}”",
+        "archivedSchedule": "Lưu giữ “{title}” và tạm dừng nhiệm vụ của nó",
+        "restoredSchedule": "Đã khôi phục cuộc trò chuyện. Tác vụ liên kết sẽ không tự tiếp tục. Bạn có thể quản lý tác vụ ở đầu cuộc trò chuyện.",
+        "archivedAt": "Kho lưu {time}",
+        "restoreNamed": "Phục hồi “{title}”",
+        "restored": "Phục hồi vào cuộc trò chuyện",
+        "deletePermanently": "Xóa vĩnh viễn",
+        "deleteTitle": "Xóa vĩnh viễn “{title}”?",
+        "deleteDescription": "Cuộc trò chuyện, toàn bộ tin nhắn và tác vụ liên kết sẽ bị xóa vĩnh viễn. Bạn không thể hoàn tác. Các ghi chú đã lưu vẫn được giữ lại.",
+        "deleted": "Tán gẫu bị xoá hoàn toàn",
+        "deleteBusy": "Cuộc trò chuyện này vẫn đang được tiến hành. Dừng chạy hiện thời, hoặc đợi nó kết thúc trước khi xóa bộ đàm.",
+        "deleteFailed": "Không thể xóa cuộc trò chuyện. Thử lại đi.",
+        "noArchive": "Không có cuộc trò chuyện được cất giữ",
+        "archiveHint": "Chọn kho lưu từ trình đơn trò chuyện. Sau đó bạn có thể mở, phục hồi, hoặc xóa nó ở đây.",
+        "archiveNotice": "Cuộc trò chuyện này đã được lưu lại. Phục hồi nó để tiếp tục.",
+        "runSavedTask": "Chạy các hướng dẫn phía trên",
+        "taskNotStarted": "Chỉ thị vẫn chưa chạy. Mở cuộc trò chuyện này ra để chạy chúng.",
+        "actionFailed": "Không cập nhật được cuộc nói chuyện. Thử lại đi.",
+        "openFailed": "Không thể mở đầu cuộc nói chuyện. Thử lại đi.",
+        "openCreated": "Mở",
+        "previewFailed": "Không có tin nhắn. Bạn vẫn có thể tìm bằng tiêu đề.",
+        "emptyHint": "Các cuộc trò chuyện đã lưu xuất hiện ở đây sau khi bạn gửi tin nhắn đầu tiên.",
+        "leaveTemporary": "Để lại cuộc trò chuyện tạm thời này?",
+        "switch": "Chuyển cuộc trò chuyện",
+        "groups": {
+          "attention": "Cần đầu vào của bạn",
+          "running": "Đang chạy",
+          "unread": "Kết quả mới",
+          "pinned": "Đã ghim",
+          "week": "7 ngày qua",
+          "earlier": "Trước đó"
+        },
+        "status": {
+          "idle": "Đang rảnh",
+          "analyzing_images": "Đang đọc ảnh",
+          "preparing_context": "Đang chuẩn bị",
+          "thinking": "Suy nghĩ",
+          "calling_tool": "Đang sử dụng công cụ",
+          "waiting_approval": "Cần được chấp nhận",
+          "waiting_answer": "Cần câu trả lời",
+          "applying_change": "Sửa",
+          "recovering": "Đang phục hồi",
+          "steering": "Điều chỉnh",
+          "completed": "Đã hoàn tất",
+          "stopped": "Đã dừng",
+          "failed": "Thất bại"
         }
       }
     },
@@ -5041,7 +5531,12 @@
       "fileType": "Tập tin Canvas",
       "defaultTitle": "vải đã nhập",
       "success": "Name",
-      "error": "Tập tin này không thể được nhập khẩu"
+      "error": "Tập tin này không thể được nhập khẩu",
+      "mermaid": {
+        "header": "Bắt đầu sơ đồ Mermaid với flowchart hoặc graph theo một hướng, chẳng hạn như flowchart TD.",
+        "syntax": "Dòng {line} chứa ngữ pháp Mermaid không được hỗ trợ hoặc không hợp lệ.",
+        "empty": "Sơ đồ Mermaid không có nút."
+      }
     },
     "untitled": "vải không tên",
     "more": "Thêm hành động",
@@ -5390,7 +5885,7 @@
     "logout": "Đăng xuất",
     "setting": "Thiết lập",
     "files": "Ghi chú",
-    "outline": "Nét ngoài",
+    "outline": "Dàn ý",
     "showLeftSidebar": "Hiện khung lề trái",
     "hideLeftSidebar": "Ẩn khung lề trái",
     "showCenterPanel": "Hiện bộ sửa",
@@ -5483,7 +5978,7 @@
         "menuLabel": "Hiện và đặt lại",
         "dragHandle": "Kéo để sắp xếp lại: {section}",
         "reset": "Phục hồi mặc định",
-        "resetOnboarding": "Khởi động lại tàu",
+        "resetOnboarding": "Hướng dẫn khởi động lại",
         "sections": {
           "actions": "Hành động nhanh",
           "onboarding": "Bắt đầu rồi",
@@ -5511,73 +6006,68 @@
         }
       },
       "onboarding": {
-        "title": "Đang trên máy bay",
-        "subtitle": "Hãy xem qua ba nhiệm vụ này để học dòng chảy cốt lõi NoteGen.",
-        "start": "Bắt đầu",
-        "viewHint": "Hiện mẹo",
+        "title": "Bắt đầu",
+        "start": "Tìm nút thu âm",
         "continue": "Tiếp tục",
         "completed": "Hoàn tất",
-        "allDone": "Tất cả các nhiệm vụ được khởi động đều đã hoàn thành. NoteGen  Làm việc.",
-        "stepLabel": "Tác vụ ({current}/{total})",
-        "stepCompletedLabel": "Tác vụ hoàn thành ({current}/{total})",
+        "allDone": "Hướng dẫn hoàn tất. Anh để lại hồ sơ, ghi chú, và biên tập nó với đặc vụ.",
         "afterOrganizeDialog": {
-          "title": "Tác vụ đã hoàn thành (2/ 3)",
-          "description": "Anh muốn tiếp tục và sử dụng đặc vụ AI để biến lưu ý này thành phiên bản hai thứ tiếng?",
-          "confirm": "Tiếp tục",
-          "cancel": "Không phải bây giờ."
+          "title": "Ghi chú luyện tập đã lưu",
+          "description": "Tiếp theo, hãy dùng đặc vụ để ghi chú bằng tiếng Trung và tiếng Anh.",
+          "confirm": "Thử dịch song ngữ",
+          "cancel": "Tiếp tục sau này"
         },
         "agentPrompt": {
-          "label": "Nhắc mẫu",
-          "use": "Dùng nhắc nhở này",
-          "intro": "Xin hãy trực tiếp xem lại lá thư tôi vừa sắp xếp thành một phiên bản song ngữ tiếng Trung và Anh.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "intro": "Chuyển ghi chú thực hành “{path}” thành bản song ngữ Trung – Anh. Giữ nguyên văn bản gốc và thêm bản dịch tương ứng sau mỗi đoạn. Chỉ chỉnh sửa ghi chú này.",
+          "unavailable": "Mở lại tờ giấy thực tập từ danh sách kiểm tra.",
+          "retry": "Đặc vụ chưa hoàn thành biên tập. Anh có thể gửi mẫu thử lại."
         },
         "steps": {
           "createRecord": {
-            "title": "Tạo hồ sơ đầu tiên",
-            "desc": "Lưu lại hồ sơ mẫu và tìm hiểu xem nơi bắt sống nhanh."
+            "title": "Lưu hồ sơ chữ",
+            "desc": "Thử mẫu thử hoặc thay thế bằng văn bản riêng của bạn.",
+            "shortTitle": "Thu"
           },
           "organizeNote": {
-            "title": "Tổ chức nó thành một nốt nhạc.",
-            "desc": "Biến kỷ lục đó thành một nốt nhạc có cấu trúc."
+            "title": "Thay đổi ghi chép thành lời ghi chú",
+            "desc": "Sử dụng AI để tạo một ghi chú Markdown từ bản thu âm anh vừa lưu.",
+            "shortTitle": "Tổ chức"
           },
           "aiPolish": {
-            "title": "Dùng tác vụ dịch hai thứ tiếng",
-            "desc": "Sử dụng đặc vụ AI để chuyển nốt chú vừa được sắp xếp thành phiên bản 2 thứ tiếng."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "Bản ghi chép đầu tiên của anh đã được lưu lại.",
-            "desc": "Bây giờ bạn đã biết nơi bắt sống nhanh chóng."
-          },
-          "organize-note": {
-            "title": "Hồ sơ của anh bây giờ là một lời nhắn.",
-            "desc": "Kế tiếp, hãy thử dùng AI để sửa lại tờ giấy."
-          },
-          "ai-polish": {
-            "title": "Anh đã dùng đặc vụ để ghi chú.",
-            "desc": "Anh đã hoàn thành dòng chảy từ việc bắt được đến việc ghi chú tổ chức cho tới việc xử lý đặc vụ."
+            "title": "Làm lưu ý hai thứ tiếng",
+            "desc": "Gửi mẫu trong trò chuyện để đặc vụ có thể chỉnh sửa lời nhắn vừa tạo.",
+            "shortTitle": "Dịch"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "Đây là mục ghi nhanh.",
-            "desc": "Nhấn vào đây để mở bản thu. Chúng tôi sẽ nạp trước một bản thu mẫu để bạn có thể lưu nó ngay lập tức."
+            "title": "Mở tập tin",
+            "desc": "Ấn vào thanh tựa. Sửa mẫu, rồi lưu nó."
           },
           "organize-note": {
-            "title": "Cái nút này sắp xếp hồ sơ thành một ghi chú",
-            "desc": "Dùng nó để biến kỷ lục bị bắt của anh thành một ghi chú đầy đủ Markdown."
+            "title": "Tổ chức hồ sơ của bạn với AI",
+            "desc": "Nhấn vào để ghi chú trong thanh bên trái. Kỷ lục mà bạn vừa lưu sẽ được chọn cho bạn."
           },
           "ai-polish": {
-            "title": "Hãy dùng đặc vụ trên tờ giấy anh vừa tạo ra ở đây.",
-            "desc": "Chèn dấu nhắc mẫu vào chat rồi gửi nó. Đặc vụ sẽ tạo một phiên bản hai thứ tiếng dựa trên lưu ý hiện thời."
+            "title": "Gửi mẫu trong trò chuyện",
+            "desc": "Mẫu xuất hiện khi đầu vào chat không có bản nháp, đính kèm, hoặc tham khảo. Hãy xem lại và click Hãy gửi."
           }
-        }
+        },
+        "progress": "Hoàn tất {completed} của {total}",
+        "status": {
+          "current": "Tiếp theo",
+          "pending": "Đang đợi"
+        },
+        "configureModel": "Chọn mô hình tán gẫu",
+        "modelRequired": "Hãy chọn một mô hình chat để tiếp tục tổ chức hoặc dịch.",
+        "recreateRecord": "Thu lại",
+        "recreateNote": "Tổ chức lần nữa",
+        "artifactMissing": "Nội dung thực hành của bạn không sẵn sàng. Nhắc lại bước này để tiếp tục.",
+        "workspaceMismatch": "Nội dung thực hành của bạn là trong một không gian làm việc khác. Đổi lại để tiếp tục hoặc bắt đầu lại ở đây.",
+        "restartInWorkspace": "Bắt đầu từ đây.",
+        "openPracticeFailed": "Không thể mở bước này. Xin hãy thử lại lần nữa.",
+        "dismissHint": "Xóa gợi ý",
+        "sampleRecord": "Tuần này tôi muốn rút lại ý tưởng trước khi tôi cố gắng viết chúng lên.\n\nKhi có gì đó trong đầu, tôi sẽ tiết kiệm một câu và sắp xếp lại sau.\n\nVào thứ sáu, tôi sẽ dành 10 phút để đọc qua hồ sơ của tuần, tập hợp những ý tưởng liên quan, và biến một trong số chúng thành một ghi chú ngắn."
       }
     },
     "unsupportedFile": {
@@ -5705,11 +6195,23 @@
         "rag": "Chỉ mục RAG",
         "sync": "Đồng bộ tập tin",
         "wikiWorking": "Đang biên dịch nội dung nguồn",
-        "wikiIdle": "Không có bộ tính nén đang chạy",
         "ragWorking": "Cập nhật chỉ mục",
         "ragIndexed": "Chỉ mục sẵn sàng",
         "ragIdle": "Chưa có chỉ mục",
-        "ragIndexedCount": "Chỉ mục tài liệu {count}"
+        "ragIndexedCount": "Chỉ mục tài liệu {count}",
+        "wikiUpdating": "Được tổ chức, cập nhật",
+        "wikiUnorganized": "Vẫn chưa được tổ chức",
+        "wikiLoading": "Đang đọc trạng thái Wiki",
+        "wikiUnknown": "Tình trạng Wiki không sẵn sàng",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {Đã sắp xếp: {count}} other {Đã sắp xếp}}",
+          "stale": "{kind, select, folder {Chờ cập nhật: {count}} other {Chờ cập nhật}}",
+          "pending": "{kind, select, folder {Chờ sắp xếp: {count}} other {Chờ sắp xếp}}",
+          "failed": "{kind, select, folder {Sắp xếp thất bại: {count}} other {Sắp xếp thất bại}}",
+          "updateFailed": "{kind, select, folder {Cập nhật thất bại: {count}} other {Cập nhật thất bại}}",
+          "unavailable": "{kind, select, folder {Nguồn không khả dụng: {count}} other {Nguồn không khả dụng}}",
+          "archived": "{kind, select, folder {Đã lưu trữ: {count}} other {Đã lưu trữ}}"
+        }
       },
       "syncStatus": {
         "loading": "Đồng bộ hoá",
@@ -5816,7 +6318,11 @@
         "autoCalcEnabled": "Tự động tính véc- tơ",
         "autoCalcDisabled": "Tắt tính toán véc- tơ tự động",
         "settingFailed": "Thiết lập thất bại",
-        "confirmDeleteVectors": "Bạn có chắc muốn xoá véc- tơ cho {count}  Hồ sơ?"
+        "confirmDeleteVectors": "Bạn có chắc muốn xoá véc- tơ cho {count}  Hồ sơ?",
+        "copyPath": "Sao chép đường dẫn",
+        "copyRelativePath": "Chép đường dẫn tương đối",
+        "pathCopied": "Đường dẫn được sao chép",
+        "copyPathFailed": "Lỗi sao chép đường dẫn"
       },
       "folderView": {
         "vectorDbNotEnabled": "Không bật cơ sở dữ liệu véc- tơ",
@@ -6148,6 +6654,35 @@
       "builtinDesc": "Nhận diện tự do, thời gian thực",
       "model": "Nhận dạng kiểu AI",
       "modelDesc": "Cần thiết mô hình STT, chính xác hơn"
+    },
+    "voiceInput": "Nhập giọng nói",
+    "partialTranscriptSaved": "Không còn viết nữa. Xem lại bản ghi phần trong bản nháp trước khi gửi.",
+    "voiceGesture": "Gõ vào đĩa hoặc giữ lại để nói chuyện",
+    "openingMic": "Đang khởi động microphone...",
+    "releaseTranscribe": "Phát hành để sao chép, trượt đến thôi",
+    "releaseCancel": "Buông ra để hủy bỏ, thì trượt lại để ghi",
+    "transcribeAndSend": "Đánh máy và gửi",
+    "pauseRecording": "Tạm dừng thu",
+    "resumeRecording": "Tiếp tục thu",
+    "finishRecording": "Dừng lại và chép lại",
+    "readSelection": "Đọc vùng chọn lớn",
+    "readDocument": "Đọc lớn tiếng phần chọn hay toàn bộ tài liệu",
+    "nothingToRead": "Không có đoạn để đọc lớn tiếng",
+    "transcriptionLimit": "Đã đạt đến mức tối đa NoteGen STT. Hãy thử lại sau hoặc sử dụng mô hình riêng của bạn.",
+    "transcriptionTooLarge": "NoteGen STT hỗ trợ tập tin âm thanh lên đến 25 MB.",
+    "playback": {
+      "label": "Đang thu lại phát lại",
+      "play": "Chơi ghi âm",
+      "pause": "Tạm dừng thu",
+      "progress": "Vị trí phát lại",
+      "elapsed": "{time} Mở rộng",
+      "skipBackward": "lùi {seconds} giây",
+      "skipForward": "Tiến tới {seconds} giây",
+      "options": "Tùy chọn phát lại, {rate}",
+      "currentSpeed": "Tốc độ phát lại, {rate} ×",
+      "loading": "Đang nạp đoạn ghi âm...",
+      "unavailable": "Không thể phát đoạn ghi âm",
+      "retry": "Tải lại thu"
     }
   },
   "quickRecord": {
@@ -6480,7 +7015,7 @@
       "imageUpload": {
         "success": "Tải lên thành công",
         "saveSuccess": "Lưu thành công",
-        "savePath": "Lưu vào: {path}",
+        "savePath": "Đường dẫn lưu: __PATH__",
         "failed": "Lỗi chèn ảnh"
       },
       "fileInsert": {
@@ -6491,6 +7026,26 @@
         "placeholder": "Nhập chỉ thị AI",
         "submit": "Chạy"
       }
+    },
+    "diskReload": {
+      "action": "Nạp lại từ đĩa",
+      "changed": "Tập tin này đã thay đổi trên đĩa. Các bản chỉnh sửa của bạn phải được lưu trước khi tải lại.",
+      "changedAgain": "Tập tin đã thay đổi lần nữa. Xin hãy xác nhận phiên bản mới.",
+      "copy": "Bản chỉnh sửa của anh được lưu vào năm {fileName}.",
+      "empty": "Tệp trên đĩa trống. Tải lại sẽ xóa văn bản đang hiển thị.",
+      "keep": "Giữ các sửa đổi hiện thời",
+      "reload": "Nạp lại",
+      "unchanged": "Tập tin trên đĩa chưa thay đổi.",
+      "reloaded": "Đã nạp lại từ đĩa.",
+      "busy": "Việc chỉnh sửa hay lưu vẫn đang được tiến hành. Tin nhắn của bạn không thay đổi. Thử lại lần nữa đi.",
+      "collaborating": "Đồng bộ hóa tài liệu này trong lúc hợp tác trực tiếp. Không thể tải lại từ đĩa.",
+      "copyUnavailable": "Không thể xác minh bản sao chép đã lưu. Tải lại đã hủy bỏ.",
+      "failed": "Không thể đọc tập tin. Tin nhắn của bạn không thay đổi. Kiểm tra xem tập tin tồn tại và chứa UTF-8 Tin nhắn."
+    },
+    "externalSave": {
+      "title": "Ghi chú này đã thay đổi trên đĩa",
+      "description": "Bản chỉnh sửa của anh đã được lưu riêng vào năm {fileName}.",
+      "failed": "Không thể lưu ghi chú này. Bản chỉnh sửa của anh vẫn còn mở. Kiểm tra xem quyền ghi và thử lại."
     }
   },
   "editorWindow": {
@@ -6647,8 +7202,8 @@
       "sessionExpiredHint": "Đồng bộ tự động bị dừng. Ký hiệu vào lần nữa để tiếp tục đồng bộ hoá các thay đổi đã lưu trên thiết bị này.",
       "confirmationRequired": "Thiết lập đồng bộ cần xác nhận",
       "confirmationHint": "Xác nhận máy phục vụ và kết nối vùng làm việc trước khi bắt đầu đồng bộ.",
-      "offline": "Đang đợi máy phục vụ",
-      "offlineHint": "Máy phục vụ là tạm thời không gửi được. Các thay đổi đã lưu trên thiết bị này sẽ tiếp tục đồng bộ khi kết nối trở lại.",
+      "offline": "Thiết bị tắt",
+      "offlineHint": "Thiết bị này bị ngắt kết nối. Các thay đổi đã lưu sẽ đồng bộ khi nó kết nối lại.",
       "statusUnavailable": "Name",
       "statusUnavailableHint": "Chúng tôi không thể xác nhận rằng mọi thay đổi đã đồng bộ. Hãy thử lại hoặc kiểm tra kết nối trong thiết lập đồng bộ.",
       "attentionRequired": "Một số mục đồng bộ cần chú ý",
@@ -6667,8 +7222,15 @@
       "signInAgain": "Mời vào lại",
       "viewStatus": "Xem trạng thái đồng bộ",
       "syncNow": "Đồng bộ rồi.",
-      "preparing": "Đang chuẩn bị đồng bộ"
-    }
+      "preparing": "Đang chuẩn bị đồng bộ",
+      "serverInstanceChanged": "Máy chủ đã thay đổi",
+      "serverInstanceChangedHint": "Thiết lập đồng bộ mở, xác nhận máy phục vụ đã được đặt lại hay thay thế, rồi tái kết nối lại.",
+      "protocolMismatch": "Giao thức đồng bộ tương ứng",
+      "protocolMismatchHint": "Cập nhật NoteGen hoặc máy phục vụ của bạn vào phiên bản tương thích, rồi kiểm tra lại lần nữa.",
+      "realtimeFallback": "Địa chỉ kết nối thời gian thực không hợp lệ. Đồng bộ tiếp tục thông qua kiểm tra tuần hoàn."
+    },
+    "enableSync": "Thiết lập đồng bộ",
+    "details": "Thông tin đồng bộ"
   },
   "quickRecordWindow": {
     "loadError": "Không thể tải thiết lập thu. Xin hãy thử lại.",
@@ -6676,25 +7238,35 @@
     "retry": "Thử lại"
   },
   "editorImage": {
-    "changedOnDisk": "Ảnh đã được cập nhật bằng cách đồng bộ hoá hay thao tác khác. Hãy mở nó ra trước khi sửa đổi và lưu lại."
+    "changedOnDisk": "Ảnh đã được cập nhật bằng cách đồng bộ hoá hay thao tác khác. Hãy mở nó ra trước khi sửa đổi và lưu lại.",
+    "crop": "Cắt ảnh",
+    "applyCrop": "Áp dụng cắt ảnh",
+    "moreTools": "Thêm công cụ ảnh",
+    "rotate": "Xoay",
+    "flipHorizontal": "Lật ngang",
+    "flipVertical": "Lật dọc",
+    "reset": "Đặt lại",
+    "preview": "Xem thử ảnh",
+    "loadError": "Không thể nạp ảnh",
+    "saveError": "Không thể lưu ảnh"
   },
   "wiki": {
     "title": "Nền tảng kiến thức",
-    "description": "Quản lý tài liệu vào Markdown  Tập tin có LLM Wiki Bật RAG  Khi bộ sưu tập của bạn lớn lên, hãy tìm kiếm riêng.",
+    "description": "Tổ chức ghi chú vào tài liệu Markdown với LLM Wiki. Bật tìm kiếm ngữ pháp RAG riêng lẻ khi bộ sưu tập tăng trưởng.",
     "open": "Mở thư mục Wiki",
     "enabled": "Bật LLM Wiki",
     "model": "Mô hình tổ chức",
     "modelDescription": "Dùng mô hình chính theo mặc định, hoặc chọn một mô hình tận tụy.",
     "inheritModel": "Dùng mô hình chính",
     "scopeTitle": "Phạm vi nguồn",
-    "scopeDescription": "Chọn tài liệu cho AI để tổ chức. Một khi đã bắt đầu, nội dung mới và chỉnh sửa tự động cập nhật Wiki.",
+    "scopeDescription": "Chọn ghi chú hay thư mục cần tổ chức. Một khi bắt đầu, các ghi chú mới và chỉnh sửa sẽ tự động cập nhật Wiki.",
     "scopeKind": "Kiểu nguồn",
     "scopeItem": "Chọn tài liệu",
     "scopeSearch": "Lọc",
     "addScope": "Thêm vào phạm vi",
     "removeScope": "Bỏ ra phạm vi",
     "scopeEmpty": "Chưa chọn gì",
-    "scopeEmptyDescription": "Thêm thư mục, ghi chú, thẻ ghi âm, hoặc bức tranh, sau đó bắt đầu tổ chức.",
+    "scopeEmptyDescription": "Thêm ghi chú hay thư mục, rồi bắt đầu tổ chức.",
     "start": "Bắt đầu tổ chức",
     "refreshEstimate": "Ước tính cập nhật",
     "estimate": "{count}  Nguồn, xấp xỉ {tokens}  Ký hiệu nhập",
@@ -6758,7 +7330,7 @@
       "WIKI_INVALID_RESPONSE": "Mô hình trả về một định dạng không hợp lệ. Hãy thử lại hoặc chọn một mô hình khác.",
       "WIKI_MODEL_NOT_CONFIGURED": "Cấu hình mô hình chính hay tổ chức trước.",
       "WIKI_OUTPUT_TRUNCATED": "Kết quả ra kiểu mẫu bị cắt. Hãy thử lại hoặc điều chỉnh giới hạn xuất của nó.",
-      "WIKI_EMPTY_SOURCE": "Nguồn tin không có văn bản cần tổ chức.",
+      "WIKI_EMPTY_SOURCE": "Đã bỏ qua nguồn này vì nó không chứa đoạn văn nào.",
       "WIKI_SOURCE_CHANGED": "Nguồn gốc đã thay đổi và chờ đợi sự tái tổ chức.",
       "WIKI_SUMMARY_TOO_LARGE": "Tóm tắt nguồn quá lớn. Điều chỉnh mô hình và thử lại.",
       "WIKI_TOPIC_TOO_LARGE": "Chủ đề vượt quá khả năng mô hình. Điều chỉnh mô hình và thử lại.",
@@ -6767,28 +7339,34 @@
       "WIKI_FILE_EDITED": "Tập tin Wiki này đã được soạn thảo bằng tay. Tổ chức tự động đã giữ các thay đổi của bạn. Để tạo lại nó, nhấn phải vào tập tin Wiki và chọn tổ chức lại. Tập tin đã có sẽ được sao lưu trước.",
       "WIKI_FILE_DELETED": "Tập tin Wiki này đã bị xoá, vì vậy tổ chức đã dừng lại. Hãy chọn lại nguồn của nó hoặc dùng tổ chức lại để tạo ra nó.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "Không có bộ nhận diện thiết bị. Hãy mở lại ứng dụng và thử lại.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "Tập tin gốc đã được giữ. Hãy tổ chức lại trong trình đơn tập tin để sao lưu nội dung hiện thời và tạo lại nó."
+      "WIKI_INVALID_MARKDOWN_METADATA": "Tập tin gốc đã được giữ. Hãy tổ chức lại trong trình đơn tập tin để sao lưu nội dung hiện thời và tạo lại nó.",
+      "WIKI_UNSUPPORTED_SCOPE": "Chọn ghi chú hay thư mục dạng Wiki Nguồn tin.",
+      "WIKI_SYNC_INCOMPLETE": "Đợi Wiki đồng bộ để hoàn tất trước khi tổ chức nguồn tin.",
+      "WIKI_SYNC_FILE_CONFLICT": "Các bản sao địa phương và từ xa khác nhau. Giải quyết các ghi chú được liệt kê trong tập tin đồng bộ, rồi thử lại.",
+      "WIKI_SYNC_TRANSFER_FAILED": "Không thể đồng bộ hoá một số tập tin Wiki.",
+      "WIKI_SYNC_ACCESS_REVOKED": "Tài khoản của anh không còn truy cập vào không gian làm việc này nữa.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "Các giao thức đồng bộ không tương thích. Kiểm tra phiên bản NoteGen và dịch vụ đồng bộ."
     },
-    "syncFailed": "Không thể lưu tập tin Wiki",
-    "retrySync": "Thử lại lưu",
+    "syncFailed": "Lỗi đồng bộ Wiki",
+    "retrySync": "Thử lại đồng bộ",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "Cách tiếp cận mặc định",
     "optionalMode": "Tăng cường tùy chọn",
     "sharedMode": "Thiết lập chia sẻ",
-    "wikiDescription": "Dùng mô hình chat để sắp xếp tài liệu vào Markdown  Các bản tóm tắt và ghi chú chủ đề, cập nhật khi có sự thay đổi vật chất. Không cần thiết mô hình nhúng.",
+    "wikiDescription": "Dùng mô hình chat của bạn để sắp xếp ghi chú thành Markdown tóm tắt và ghi chú chủ đề cập nhật với bản gốc. Không cần thiết phải có mô hình nhúng.",
     "folderManagementHint": "Mở thư mục trong cây tập tin để quản lý sự tổ chức Wiki trong chi tiết.",
     "wikiAdvanced": "Công việc và thiết lập nâng cao của Wiki",
     "outputLanguage": "Ngôn ngữ Wiki",
     "outputLanguageDescription": "Mặc định là ngôn ngữ giao diện khi tổ chức khởi động lần đầu tiên. Thay đổi nó tổ chức lại tài liệu đã chọn.",
     "failedTasks": "{count}  việc bị lỗi. Mở rộng thiết lập nâng cao để xem tại sao.",
     "chatSettingsTitle": "Tài liệu và trò chuyện",
-    "chatSettingsDescription": "Loại nguồn và loại bỏ ảnh hưởng đến cả tổ chức Wiki lẫn RAG. Việc tự động sử dụng tài liệu trong việc trò chuyện được kiểm soát riêng.",
+    "chatSettingsDescription": "Tổ chức Wiki sử dụng các ghi chú và tôn trọng có thể loại trừ các con đường. RAG có thể thu thập các ghi chú, hồ sơ và tranh vẽ. Việc tự động dùng tài liệu trong việc trò chuyện được điều khiển riêng.",
     "chatAdvanced": "Name",
     "topicTask": "Tổ chức mục lục",
     "sourceTask": "Tổ chức nguồn",
     "folder": {
       "title": "Không gian kiến thức Wiki",
-      "description": "Tổ chức AI tổ chức các tài liệu được chọn thành liên kết Markdown  ghi chú. Quản lý phạm vi nguồn trong các thư mục gốc.",
+      "description": "Duyệt tóm tắt và chủ đề, chọn nguồn và sau đó tính toán.",
       "outputLabel": "Name",
       "overviewTitle": "Tổng quan về không gian Wiki",
       "overviewDescription": "Các thông tin này bao gồm toàn bộ Wiki. Nguồn tóm tắt các điểm chính, trong khi ghi chú chủ đề mang lại kiến thức từ nhiều nguồn khác nhau. Cả hai đều bình thường Markdown tập tin.",
@@ -6808,8 +7386,109 @@
       "pendingTasks": "Đang đợi và xử lý",
       "failedTasks": "Tác vụ bị thất bại",
       "scopeTitle": "Quản lý nguồn trong thư mục của họ",
-      "scopeDescription": "Bao gồm hoặc loại bỏ tài liệu gốc từ Wiki trong chi tiết thư mục của nó. Cửa hàng thư mục này tổ chức kết quả và không bao giờ được dùng lại nguồn."
-    }
+      "scopeDescription": "Bao gồm hoặc loại bỏ tài liệu gốc từ Wiki trong chi tiết thư mục của nó. Cửa hàng thư mục này tổ chức kết quả và không bao giờ được dùng lại nguồn.",
+      "maintenanceSettings": "Thiết lập bảo trì",
+      "graph": {
+        "title": "Đồ thị tri thức",
+        "topics": "Chủ đề",
+        "sources": "Nguồn",
+        "topic": "Chủ đề",
+        "source": "Nguồn",
+        "relatedSources": "Nguồn ba chiều ({count})",
+        "relatedTopics": "Chủ đề liên quan ({count})",
+        "summaryHeading": "Tóm tắt",
+        "summaryLoading": "Đang tải tóm tắt...",
+        "noSummary": "Không có bản tóm tắt.",
+        "summaryError": "Không thể tải bản tóm tắt.",
+        "expandSummary": "Hiện tóm tắt đầy đủ",
+        "collapseSummary": "Tóm tắt Co lại",
+        "noRelatedSources": "Chủ đề này không có nguồn gốc nào được viện dẫn.",
+        "noRelatedTopics": "Chưa có đề tài nào nêu ra nguồn này.",
+        "previousNode": "Trở lại nút trước",
+        "chooseTopic": "Chọn một chủ đề",
+        "selectedTopic": "Chủ đề đã chọn: {title}",
+        "allTopics": "Mọi chủ đề",
+        "searchTopics": "Tìm kiếm chủ đề theo tiêu đề hay đường dẫn",
+        "showMore": "Hiện thêm",
+        "noTopicsFound": "Không tìm thấy chủ đề",
+        "links": "Liên kết: {count, number}",
+        "openTopic": "Đọc chủ đề",
+        "openSummary": "Đọc tổng kết",
+        "fit": "Hiện đồ thị đầy đủ",
+        "fitView": "Vừa khít khung xem",
+        "zoomIn": "Phóng to",
+        "zoomOut": "Thu nhỏ",
+        "close": "Đóng chi tiết nút",
+        "empty": "Tổ chức các nguồn tin của bạn để xem chúng liên kết thế nào với các chủ đề.",
+        "loading": "Đang tải đồ thị kiến thức...",
+        "loadError": "Không thể tải đồ thị",
+        "retry": "Thử lại"
+      },
+      "sync": {
+        "label": "Trạng thái đồng bộ",
+        "local": "Chỉ cục bộ",
+        "localDescription": "Chiếc Wiki này được lưu trữ trong không gian làm việc địa phương.",
+        "unknown": "Vẫn chưa có trạng thái đồng bộ",
+        "idle": "Đồng bộ hoá thiết bị lưu trữ",
+        "manual": "Đồng bộ thủ công",
+        "waiting": "Đang đợi để đồng bộ hoá",
+        "syncing": "Đang đồng bộ",
+        "failed": "Lỗi đồng bộ",
+        "synced": "Đã đồng bộ",
+        "lastCheck": "Lần cuối kiểm tra {time}."
+      },
+      "player": {
+        "disabled": "Bảo trì tự động bị tắt",
+        "ready": "Sẵn sàng để bắt đầu",
+        "paused": "Bảo trì bị dừng",
+        "idle": "Đang chờ thay đổi nguồn",
+        "completed": "Tổ chức xong",
+        "needsAttention": "Tác vụ cần chú ý: {count, number}",
+        "retryResumesQueue": "Việc thử lại hoặc tái thiết công việc sẽ tự động bảo trì.",
+        "queued": "Đang chờ tổ chức",
+        "configure": "Cấu hình khả năng bảo trì",
+        "queue": "Hàng đợi",
+        "issues": "Sự cố",
+        "clear": "Không có vấn đề gì cần giải quyết"
+      },
+      "openIndex": "Mở chỉ mục",
+      "selectSources": "Chọn nguồn",
+      "noMatchingSources": "Không có nguồn khớp",
+      "emptySelection": "Chưa có nguồn thích hợp trong lựa chọn này.",
+      "files": "Nội dung thư mục",
+      "backups": "Sao lưu",
+      "upFolder": "Thư mục cha",
+      "emptyFolder": "Thư mục này rỗng",
+      "emptyResults": "Chưa có mục cần hiển thị",
+      "progress": "Nguồn đã sắp xếp: {ready, number} · Đang chờ: {pending, number} · Thất bại: {failed, number}",
+      "workingOn": "Làm việc trên {title}",
+      "issues": "Cần sự chú ý",
+      "showMore": "Hiện thêm"
+    },
+    "retryAll": "Thử lại tất cả",
+    "originalEvidence": "Nguồn gốc",
+    "compiledAt": "Wiki Cập nhật {date}",
+    "sourceUpdatedAt": "Nguồn tin cập nhật {date}",
+    "syncProgress": "Đã kiểm tra {checked} tập tin {total}",
+    "syncInProgress": "Đồng bộ hóa Wiki...",
+    "syncWaiting": "Chờ đồng bộ Wiki",
+    "syncMissingPages": "Có khoảng Wiki tập tin bị mất hoặc không đọc được. Hãy thử lại khi có sẵn các tập tin.",
+    "syncManual": "Máy bay Wiki tự động đã tắt.",
+    "syncNow": "Đồng bộ Wiki",
+    "includeAndOrganize": "Bao gồm và tổ chức",
+    "showingLastResult": "Phiên bản được biên dịch cuối cùng vẫn còn tồn tại.",
+    "backupAndRebuild": "Hỗ trợ và tổ chức lại",
+    "folderManagementMobileHint": "Khi viết, hãy mở một thư mục nguồn và gõ LLM Wiki cạnh khu vực tìm kiếm để bao gồm và bắt đầu tổ chức.",
+    "relatedEmpty": "Chưa có tập tin Wiki nào liên quan đến nguồn này.",
+    "relatedPending": "Nguồn này nằm trong hàng đợi. Nó Wiki tập tin sẽ xuất hiện khi sẵn sàng.",
+    "relatedFailed": "Nguồn này không thể được tổ chức. Mở thiết lập cơ sở hiểu biết để xem lý do và thử lại.",
+    "citation": {
+      "title": "Nồng độ [ {number}]",
+      "excerpts": "Ghi chú từ nguồn này về chủ đề này",
+      "unavailable": "Không có đoạn phụ nào sẵn sàng.",
+      "openSummary": "Tóm tắt mã nguồn mở"
+    },
+    "waitingForSource": "Chờ “{source}” hoàn thành tổ chức."
   },
   "common": {
     "noteGenFree": "Tự do",
@@ -6868,5 +7547,129 @@
     "warning": "Cảnh báo",
     "info": "Thông tin",
     "configureSync": "Cấu hình đồng bộ hoá"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "Mô hình cho nhiệm vụ này không sẵn sàng. Sửa nhiệm vụ để chọn một mô hình khác.",
+    "webUnavailable": "Tìm kiếm trên mạng không cho mô hình này. Kiểm tra thiết lập mô hình.",
+    "invalidOutput": "Thư mục hay mẫu không sẵn sàng. Kiểm tra thiết lập xuất của tác vụ.",
+    "noSearch": "Việc tìm kiếm trên mạng không thành công. Không có ghi chú nào được tạo ra.",
+    "noteFailed": "Không thể giữ lại lời nhắn. Báo cáo vẫn còn trong cuộc nói chuyện.",
+    "autoPaused": "Công việc dừng lại sau ba lần thất bại liên tiếp.",
+    "scheduled": "Chạy tự động",
+    "preview": "Chạy thử",
+    "manual": "Chạy thủ công",
+    "previewDone": "Xem thử hoàn tất. Không có ghi chú nào được lưu tự động.",
+    "goalReached": "Dừng điều kiện lại",
+    "completed": "Đã hoàn tất",
+    "empty": "Không có cập nhật",
+    "running": "Đang chạy",
+    "stopped": "Đã dừng",
+    "interrupted": "Lần chạy cuối bị gián đoạn. Chọn chạy ngay từ trình đơn tác vụ để thử lại.",
+    "failed": "Chạy thất bại",
+    "range": "{first} – {last}",
+    "emptyRuns": "Lượt chạy không có cập nhật: {count, number}",
+    "openChat": "Xem cuộc trò chuyện",
+    "openNote": "Mở ghi chú",
+    "useHistory": "Kiểm tra lịch sử trò chuyện sau để tìm kết quả công việc.",
+    "saved": "Được cứu đến {path}",
+    "saveAs": "Lưu ô xem thử vào năm {path}"
+  },
+  "scheduleSettings": {
+    "title": "Mặc định cho tác vụ",
+    "description": "Ứng dụng cho các tác vụ mới trên thiết bị này. Công việc tồn tại giữ cho thiết lập của họ.",
+    "saveFailed": "Không thể lưu các mặc định về tác vụ. Thử lại đi.",
+    "summary": "30 ngày qua · Lượt chạy: {runs, number} · Thành công: {successful, number} · Ghi chú đã tạo: {notes, number}",
+    "tokens": "Token đã báo cáo: {count, number}",
+    "statsFailed": "Chạy số liệu trong 30 ngày qua không có."
+  },
+  "initialSetup": {
+    "back": "Quay lại",
+    "steps": {
+      "workspace": "Không gian làm việc",
+      "model": "Mô hình AI",
+      "knowledge": "Cơ sở kiến thức",
+      "sync": "Phương pháp đồng bộ"
+    },
+    "welcome": {
+      "title": "Bắt trước, sắp xếp sau.",
+      "description": "Bỏ qua một ý tưởng, sau đó sử dụng AI để biến nó thành một lưu ý.",
+      "capture": "Khởi động một kỷ lục",
+      "practice": "Thử hướng dẫn",
+      "continuePractice": "Tiếp tục hướng dẫn",
+      "viewPractice": "Xem tiến trình",
+      "enterApp": "Mở ứng dụng",
+      "enter": "Không gian làm việc mở",
+      "close": "Màu:",
+      "preferences": "Thiết lập tùy chọn",
+      "defaultFolder": "Thư mục mặc định",
+      "noModel": "Chưa chọn mô hình"
+    },
+    "workspace": {
+      "title": "Ghi chú của anh nên để ở đâu?",
+      "description": "NoteGen lưu Markdown Hồ sơ ở đây. Dùng địa điểm mặc định hoặc mở thư mục đã giữ ghi chú.",
+      "default": "Dùng vùng làm việc mặc định",
+      "defaultDescription": "Bắt đầu viết vào thư mục NoteGen cho bạn.",
+      "custom": "Mở thư mục cục bộ",
+      "customDescription": "Dùng thư mục và ghi chú bạn đã có.",
+      "location": "Nơi lưu giữ ghi chú của bạn",
+      "notSelected": "Chưa chọn thư mục",
+      "browse": "Chọn thư mục",
+      "chooseFolder": "Chọn thư mục vùng làm việc",
+      "unsupportedDirectory": "Thư mục này không thể được dùng trực tiếp. Chọn một thư mục cục bộ có thể truy cập hoặc dùng vùng làm việc mặc định.",
+      "invalidDirectory": "Chọn một thư mục hợp lệ. Không hỗ trợ thư mục liên kết tượng trưng.",
+      "failed": "Không thể sử dụng vùng làm việc này. Thử lại hoặc chọn vùng làm việc mặc định.",
+      "changeFolder": "Thay đổi",
+      "apply": "Dùng vùng làm việc này"
+    },
+    "model": {
+      "title": "Chọn mô hình tán gẫu",
+      "description": "Sử dụng mô hình này cho các cuộc trò chuyện và để biến các ghi chép của bạn thành ghi chú.",
+      "chatHint": "Chọn một mô hình AI để bắt đầu nói chuyện.",
+      "chatAction": "Chọn một mô hình",
+      "save": "Dùng mô hình này",
+      "choose": "Chọn cách cấu hình một mô hình",
+      "free": "Mô hình Xây dựng trong NoteGen",
+      "freeDescription": "Không cần chìa khóa API. Khi mức trợ cấp hàng ngày cạn kiệt, NoteGen công tắc chuyển sang mô hình dự phòng.",
+      "custom": "Kết nối mô hình riêng của bạn",
+      "customDescription": "Chọn nhà cung cấp hoặc kết nối mô hình cục bộ.",
+      "settingsSavedFocusedHint": "Thiết lập nhà cung cấp tự động lưu. Chọn một mô hình chat, rồi chọn Dùng mô hình này.",
+      "saveFailed": "Không thể lưu cấu hình mô hình. Xin hãy thử lại lần nữa."
+    },
+    "knowledge": {
+      "title": "Chọn các tính năng cơ bản của tri thức",
+      "description": "Bạn có thể thay đổi những tùy chọn này bất cứ lúc nào trong hướng dẫn bắt đầu.",
+      "ragDescription": "Dùng mô hình nhúng để chỉ mục các nguồn của bạn và tìm tài liệu liên quan với nhau theo ý nghĩa.",
+      "save": "Lưu thiết lập",
+      "loadFailed": "Không thể tải thiết lập cơ sở dữ liệu.",
+      "saveFailed": "Không thể lưu thiết lập cơ sở dữ liệu. Xin hãy thử lại lần nữa.",
+      "retry": "Thử lại",
+      "disabled": "Đã tắt"
+    },
+    "sync": {
+      "title": "Anh có muốn đồng bộ không?",
+      "description": "Giữ ghi chú của bạn trên thiết bị này hoặc kết nối dịch vụ để tiếp tục ghi vào một trình khác.",
+      "remoteTitle": "Đồng bộ hoá các thiết bị",
+      "remoteDescription": "Hãy sử dụng những đám mây lưu trữ hoặc kết nối dịch vụ của riêng bạn.",
+      "done": "Xong",
+      "settingsSavedHint": "Cài đặt sự kết nối, rồi xác nhận để bật đồng bộ.",
+      "loadFailed": "Không thể tải thiết lập đồng bộ. Xin hãy mở lại bước này.",
+      "connectionFailed": "Không thể kết nối. Kiểm tra địa chỉ, giấy ủy nhiệm và mạng lưới.",
+      "activationFailed": "Đồng bộ vẫn chưa được bật. Mở tác vụ đồng bộ để xem lại nó.",
+      "selfHostedSetupLaterHint": "Tiến trình đồng bộ đã được lưu. Bạn có thể vào số NoteGen ngay bây giờ và tiếp tục từ đồng bộ thiết lập sau đó.",
+      "cloudWorkspaceRequired": "Di chuyển hoặc chuyển không gian làm việc hiện thời vào thư mục đám mây đã chọn trước khi bật đồng bộ hoá.",
+      "taskHint": "Một tác vụ đồng bộ đang chạy hoặc đang đợi kết nhập của bạn. Bạn có thể rời khỏi tổ chức và trở lại với tiến trình của nó sau này.",
+      "categories": {
+        "local": {
+          "title": "Ghi chú trên thiết bị này",
+          "description": "Lưu ghi chú vào không gian làm việc hiện tại."
+        }
+      },
+      "useLocal": "Chỉ chuyển sang cục bộ"
+    },
+    "reopen": {
+      "title": "Bắt đầu",
+      "description": "Thực hành nắm bắt và sắp xếp ghi chú, hoặc điều chỉnh không gian làm việc, mô hình chat, nền tảng kiến thức và thiết lập đồng bộ.",
+      "action": "Mở hướng dẫn"
+    }
   }
 }

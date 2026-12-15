@@ -7,7 +7,18 @@
     "jump": "Pergi untuk mengubah {index}",
     "inserted": "Ditambahkan",
     "removed": "Dihapus",
-    "replaced": "Diganti"
+    "replaced": "Diganti",
+    "attributes": "Perubahan atribut",
+    "before": "Sebelum",
+    "after": "Sesudah",
+    "imageLoading": "Memuat gambar beriman",
+    "imageError": "Gambar tidak tersedia. Tinjau jalan sumbernya.",
+    "linkUrl": "Taut alamat",
+    "imageSource": "Sumber gambar",
+    "imageDescription": "Deskripsi gambar",
+    "title": "Judul",
+    "reviewing": "Agen Review berubah. Dokumen sementara ini hanya dibaca saja.",
+    "returnToEditing": "Batalkan dan kembali ke penyuntingan"
   },
   "screenshotPin": {
     "title": "Cuplikan layar yang dipinned",
@@ -111,11 +122,11 @@
     "moreRecord": "Catatan Lebih",
     "open": "Buka",
     "showMain": "Tampilkan Jendela Utama",
-    "newNote": "Catatan Baru",
+    "newNote": "Catatan baru",
     "newFolder": "Folder Baru",
     "settings": "Pengaturan",
     "window": "Jendela",
-    "pinToggle": "Pin / Lepas pin",
+    "pinToggle": "Sematkan / Lepas sematan",
     "hideWindow": "Sembunyi untuk Melacak",
     "quit": "Keluar dari NoteGen"
   },
@@ -1782,10 +1793,10 @@
       "tts": {
         "title": "Teks - to- Pidato (TTS)",
         "desc": "Konfigurasikan fungsionalitas baca dengan keras untuk menyediakan pemutaran suara untuk isi obrolan.",
-        "modeDesc": "Lebih suka browser dan sistem suara secara default, dan menggunakan model hanya ketika dibutuhkan untuk pengalaman yang lebih baik.",
+        "modeDesc": "Mode otomatis menggunakan model yang dipilih pertama dan kembali ke suara sistem.",
         "model": {
           "title": "Model TTS",
-          "desc": "Opsional. Atur sebuah model untuk meningkatkan mode auto atau ke mode power-only."
+          "desc": "Model terkonfigurasi Anda sendiri mengambil prioritas secara baku. Jika tidak, NoteGen TTS mengirimkan teks ke awan untuk sintesis bicara."
         },
         "speed": {
           "title": "Laju Pidato",
@@ -1798,24 +1809,32 @@
         "modeDesc": "Lebih suka pengenalan peramban asli secara baku, dan kembali ke model ketika dukungan lokal tidak tersedia.",
         "model": {
           "title": "Model STT",
-          "desc": "Opsional. Atur sebuah model untuk fallback otomatis atau untuk mode model- saja."
+          "desc": "Model terkonfigurasi Anda mengambil prioritas. Jika tidak, NoteGen STT upload rekaman ke awan untuk transkripsi."
+        },
+        "dictation": {
+          "title": "Didiktasi percakapan",
+          "desc": "Auto stream dengan model realtime diakui dan mengirim rekaman lain setelah Anda berhenti. Jeda deteksi upload satu klip per frase, masing-masing dihitung sebagai permintaan. Membatalkan tidak dapat menarik kembali audio yang telah dikirim dalam mode hidup baik.",
+          "auto": "Otomatis",
+          "realtime": "OpenAI Realtime",
+          "segmented": "Pecah pada jeda",
+          "file": "Setelah merekam"
         }
       }
     },
     "readAloud": {
       "title": "Baca Aloud",
-      "desc": "Konfigurasikan perilaku dengan keras. Suara sistem lebih disukai secara baku, dengan bahasa model sebagai peningkatan.",
+      "desc": "Pilih suatu model suara dan mode putar.",
       "options": {
         "mode": {
           "title": "Modus",
-          "desc": "Mode otomatis lebih suka suara sistem dan hanya mencoba suatu model ketika pidato lokal tidak tersedia.",
+          "desc": "Mode otomatis menggunakan model yang dipilih pertama dan kembali ke suara sistem.",
           "auto": "Otomatis (Disarankan)",
           "local": "Hanya lokal",
           "model": "Model saja"
         },
         "audioModel": {
           "title": "Baca Model Aloud",
-          "desc": "Opsional. Atur sebuah model untuk meningkatkan mode auto atau ke mode power-only."
+          "desc": "Model terkonfigurasi Anda sendiri mengambil prioritas secara baku. Jika tidak, NoteGen TTS mengirimkan teks ke awan untuk sintesis bicara."
         },
         "speed": {
           "title": "Kecepatan",
@@ -1895,11 +1914,11 @@
         "description": "Catatan, catatan, dan pengaturan tetap pada perangkat ini. Mengekspos pengaturan remote disimpan sehingga Anda dapat beralih kembali setiap saat."
       },
       "selfHosted": {
-        "title": "Self -hosted",
-        "experimentalWarningTitle": "Sinkronisasi yang dihosting sendiri masih eksperimental",
+        "title": "NoteGen Sync",
+        "experimentalWarningTitle": "NoteGen sync is experiment",
         "experimentalWarningDescription": "Fitur ini mungkin berisi cacat yang tidak diketahui. Keselamatan data selama sinkronisasi atau dalam penyimpanan jauh tidak dapat dijamin.",
         "experimentalBackupTitle": "Back up data Anda sebelum melanjutkan",
-        "experimentalBackupDescription": "Buat backup lengkap dari area kerja Anda sebelum mengaktifkan fitur ini dan simpan salinan yang dapat dikembalikan saat menggunakannya. Jangan gunakan penyelarasan mandiri sebagai satu-satunya cadangan untuk data penting.",
+        "experimentalBackupDescription": "Buat cadangan terpisah dari area kerja Anda sebelum mengaktifkan sinkronisasi, dan simpan salinan yang dapat dipulihkan saat menggunakannya.",
         "experimentalAcknowledge": "Saya mengerti risiko dan ingin melanjutkan",
         "deploymentGuide": "Lihat panduan penyebaran server",
         "transferTarget": "Pilih area kerja yang dapat ditulis",
@@ -1912,7 +1931,6 @@
         "instanceChangeDescription": "Identitas instance pada {server} telah berubah. Lanjutkan hanya setelah konfirmasi bahwa Anda mereset atau mengganti server. Setelah sukses sign-in, lama binding sync, kredensial dan kunci sync akan pensiun. Catatan lokal disimpan, dan Anda harus meninjau perbedaan data sebelum mensinkronkan.",
         "instanceChangeConfirm": "Konfirmasi dan hubungkan kembali",
         "instanceChangeCancel": "Batal",
-        "connectedToast": "Konfirmasi data Anda untuk memulai sinkronisasi.",
         "connectionFailed": "Koneksi gagal",
         "disconnectedToast": "Skron self -hosted terputus",
         "connectionTitle": "Menyambung ke penyelarasan diri yang diselenggarakan",
@@ -1923,16 +1941,16 @@
         "insecureDescription": "Ini adalah alamat HTTP non-lokal. Log masuk dan lalu lintas sinkronisasi mungkin dapat terlihat pada jaringan.",
         "login": "Akun",
         "password": "Kata Sandi",
-        "totp": "Dua-faktor kode (opsional)",
+        "totp": "Kode faktor-dua",
         "connected": "Terhubung",
-        "browserAuthorization": "Otorisasi dalam peramban",
-        "passwordLogin": "Masuk dengan kata sandi",
-        "usePassword": "Gunakan kata sandi atau TOTP",
+        "browserAuthorization": "Masuk dengan peramban",
+        "passwordLogin": "Masuk",
+        "usePassword": "Masuk dengan nama pengguna dan kata sandi",
         "disconnectTitle": "Putuskan server",
         "disconnectDescription": "Kunci kredensial dan area kerja dihapus dari penyimpanan yang aman; berkas lokal yang diunduh disimpan.",
         "disconnect": "Putuskan",
         "reauthenticationTitle": "Otorisasi kadaluwarsa",
-        "reauthenticationDescription": "Otorisasi lagi dalam peramban Anda. Existing lokal data dan area kerja asosiasi akan diawetkan.",
+        "reauthenticationDescription": "Masuk ke akun anda saat ini lagi untuk melanjutkan sinkronisasi.",
         "personalDataTitle": "Data pribadi",
         "personalDataDescription": "Pilih domain pribadi mana yang disejajarkan. Path, rahasia, cache, indeks, dan pilihan perangkat keras selalu tetap lokal.",
         "domains": {
@@ -2059,7 +2077,77 @@
           "viewer": "Penilik",
           "editor": "Penyunting",
           "manager": "Manajer"
-        }
+        },
+        "accountUnavailable": "Rincian akun tidak tersedia",
+        "currentSyncAccount": "Saat ini disinkronkan dengan {login}",
+        "currentLinkedAccount": "Akun terkait saat ini {login}",
+        "pendingAccount": "Akun yang tertunda {login}",
+        "signInAgain": "Masuk lagi",
+        "reauthenticationAccountHint": "Masuk lagi sebagai {login} untuk melanjutkan. Jika peramban ditandatangani ke akun lain, beralih akun di sana terlebih dahulu.",
+        "reauthenticationAccountMismatch": "Anda berwenang account yang berbeda. Beralih ke akun yang ditunjukkan di sini dalam peramban Anda dan mulai otorisasi lagi.",
+        "initializeServer": "Buka setup server",
+        "serverCheckFailedHint": "Periksa jaringan Anda dan alamat server, kemudian jalankan cek lagi.",
+        "serverNotReadyHint": "Server dapat dicapai tapi belum dapat sinkronisasi. Periksa penyebaran atau kontak administrator nya, kemudian coba lagi.",
+        "serverProtocolMismatchHint": "Update NoteGen atau server Anda ke versi yang kompatibel, kemudian jalankan cek lagi.",
+        "serviceUnavailableHint": "Pastikan server berjalan dan perangkat ini dapat mencapainya, kemudian coba lagi. Perubahan tersimpan akan sinkronisasi ketika kembali koneksi.",
+        "editServerAddress": "Sunting alamat server",
+        "cancelSetup": "Abaikan sambungan yang tertunda",
+        "cancelSetupDescription": "Ini mengakhiri pengaturan tertunda. Anda dapat melanjutkan menggunakan akun terkait Anda dan data lokal.",
+        "cancelSetupConfirm": "Buang setup",
+        "setupCancelledToast": "Pengaturan penyelarasan tertunda dibuang",
+        "keepConnection": "Pertahankan koneksi",
+        "initialLibraryChoose": "Pilih area kerja awan",
+        "initialLibraryRequired": "Pilih area kerja awan untuk melanjutkan.",
+        "initialLibraryAutomaticExisting": "Gunakan {name} otomatis",
+        "initialLibraryAutomaticNew": "Buat area kerja awan setelah konfirmasi",
+        "initialLibraryBoundToOtherAccount": "{name} (terhubung ke akun sinkronisasi lain di perangkat ini)",
+        "personalDataLoading": "Memuat opsi data personal _ BAR _",
+        "personalDataLoadFailed": "Tak bisa memuat opsi data pribadi. Coba lagi.",
+        "personalDataEnabledCount": "{enabled} dari {total} diaktifkan",
+        "officialSource": "Resmi Sync (Beta)",
+        "customSource": "Server self-hosted",
+        "serviceSource": "Pilih layanan sinkronisasi",
+        "changeConnection": "Ubah layanan atau akun",
+        "officialDescription": "Selaraskan pustaka dan data pribadi melalui perangkat dengan layanan beta NoteGen resmi.",
+        "officialServiceDetails": "Tentang layanan beta",
+        "checkServer": "Periksa server",
+        "serverCheckPassed": "Server tersedia",
+        "serverCheckFailed": "Pemeriksaan server gagal",
+        "serverNotReady": "Server belum siap",
+        "serverProtocolMismatch": "Protokol sinkronisasi tidak kompatibel",
+        "serverSetupRequired": "Pengaturan server diperlukan",
+        "openAccountPage": "Buka halaman akun",
+        "registerInBrowser": "Daftar",
+        "invitationRegistrationHint": "Buka link undangan dari administrator Anda dalam browser. Setelah mendaftar, kembali ke NoteGen untuk masuk.",
+        "closedRegistrationHint": "Pendaftaran ditutup. Pengguna yang ada dapat masuk.",
+        "associatedAccount": "Akun terkoneksi {login}",
+        "manageDevices": "Kelola perangkat",
+        "waitingForBrowser": "Konfirmasi perangkat ini dalam peramban Anda",
+        "deviceCode": "Kode {code}. {seconds} detik tersisa.",
+        "reopenBrowser": "Buka kembali peramban",
+        "copyDeviceCode": "Salin kode perangkat",
+        "copyRequestId": "Permintaan salinan ID {id}",
+        "copied": "Disalin",
+        "authorizationDenied": "Perangkat ini ditolak dalam peramban.",
+        "authorizationExpired": "Otorisasi perangkat kadaluarsa. Mulai koneksi peramban baru.",
+        "authorizationInProgress": "Upaya tanda tangan sudah berlangsung.",
+        "credentialsInvalid": "Nama pengguna atau kata sandi salah.",
+        "totpRequired": "Masukkan kode enam digit dari keaslian Anda.",
+        "officialOriginMismatch": "Layanan penyelarasan resmi mengembalikan alamat yang tak terduga. Koneksinya dihentikan.",
+        "browserUnavailable": "Server ini memiliki otorisasi peramban dimatikan. Hubungkan dengan nama pengguna dan kata sandi Anda.",
+        "dismissExperimentalNotice": "Bubarkan pemberitahuan sinkronisasi eksperimental",
+        "recentAccounts": "Akun yang baru-baru ini dipakai",
+        "initialLibraryTitle": "Area kerja awan untuk penyelarasan pertama",
+        "initialLibraryDescription": "Pilih area kerja cloud yang Anda miliki untuk menghubungkan dengan folder lokal saat ini. Pilihanmu berlaku setelah kau mengkonfirmasi sinkron.",
+        "initialLibraryLocalRoot": "Folder lokal",
+        "initialLibraryAutomatic": "Pilih secara otomatis",
+        "initialLibraryLoading": "Memuat ruang kerja awan",
+        "initialLibraryUnavailable": "Area kerja yang dipilih tidak tersedia",
+        "initialLibraryLoadFailed": "Tak bisa memuat ruang kerja awan.",
+        "initialLibrarySaveFailed": "Tidak dapat menyimpan pilihan area kerja. Coba lagi.",
+        "initialLibraryRetry": "Muat ulang area kerja",
+        "setupDialogTitle": "Selesai penataan sinkronisasi",
+        "setupLater": "Atur nanti"
       },
       "connectionTab": "Koneksi",
       "syncOptionsTab": "Opsi Penyelarasan",
@@ -2326,7 +2414,11 @@
         "statusConnectedDescription": "Rekening dan area kerja cermin lokal siap untuk disinkronkan.",
         "statusDisconnectingTitle": "Memutus OneDrive",
         "statusDisconnectingDescription": "Dengan aman menghapus kredensial Microsoft yang tersimpan di perangkat ini.",
-        "statusErrorTitle": "Operasi OneDrive gagal"
+        "statusErrorTitle": "Operasi OneDrive gagal",
+        "statusSignInRequiredTitle": "Masuk ke OneDrive lagi",
+        "statusSignInRequiredDescription": "Masuk dengan akun Microsoft yang sama untuk melanjutkan sinkronisasi ruang kerja Anda.",
+        "credentialStorageUnavailable": "NoteGen tidak bisa mengakses kredensial OneDrive disimpan di perangkat ini. Buka alatmu dan coba lagi.",
+        "signInAgain": "Masuk lagi"
       },
       "iCloud": {
         "title": "iCloud",
@@ -2648,7 +2740,7 @@
         "invalidJsonFile": "Data jauh: {path} berisi JSON yang tidak valid atau dipotong. Selaraskan dihentikan. Perbaiki berkas dan coba lagi; isi korup tidak akan diperlakukan sebagai data kosong.",
         "selfHostedInvalidResponse": "API yang diselenggarakan sendiri mengembalikan respon kosong atau tak valid ({path}). Periksa apakah server sedang berjalan dan alamat yang menunjuk ke layanan API, lalu coba lagi.",
         "selfHostedAuthenticationRequired": "Sesi terhost anda telah berakhir ({path}). Otorisasi lagi dalam pengaturan yang diselenggarakan, lalu coba lagi.",
-        "selfHostedSecureStorageUnavailable": "Tak bisa mengakses toko kredensial sistem. Penyelarasan otomatis diistirahatkan. Klik SURRETRY untuk mengotorisasi akses lagi.",
+        "selfHostedSecureStorageUnavailable": "Kredensial sinkronisasi lokal tidak tersedia. Sinkronisasi otomatis diistirahatkan. Coba lagi aksi saat ini.",
         "emptyJsonFile": "Data remote: {path} berisi isi kosong. Selaraskan dihentikan. Periksa kembali berkas atau respon jaringan.",
         "invalidSchemaFile": "Data jauh: {path} memiliki struktur yang salah. Selaraskan dihentikan. Perbaiki berkas dan coba lagi; data lokal tidak akan dibersihkan.",
         "conditionalUnsupported": "Penyedia atau versi berkas ini tidak dapat mendukung penulisan kondisional yang dapat diandalkan. Operasi berhenti. Pilih CUKUP untuk hanya dibaca, atau gunakan penyedia dengan kondisi versi.",
@@ -2741,7 +2833,48 @@
         "nativeBootstrapIncomplete": "{path} objek snapshot tidak dapat diterapkan secara lokal. Inisialisasi tetap belum lengkap dan item gagal akan dicoba ulang.",
         "nativeLocalSnapshotPending": "Server menerima perubahan lokal, tapi salinan lokal masih perlu perbaikan. Ini akan dicoba ulang; pertahankan backup yang sudah ada.",
         "nativeTagIdentityMissing": "Tag ini tidak memiliki identitas sinkronisasi lokal. Mulai ulang NoteGen untuk menyelesaikan inisialisasi data lokal, kemudian coba lagi.",
-        "nativeStorageBudgetExceeded": "Anggaran penyimpanan akun atau instansi sudah habis. Minta administrator untuk menyesuaikannya atau bersihkan data yang tersimpan sebelum mencoba kembali."
+        "nativeStorageBudgetExceeded": "Anggaran penyimpanan akun atau instansi sudah habis. Minta administrator untuk menyesuaikannya atau bersihkan data yang tersimpan sebelum mencoba kembali.",
+        "targetAccount": "Akun target",
+        "targetService": "Layanan target",
+        "editSyncScope": "Ubah lingkup sinkronisasi",
+        "returnToSetup": "Kembali ke penataan sinkronisasi",
+        "returnToConnection": "Periksa pengaturan sambungan",
+        "signInToContinue": "Masuk lagi untuk melanjutkan",
+        "searchDifferences": "Cari perbedaan",
+        "noMatchingDifferences": "Tidak ada perbedaan yang cocok",
+        "showMoreDifferences": "Tampilkan lebih banyak perbedaan",
+        "differenceSearchCount": "Menampilkan {shown} dari pertandingan {matched} ({total} total perbedaan)",
+        "officialFirstSync": {
+          "upload": {
+            "action": "Unggah isi lokal dan aktifkan sinkronisasi",
+            "description": "Server tidak memiliki catatan atau konten lain. Konfirmasi untuk mengunggah isi dalam lingkup sinkronisasi saat ini."
+          },
+          "download": {
+            "action": "Unduh isi dan aktifkan sinkronisasi",
+            "description": "Perangkat ini tidak memiliki catatan atau konten lain. Konfirmasi untuk menyelaraskan isi server ke perangkat ini."
+          },
+          "merge": {
+            "action": "Merge isi dan aktifkan sinkronisasi",
+            "description": "Kedua belah pihak memiliki konten. Selaraskan akan menjaga isi unik ke kedua sisi dan gunakan versi sinkronisasi untuk memproses butir dan penghapusan bersama."
+          },
+          "enable": {
+            "action": "Fungsikan sync dua arah",
+            "description": "Sisi tidak memiliki catatan atau konten lain. Isi baru akan sinkronisasi secara otomatis, dan preferensi akan mengikuti pengaturan sinkronisasi Anda."
+          }
+        },
+        "officialMergeRequired": "NoteGen Resmi Sync menggunakan penggabungan dua arah. Tinjau data lagi dan konfirmasi untuk melanjutkan.",
+        "localLibraryFolder": "Folder lokal",
+        "remoteLibrary": "Area kerja awan tujuan",
+        "newRemoteLibrary": "Buat area kerja awan setelah konfirmasi",
+        "initialLibraryInvalid": "Area kerja awan yang dipilih tak lagi tersedia bagi folder ini. Kembali ke pengaturan Penyelarasan Resmi, pilih area kerja, dan pindai lagi.",
+        "nativeEpochReviewRequired": "Sinkronisasi layanan resmi berubah. Selaraskan untuk area kerja ini adalah jeda. Berkas lokal dan perubahan yang tertunda dipertahankan. Kontak NoteGen dukungan untuk meninjau pilihan pemulihan.",
+        "nativeWorkspaceProfileMismatch": "Pustaka ini telah terhubung ke akun sinkronisasi lain. Pilih pustaka lain.",
+        "nativeRateLimited": "Terlalu banyak permintaan. Coba lagi nanti.",
+        "nativeMaintenance": "Server sedang menjalani perawatan. Perubahan lokal Anda disimpan dan dapat sinkronisasi ketika layanan kembali.",
+        "nativeAccountQuota": "Rekening Anda telah kehabisan penyimpanan sync. Bebaskan ruang di akun web Anda, kemudian coba lagi.",
+        "nativeServerQuota": "Server telah kehabisan penyimpanan sinkronisasi. Hubungi administrator Anda atau coba lagi nanti.",
+        "nativeAttachmentTooLarge": "Lampiran melebihi batas ukuran berkas server. Kurangi ukurannya, lalu coba lagi.",
+        "selfHostedSessionRequired": "Masuk ke akun sinkronisasi Anda untuk melanjutkan."
       }
     },
     "imageHosting": {
@@ -2866,7 +2999,7 @@
         "endpointRequired": "Endpoint dibutuhkan",
         "endpointAutomaticDesc": "Tinggalkan kosong untuk menggunakan {endpoint}; memasukkan nilai menimpa titik akhir yang dihasilkan.",
         "endpointRequiredDetails": {
-          "cloudflare-r2": "Perlu, gunakan https://<ACCOUNT_ID>.r2.cloudflarestorage.com.",
+          "cloudflare-r2": "Wajib. Gunakan https://'<ACCOUNT_ID>'.r2.cloudflarestorage.com",
           "minio": "Perlu. Masukkan alamat MinIO API dan port, seperti http://127.0.0.1:9000.",
           "custom": "Perlu. Masukkan URL lengkap dari S3-kompatibel API."
         },
@@ -2924,7 +3057,7 @@
         "title": "HTTP Gubahan",
         "description": "Hubungkan semua layanan yang menyediakan titik akhir POST atau PUT upload",
         "url": "Unggah URL",
-        "urlDesc": "URL dapat memuat ’{filename}’ dan ’{originalName}’ placeholder.",
+        "urlDesc": "URL dapat memuat penanda '{filename}' dan '{originalName}'.",
         "method": "Permintaan Metode",
         "fileField": "Ruas Berkas",
         "headers": "Meminta Header",
@@ -3169,7 +3302,7 @@
       "clearFilesConfirm": "Ini menghapus permanen gambar lokal, artikel, dan berkas temporer. Aksi ini tidak dapat dibatalkan. Lanjutkan?",
       "filesCleared": "Berkas dibersihkan",
       "dataClearedRestartTitle": "Diperlukan restart",
-      "dataClearedRestartDesc": "Data telah dibersihkan dan aplikasi sekarang akan ditutup. Silakan mulai lagi.",
+      "dataClearedRestartDesc": "Peluncuran berikutnya akan membersihkan pengaturan dan database dan menunjukkan panduan mendapatkan-mulai.",
       "cancelButton": "Batal",
       "confirmClearButton": "Hapus permanen",
       "clearButton": "Hapus",
@@ -3181,21 +3314,22 @@
       "importConfigSuccessMobile": "Konfigurasi telah berhasil diunduh, silakan restart aplikasi secara manual",
       "exportConfigSuccess": "Ekspor sukses",
       "importButton": "Impor",
-      "exportButton": "Ekspor"
+      "exportButton": "Ekspor",
+      "clearDataFailed": "Tak bisa memulai pembersihan data"
     },
     "localMcp": {
       "title": "Biarkan AI mengakses NoteGen",
-      "desc": "Memungkinkan alat AI lokal lainnya untuk mengakses area kerja saat ini melalui MCP.",
+      "desc": "Memungkinkan alat AI untuk mengakses area kerja saat ini via MCP. Akses lokal secara baku.",
       "serviceTitle": "Server NoteGen MCP",
       "running": "Berjalan",
       "stopped": "Dihentikan",
-      "error": "Galat port",
+      "error": "Gagal memulai",
       "portErrorTitle": "Tak bisa memulai Server MCP Lokal",
       "permissionDesc": "AI eksternal dapat mengelola setiap berkas Markdown di area kerja saat ini ({workspace}) dan secara otomatis mengikuti perubahan area kerja.",
       "defaultWorkspace": "Area kerja bawaan",
       "defaultConnectionName": "NoteGen",
       "portTitle": "Port layanan",
-      "portDesc": "Cenderung hanya pada perangkat ini dan mengambil efek segera. Agen yang ada harus memperbarui alamat koneksi mereka.",
+      "portDesc": "Mengambil efek segera. Agen yang ada harus memperbarui alamat koneksi mereka.",
       "save": "Simpan",
       "portInvalid": "Port harus berupa integer antara 1024 dan 65535",
       "portSaved": "Port layanan diperbarui",
@@ -3215,7 +3349,22 @@
       "done": "Selesai",
       "loadFailed": "Tak bisa memuat pengaturan lokal MCP",
       "updateFailed": "Tak bisa memperbarui Server lokal MCP",
-      "actionFailed": "Aksi koneksi gagal"
+      "actionFailed": "Aksi koneksi gagal",
+      "hostTitle": "Dengar",
+      "hostDesc": "Akses lokal menggunakan 127.0.0.1. Untuk perangkat lain, gunakan komputer ini LAN IP.",
+      "localOnly": "Perangkat ini saja",
+      "unsavedHost": "Perubahan yang belum disimpan. Alamat yang disimpan adalah {host}.",
+      "allIpv4": "Semua antarmuka IPv4 (0.0.0.0)",
+      "customHost": "Ubahan IP",
+      "hostInvalid": "Masukkan alamat yang valid IPv4 atau IPv6",
+      "hostSaved": "Mendengarkan alamat diperbarui",
+      "hostUpdateFailed": "Tak bisa memutakhirkan alamat mendengarkan",
+      "confirmTitle": "Memungkinkan akses jaringan ke MCP?",
+      "confirmDesc": "Server akan menerima koneksi di {host}. Alamat 0.0.0.0 dan :: mencakup semua antarmuka IPv4 dan IPv6 secara berurutan. HTTP mengirim kunci dan catatan tanpa enkripsi. Siapa pun yang memiliki kunci dapat membaca, mengedit, dan menghapus catatan. Gunakan jaringan tepercaya dan kembali ke akses lokal sebelum beralih jaringan.",
+      "enableServer": "Aktifkan server",
+      "exposedTitle": "Akses jaringan diaktifkan",
+      "exposedDesc": "Menerima koneksi di {host}. HTTP mengirim kunci dan catatan tanpa enkripsi. Gunakan hanya jaringan tepercaya.",
+      "wildcardHint": "Konfigurasi disalin menggunakan lokal URL {endpoint}. Di perangkat lain, ganti alamat loopback dengan komputer ini LAN IP."
     },
     "chat": {
       "title": "Pengaturan Percakapan",
@@ -3448,7 +3597,32 @@
       "addModel": "Tambah Model",
       "newModel": "Model Baru",
       "checkConnection": "Uji Koneksi",
-      "model": "Model"
+      "model": "Model",
+      "speech": {
+        "convertRecordingToWav": "Ubah rekaman ke WAV sebelum mengunggah",
+        "connected": "Titik akhir transkripsi merespon. Sampel diam tidak mengukur akurasi.",
+        "auto": "Otomatis",
+        "playback": "Pengantar pidato",
+        "pcm": "PCM stream (OpenAI) fs-type",
+        "sse": "SSE (stream_format)",
+        "gateway": "Gerbang streaming (stream=true)",
+        "file": "Berkas audio",
+        "format": "Format audio",
+        "formatHint": "Auto mencoba 24 kHz mono PCM pertama dalam mode otomatis pemutaran. Memilih format berkas yang memungkinkan pemutaran per segmen.",
+        "omitVoice": "Abaikan suara dan gunakan server baku",
+        "omitSpeed": "Keluarkan kecepatan",
+        "inherit": "Gunakan pengaturan bicara",
+        "handshake": "Parameter koneksi Realtime",
+        "intent": "OpenAI (maksud)",
+        "model": "Gateway (model niat +)",
+        "language": "Bahasa transkripsi",
+        "languageHint": "Deteksi otomatis bila kosong, mis. zh atau en",
+        "prompt": "Prompt transkripsi",
+        "temperature": "Temperatur transkripsi berkas (0 = 1)",
+        "parameters": "Parameter permintaan ekstra (JSON)",
+        "parametersHint": "Tambahkan ruas spesifik penyedia. Abaikan kredensial dan ruas telah dikonfigurasi di atas.",
+        "invalid": "Masukkan sebuah objek JSON tanpa model, audio atau bidang cadangan lainnya."
+      }
     },
     "file": {
       "title": "Pengaturan Berkas",
@@ -3759,7 +3933,7 @@
   },
   "record": {
     "tagging": {
-      "manage": "Kelola tag",
+      "manage": "Sunting tag",
       "help": "Pilih beberapa tag. Gunakan / untuk bersarang, seperti Ide / Musik. Tag primer tetap menjadi tujuan simpan; gunakan Move Tag untuk mengubahnya. Perubahan berlaku pada save.",
       "primary": "Primer",
       "search": "Cari atau buat tag",
@@ -3904,8 +4078,38 @@
         "moreActions": "Aksi lainnya",
         "tag": "Tandai",
         "discardTitle": "Buang perubahan yang belum disimpan?",
-        "discardDescription": "Perubahan Anda tidak akan disimpan setelah meninggalkan halaman ini.",
-        "discard": "Abaikan perubahan"
+        "discardDescription": "Anda dapat menyimpan editing atau mengabaikan draft ini.",
+        "discard": "Abaikan perubahan",
+        "bodyTools": "Perkakas isi",
+        "copyBody": "Salin isi",
+        "exportBody": "Ekspor isi",
+        "openOriginalPage": "Buka halaman asli",
+        "recognizeText": "Kenali teks",
+        "recognitionChanged": "Rekor berubah selama pengakuan. Tinjau itu dan coba lagi.",
+        "regeneratingDescription": "Regenerasi deskripsi 1f",
+        "imageBody": "Teks",
+        "imageView": "Gambar",
+        "imageViewMode": "Tilikan rekaman",
+        "showImageDescription": "Tampilkan deskripsi gambar",
+        "hideImageDescription": "Sembunyikan deskripsi gambar",
+        "editImageConflict": "Gambar telah berubah. Buka kembali rekaman ini untuk memuat gambar terbaru.",
+        "editImageProcessing": "Gambar ini masih diproses. Cobalah menabung lagi dalam sekejap.",
+        "editDescription": "Sunting deskripsi",
+        "descriptionHelp": "Deskripsi muncul dalam daftar rekaman dan tab.",
+        "descriptionLoadFailed": "Tak bisa memuat deskripsi rekaman.",
+        "descriptionChanged": "Deskripsi mungkin telah berubah. Buka kembali penyunting untuk memuat versi terbaru.",
+        "backToTop": "Kembali ke atas",
+        "classification": "Tag",
+        "copySource": "Salin jalur",
+        "todoTitle": "Judul",
+        "todoNotes": "Catatan",
+        "todoNotesPlaceholder": "Tambahkan notes",
+        "linkUrl": "URL",
+        "readOnly": "Hanya baca",
+        "emptyContent": "Tidak ada isi",
+        "saveFailed": "Tak bisa menyimpan",
+        "retrySave": "Simpan kembali",
+        "previewImage": "Pratilik gambar"
       },
       "type": {
         "scan": "Pindai",
@@ -3914,7 +4118,7 @@
         "text": "Teks",
         "recording": "Merekam",
         "file": "Berkas",
-        "link": "Taut",
+        "link": "Tautan",
         "todo": "Tugas",
         "pdf": "PDF",
         "upload": "Upload rekaman",
@@ -3986,7 +4190,10 @@
         "cancel": "Batal",
         "selectTag": "Pilih Tag",
         "completed": "Selesai",
-        "uncompleted": "Belum selesai"
+        "uncompleted": "Tidak lengkap",
+        "status": "Status",
+        "markCompleted": "Tandai selesai",
+        "markUncompleted": "Tandai belum selesai"
       },
       "clipboard": {
         "detectedImage": "Citra papan klip terdeteksi",
@@ -4262,11 +4469,10 @@
         "noPrompt": "Tak ada set prompt",
         "configureModel": "Atur Model",
         "recentConversations": "Percakapan Terkini",
-        "deleteConversation": "Hapus Percakapan",
         "conversationHistory": "Riwayat",
         "viewMore": "Tilik Lebih Banyak",
         "messages": "pesan",
-        "searchPlaceholder": "Cari percakapan...",
+        "searchPlaceholder": "Cari judul atau pesan",
         "noMatchingConversations": "Tidak ada percakapan yang cocok ditemukan",
         "noConversationHistory": "Belum ada riwayat percakapan",
         "quickPrompts": {
@@ -4377,13 +4583,19 @@
         "unlockContext": "Buka konteks",
         "removeContext": "Hapus konteks",
         "placeholder": {
-          "default": "Ketik pesan...",
+          "default": "Ajukan pertanyaan atau ubah catatanmu menjadi artikel.",
           "pending": "Ketikkan pesan, kemudian menyesuaikannya dalam daftar tertunda...",
           "approval": "Tipe instruksi direvisi untuk menggantikan aksi yang tertunda...",
           "noApiKey": "Tidak ada API Kunci dikonfigurasi, tidak dapat menggunakan percakapan AI...",
           "on": "Saran AI pada",
           "off": "Saran AI mati",
-          "noPrimaryModel": "Tidak ada model primer yang dikonfigurasi, tidak dapat menggunakan percakapan AI..."
+          "noPrimaryModel": "Tidak ada model primer yang dikonfigurasi, tidak dapat menggunakan percakapan AI...",
+          "chat": "Apa yang ingin kau bicarakan?",
+          "write": "Apa yang ingin kau tulis hari ini?",
+          "create": "Ajukan pertanyaan, mengatur catatan Anda, atau menulis sebuah artikel terkait",
+          "task": "Ajukan pertanyaan atau jelaskan tugas",
+          "help": "Apa yang bisa kubantu?",
+          "shortcuts": "Ajukan pertanyaan, tipe @ untuk referensi konten atau / untuk menggunakan keterampilan"
         },
         "translate": {
           "tooltip": "Terjemahkan",
@@ -4467,6 +4679,14 @@
           "clipboard": {
             "title": "Pemantauan papan klip",
             "description": "Otomatis membaca isi papan klip"
+          },
+          "autoTitle": {
+            "title": "Hasilkan judul percakapan dengan AI",
+            "description": "Percakapan baru membuat satu permintaan tambahan ke model saat ini menggunakan pesan teks pertama. Percakapan sementara dikecualikan."
+          },
+          "autoLink": {
+            "title": "Taut otomatis isi terbuka",
+            "description": "Sertakan catatan, rekaman, kanvas, atau halaman web dalam percakapan."
           }
         },
         "addAttachment": {
@@ -4751,6 +4971,26 @@
               "install_skill_node_dependencies": {
                 "title": "Pasang paket Skill Node.js",
                 "description": "Unduh paket npm yang terdaftar ke dalam lingkungan Skill Cash sendiri tanpa menjalankan skrip instalasi paket."
+              },
+              "conversation_archive": {
+                "title": "Percakapan arsip",
+                "description": "Asisten akan memindahkan obrolan ini ke Archived dan menyimpan semua pesan. Setiap dijalankan saat ini akan berlanjut, tapi dijalankan otomatis di masa depan akan berhenti."
+              },
+              "conversation_restore": {
+                "title": "Pulihkan percakapan",
+                "description": "Asisten akan memindahkan obrolan ini kembali ke daftar obrolan Anda. Kau harus melanjutkan setiap tugas terkait secara manual."
+              },
+              "conversation_create": {
+                "title": "Buat percakapan",
+                "description": "Asisten akan mengikuti instruksi ini dalam percakapan baru. Anda dapat melacak kemajuannya di sini.",
+                "handoff": "Asisten akan menyimpan pesan ini dalam percakapan baru tanpa menjalankannya.",
+                "conversationTitle": "Judul percakapan",
+                "content": "Pesan pertama"
+              },
+              "conversation_rename": {
+                "title": "Ubah nama percakapan",
+                "description": "AI akan memperbarui judul percakapan ini.",
+                "id": "Percakapan ID"
               }
             },
             "previewBefore": "Sebelum berubah",
@@ -4779,6 +5019,61 @@
             "retry": "Coba lagi",
             "submitError": "Tidak dapat mengirimkan. Coba lagi.",
             "expiredDescription": "Interaksi ini telah berakhir. Memulai yang baru dalam percakapan saat ini."
+          },
+          "editorProposedDiff": "Tilik diff yang diusulkan",
+          "editorEditSkipped": "Sunting tak diterapkan",
+          "changes": {
+            "diff": "Tilik diff",
+            "proposedDiff": "Diff yang diusulkan",
+            "addedCount": "{count} baris ditambahkan",
+            "removedCount": "{count} baris dihapus",
+            "wrap": "Lipat baris",
+            "unchanged": "Isi tidak berubah.",
+            "diffRegion": "Berkas berubah, gulung untuk diulas",
+            "before": "Sebelum",
+            "after": "Sesudah",
+            "content": "Isi",
+            "showContext": "Tampilkan baris {count} yang tidak berubah",
+            "hideContext": "Lipat konteks",
+            "addedLine": "Ditambahkan",
+            "removedLine": "Dibuang",
+            "contextLine": "Konteks",
+            "hunkCount": "Daerah diff: {count}",
+            "hunkPosition": "Ubah {current} dari {total}",
+            "previous": "Sebelumnya",
+            "next": "Berikutnya",
+            "showMoreChanges": "Tampilkan baris {count} yang tersisa",
+            "noNewline": "Tidak ada baris baru di akhir",
+            "crlf": "CRLF",
+            "lf": "LF",
+            "title": "Berkas berubah",
+            "fileCount": "Berkas dalam run ini: {count}",
+            "operationCount": "Perubahan: {count}, pertama terbaru",
+            "applied": "Diapan",
+            "not-applied": "Perubahan tidak diterapkan",
+            "cancelled": "Dibatalkan; perubahan ini tidak diterapkan",
+            "stale": "Isi asli berubah; penyuntingan ini tidak diterapkan",
+            "unverified": "Hasilnya perlu verifikasi. Periksa berkas saat ini.",
+            "unverifiedShort": "Belum diverifikasi",
+            "actualDiff": "Perbedaan isi yang sebenarnya",
+            "inlineUnavailable": "Pratinjau penyunting tidak tersedia. Tinjau diff di bawah ini.",
+            "reverted": "Ditolak",
+            "created": "Berkas dibuat",
+            "deleted": "Berkas dihapus",
+            "updated": "Isi diperbarui",
+            "undo": "Revert perubahan ini",
+            "undoLatestFirst": "Revert perubahan baru ke berkas ini terlebih dahulu.",
+            "undoHistoryUnsaved": "Isi dikembalikan, tapi catatan pengembalian belum disimpan.",
+            "undoContentUnsaved": "Isi penyunting telah dipulihkan tapi belum disimpan ke berkas. Simpan itu sebelum tutup.",
+            "undoRefreshIncomplete": "Isi dikembalikan, tapi antarmuka belum selesai menyegarkan. Buka kembali file untuk memverifikasi itu.",
+            "undoReason": {
+              "changed": "Berkas memiliki perubahan yang lebih baru, sehingga tidak ada yang dikembalikan.",
+              "workspace": "Kembali ke ruang kerja asli untuk mengembalikan perubahan ini.",
+              "unavailable": "Perubahan ini tidak dapat dipulihkan sekarang.",
+              "failed": "Pengembalian tidak selesai. Coba lagi nanti.",
+              "busy": "Tunggu tugas saat ini selesai sebelum kembali."
+            },
+            "stalePreview": "Mode isi atau penyunting berubah. Batalkan proposal ini dan hasilkan diff baru."
           }
         },
         "fileLink": {
@@ -4883,7 +5178,9 @@
         "loading": "Memuat",
         "stop": "Berhenti Memutar",
         "copy": "Salin",
-        "copied": "Disalin"
+        "copied": "Disalin",
+        "speechFallback": "Menggunakan suara sistem untuk membaca ini.",
+        "speechFailed": "Tidak dapat membaca dengan keras. Periksa pengaturan pidato Anda atau coba lagi nanti."
       },
       "ragSources": {
         "label": "Dikembalikan {sources}",
@@ -4902,7 +5199,9 @@
         "tagLabel": "Label {id}",
         "skillsUsed": "{count, plural, other {# keterampilan digunakan}}",
         "expandDescription": "Deskripsi ekspansi",
-        "collapseDescription": "Kecilkan deskripsi"
+        "collapseDescription": "Kecilkan deskripsi",
+        "recordUnavailable": "Rekor asli tidak tersedia di perangkat ini",
+        "sourceUnavailable": "Sumber asli tidak tersedia di perangkat ini"
       },
       "preview": {
         "close": "Tutup",
@@ -4952,6 +5251,197 @@
           "UNSUPPORTED_PLATFORM": "Buka atau simpan berkas yang dihasilkan pada aplikasi desktop.",
           "OPEN_FAILED": "Sistem tidak dapat membuka berkas ini. Periksa apakah aplikasi yang kompatibel telah diinstal.",
           "SAVE_FAILED": "Tak bisa menyalin berkas ke lokasi yang dipilih. Silakan coba lagi."
+        }
+      },
+      "schedule": {
+        "tab": "Tugas",
+        "empty": "Belum ada tugas",
+        "emptyHint": "Cobalah bertanya, \"Setiap hari jam 9 pagi, cari berita Myth Hitam dan simpan ringkasan sebagai catatan\".",
+        "create": "Buat tugas",
+        "edit": "Edit tugas",
+        "manage": "Kelola tugas",
+        "running": "Berjalan",
+        "paused": "Dijeda",
+        "ended": "Berakhir",
+        "scheduled": "Diaktifkan",
+        "next": "Eksekusi berikutnya {time}",
+        "last": "Terakhir berjalan {time} · {status}",
+        "status": {
+          "completed": "Selesai",
+          "empty": "Tidak ada pembaruan",
+          "failed": "Gagal",
+          "stopped": "Dihentikan"
+        },
+        "autoPaused": "Ditahan setelah tiga kegagalan berturut-turut. Periksa pengaturan sebelum melanjutkan.",
+        "run": "Jalankan sekarang",
+        "preview": "Uji coba",
+        "pause": "Jeda tugas",
+        "resume": "Lanjutkan tugas",
+        "skip": "Lewati eksekusi berikutnya",
+        "remove": "Hapus tugas",
+        "confirm": {
+          "run": "Jalankan “{title}” sekarang? Ini menggunakan instruksi yang tersimpan, model, dan hak akses dan menyimpan catatan seperti yang dikonfigurasi.",
+          "preview": "Uji instruksi tersimpan untuk “{title}”? Ini menggunakan model dan perizinan yang dipilih. Hasilnya tetap dalam percakapan tanpa membuat catatan.",
+          "skip": "Melewatkan run berikutnya untuk “{title}”? Jika ini adalah run terakhir, tugas akan berakhir.",
+          "remove": "Hapus tugas “{title}”? Obrolan dan catatan yang disimpan akan tetap ada."
+        },
+        "done": {
+          "pause": "Tugas diistirahatkan",
+          "resume": "Tugas dilanjutkan",
+          "skip": "Laju berikutnya dilewati",
+          "remove": "Tugas dihapus"
+        },
+        "repeat": "Ulangi",
+        "frequency": {
+          "once": "Sekali",
+          "interval": "Interval hourly",
+          "daily": "Harian",
+          "weekdays": "Senin–Jumat",
+          "weekly": "Mingguan",
+          "monthly": "Bulanan"
+        },
+        "time": "Waktu lokal",
+        "date": "Jalankan tanggal",
+        "pickTime": "Pilih waktu",
+        "pickDate": "Pilih tanggal",
+        "hour": "Jam",
+        "minute": "Menit",
+        "clearDate": "Hapus tanggal",
+        "hours": "Jam antara berjalan",
+        "everyHours": "Setiap {count} jam",
+        "days": "Hari dalam seminggu",
+        "monthDay": "Hari bulan",
+        "lastDay": "Hari terakhir setiap bulan",
+        "monthlyDay": "Berbulan-bulan pada hari {day}",
+        "shortMonth": "Bulan tanpa tanggal ini akan dilewati.",
+        "prompt": "Instruksi untuk setiap dijalankan",
+        "example": "Cari berita Myth Hitam baru-baru ini, rangkum setiap cerita dengan sumber link dan lewati item yang sebelumnya dilaporkan.",
+        "access": "Hak",
+        "none": "Nihil",
+        "requireWeb": "Pencarian web",
+        "requireWebHint": "Ijinkan kueri untuk dikirim ke penyedia pencarian. Aktifkan pencarian web bagi model yang dipilih. Pencarian gagal akan melewatkan pembuatan catatan.",
+        "readWorkspace": "Baca ruang kerja",
+        "readWorkspaceHint": "Grant hanya-baca akses ke catatan dan catatan. Isi Relevant akan dikirim ke model yang dipilih.",
+        "saveTo": "Simpan ke",
+        "chatOnly": "Hanya mengobrol",
+        "rootFolder": "Folder root",
+        "noteIn": "Catatan {folder}",
+        "note": "Simpan sebagai catatan Markdown",
+        "folder": "Folder Area Kerja",
+        "createFolderTitle": "Membuat folder dan mengaktifkan tugas?",
+        "createFolderDescription": "“{folder}” tidak ada di ruang kerja ini. Ini akan membuatnya dan folder induk manapun yang hilang.",
+        "createFolderAndSave": "Buat dan aktifkan",
+        "createFolderFailed": "Tidak dapat membuat folder. Periksa jalan dan area kerja hak tulis.",
+        "root": "Tinggalkan kosong untuk root",
+        "fileName": "Nama berkas",
+        "insertToken": "Masukkan variabel nama berkas {token}",
+        "path": "Preview {path}. Duplikat nama mendapatkan nomor.",
+        "template": "Pilih sebuah templat Markdown (opsional)",
+        "clearTemplate": "Hapus templat",
+        "templateHint": "Templat akan dikirim ke model yang dipilih sebagai referensi pemformatan.",
+        "advanced": "Pengaturan lebih lanjut",
+        "optionsHint": "Model, waspada dan tidak terjawab berjalan",
+        "until": "Sampai {date}",
+        "model": "Model percakapan",
+        "primary": "Gunakan model primer",
+        "notifications": "Pemberitahuan",
+        "notify": {
+          "new": "Hasil atau kegagalan",
+          "always": "Setiap kali berlari",
+          "errors": "Hanya membantu.",
+          "silent": "Nonaktif"
+        },
+        "missedRuns": "Eksekusi terlewat",
+        "missed": {
+          "once": "Tangkap sekali",
+          "skip": "Lewati setelah 5 menit",
+          "merge": "Kombinasi perioda yang hilang"
+        },
+        "endDate": "Tanggal akhir, inklusif (opsional)",
+        "stopWhen": "Hentikan kondisi (opsional)",
+        "stopHint": "Misalnya, berhenti ketika tanggal rilis resmi",
+        "runtimeInfo": "Bagaimana tugas berjalan",
+        "local": "Tugas dijalankan pada perangkat ini di area kerja saat ini. Tetap buka NoteGen dan di latar depan di ponsel. Lolos berjalan mengikuti pengaturan Anda. Tiga kegagalan berturut-turut menghentikan tugas ini.",
+        "checkEndDate": "Jalankan berikutnya adalah melewati tanggal akhir. Ganti dalam pengaturan Lebih.",
+        "noNext": "Pilih waktu berjalan di masa depan",
+        "confirmSave": "Simpan dan aktifkan",
+        "saved": "Tugas disimpan dan diaktifkan",
+        "busy": "Anda dapat mengedit tugas ketika run ini selesai.",
+        "invalid": "Periksa tanggal, waktu dan instruksi. Instruksi dapat berisi hingga 32,000 karakter.",
+        "invalidPath": "Periksa folder dan nama berkas. Gunakan hanya variabel yang ditampilkan di atas.",
+        "invalidFolder": "Pilih folder area kerja yang dapat diakses. Hindari berkas dan link simbolik.",
+        "invalidTemplate": "Pilih berkas Markdown yang tidak kosong di area kerja ini dengan hingga 16,000 karakter.",
+        "noModel": "Pilih model obrolan yang tersedia di pengaturan model.",
+        "noWeb": "Aktifkan pencarian web untuk model yang dipilih atau matikan di bawah Hak.",
+        "changed": "Percakapan atau area kerja telah berubah. Buka kembali pengaturan tugas.",
+        "actionFailed": "Tidak dapat menyelesaikan tindakan. Periksa pengaturan tugas dan coba lagi."
+      },
+      "history": {
+        "viewAll": "Tilik semua",
+        "current": "Saat ini",
+        "activeCount": "Obrolan berlangsung: {count, number}",
+        "unreadCount": "Hasil baru: {count, number}",
+        "queued": "{count} antrian",
+        "messageCount": "Pesan: {count, number}",
+        "actions": "Kelola “{title}”",
+        "rename": "Ubah nama percakapan",
+        "suggest": "Judul sugesti",
+        "suggestHint": "Tanyakan model saat ini untuk menyarankan judul dari pesan teks pertama. Simpan untuk menerapkannya.",
+        "suggestFailed": "Tidak bisa menyarankan judul. Periksa isi model dan obrolan Anda, atau masukkan judul secara manual.",
+        "historyTab": "Obrolan",
+        "archivedTab": "Diarsipkan",
+        "showChats": "Lihat percakapan ({count})",
+        "showArchive": "Tilik percakapan arsip ({count})",
+        "archive": "Arsipkan",
+        "restore": "Pulihkan",
+        "undo": "Urungkan",
+        "archived": "Percakapan diarsipkan",
+        "archivedNamed": "Arsip “{title}”",
+        "archivedSchedule": "Arsip “{title}” dan jeda tugasnya",
+        "restoredSchedule": "Obrolan dipulihkan. Tugas terkait tidak dilanjutkan secara otomatis. Kelola tugas di bagian atas obrolan.",
+        "archivedAt": "Arsip {time}",
+        "restoreNamed": "Kembalikan “{title}”",
+        "restored": "Dipulihkan ke percakapan",
+        "deletePermanently": "Hapus permanen",
+        "deleteTitle": "Hapus “{title}” secara permanen?",
+        "deleteDescription": "Obrolan, semua pesan, dan tugas yang ditautkan akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan. Catatan yang disimpan akan tetap ada.",
+        "deleted": "Percakapan dihapus permanen",
+        "deleteBusy": "Obrolan ini masih berlangsung. Hentikan jalankan saat ini atau tunggu sampai selesai sebelum menghapus percakapan.",
+        "deleteFailed": "Tidak dapat menghapus percakapan. Coba lagi.",
+        "noArchive": "Tidak ada percakapan arsip",
+        "archiveHint": "Pilih Arsip dari menu obrolan. Anda kemudian dapat membuka, mengembalikan, atau permanen menghapusnya di sini.",
+        "archiveNotice": "Obrolan ini diarsipkan. Kembalikan untuk melanjutkan.",
+        "runSavedTask": "Jalankan instruksi di atas",
+        "taskNotStarted": "Instruksi belum berjalan belum. Buka obrolan ini untuk menjalankannya.",
+        "actionFailed": "Tidak dapat memperbarui percakapan. Coba lagi.",
+        "openFailed": "Tidak bisa membuka percakapan. Coba lagi.",
+        "openCreated": "Buka",
+        "previewFailed": "Pesan tidak tersedia. Anda masih dapat mencari dengan judul.",
+        "emptyHint": "Chats disimpan muncul di sini setelah Anda mengirim pesan pertama Anda.",
+        "leaveTemporary": "Tinggalkan obrolan sementara ini?",
+        "switch": "Bertukar obrolan",
+        "groups": {
+          "attention": "Perlu masukan Anda",
+          "running": "Berjalan",
+          "unread": "Hasil baru",
+          "pinned": "Disematkan",
+          "week": "7 hari terakhir",
+          "earlier": "Sebelumnya"
+        },
+        "status": {
+          "idle": "Siaga",
+          "analyzing_images": "Membaca gambar",
+          "preparing_context": "Menyiapkan",
+          "thinking": "Berpikir",
+          "calling_tool": "Menggunakan alat",
+          "waiting_approval": "Butuh persetujuan",
+          "waiting_answer": "Butuh jawaban",
+          "applying_change": "Menyunting",
+          "recovering": "Memulihkan",
+          "steering": "Menyesuaikan",
+          "completed": "Selesai",
+          "stopped": "Dihentikan",
+          "failed": "Gagal"
         }
       }
     },
@@ -5041,7 +5531,12 @@
       "fileType": "Berkas kanvas",
       "defaultTitle": "Kanvas yang diimpor",
       "success": "Kanvas diimpor",
-      "error": "Berkas ini tidak dapat diimpor"
+      "error": "Berkas ini tidak dapat diimpor",
+      "mermaid": {
+        "header": "Mulai diagram Mermaid dengan flowchart atau graph diikuti oleh arah, seperti flowchart TD.",
+        "syntax": "Baris {line} berisi sintaks tidak didukung atau tidak valid Mermaid.",
+        "empty": "Diagram Mermaid tidak mengandung node."
+      }
     },
     "untitled": "Kanvas tanpa judul",
     "more": "Aksi lainnya",
@@ -5390,7 +5885,7 @@
     "logout": "Keluar",
     "setting": "Pengaturan",
     "files": "Catatan",
-    "outline": "Garis luar",
+    "outline": "Kerangka",
     "showLeftSidebar": "Tampilkan Batang Sisi Kiri",
     "hideLeftSidebar": "Sembunyikan Batang Sisi Kiri",
     "showCenterPanel": "Tampilkan Penyunting",
@@ -5483,7 +5978,7 @@
         "menuLabel": "Tampilkan dan urut ulang",
         "dragHandle": "Seret ke reorder: {section}",
         "reset": "Kembalikan nilai bawaan",
-        "resetOnboarding": "Mulai ulang onboarding",
+        "resetOnboarding": "Panduan awal ulang",
         "sections": {
           "actions": "Tindakan cepat",
           "onboarding": "Memulai",
@@ -5511,73 +6006,68 @@
         }
       },
       "onboarding": {
-        "title": "Panduan awal",
-        "subtitle": "Berjalan melalui tiga tugas ini untuk mempelajari inti NoteGen aliran.",
-        "start": "Mulai",
-        "viewHint": "Tampilkan petunjuk",
+        "title": "Memulai",
+        "start": "Cari tombol rekaman",
         "continue": "Lanjutkan",
         "completed": "Selesai",
-        "allDone": "Semua tugas yang sudah dimulai selesai. Anda sudah mencoba aliran kerja inti NoteGen.",
-        "stepLabel": "Tugas ({current} / {total})",
-        "stepCompletedLabel": "Tugas selesai ({current} / {total})",
+        "allDone": "Pemandu selesai. Anda menyimpan catatan, terorganisir catatan, dan diedit dengan Agen.",
         "afterOrganizeDialog": {
-          "title": "Tugas selesai (2 / 3)",
-          "description": "Anda telah mengubah catatan menjadi catatan. Apakah Anda ingin melanjutkan dan menggunakan Agen AI untuk mengubah catatan ini menjadi versi bilingual?",
-          "confirm": "Lanjutkan",
-          "cancel": "Tidak sekarang"
+          "title": "Catatan praktek disimpan",
+          "description": "Selanjutnya, gunakan Agen untuk membuat catatan ini dalam bahasa Cina dan Inggris.",
+          "confirm": "Coba terjemahan dwibahasa",
+          "cancel": "Lanjutkan nanti"
         },
         "agentPrompt": {
-          "label": "Contoh Prompt",
-          "use": "Gunakan Prompt Ini",
-          "intro": "Tolong secara langsung merevisi catatan yang baru saja saya atur menjadi sebuah Cinese- versi bahasa Inggris.",
-          "requirement1": "",
-          "requirement2": "",
-          "requirement3": "",
-          "requirement4": "",
-          "outro": ""
+          "intro": "Jadikan catatan latihan “{path}” dwibahasa dalam bahasa Mandarin dan Inggris. Pertahankan teks asli dan tambahkan terjemahan yang sesuai setelah setiap paragraf. Edit hanya catatan ini.",
+          "unavailable": "Buka kembali catatan praktek dari daftar pemeriksaan awal.",
+          "retry": "Agen tidak menyelesaikan editing catatan. Kau bisa mengirim sampelnya lagi."
         },
         "steps": {
           "createRecord": {
-            "title": "Buat rekaman pertama Anda",
-            "desc": "Simpan catatan sampel dan belajar di mana menangkap cepat hidup."
+            "title": "Simpan catatan teks",
+            "desc": "Coba sampel atau menggantinya dengan teks Anda sendiri.",
+            "shortTitle": "Tangkap"
           },
           "organizeNote": {
-            "title": "Atur ke dalam catatan",
-            "desc": "Mengubah rekaman itu menjadi catatan terstruktur."
+            "title": "Mengubah rekaman menjadi catatan",
+            "desc": "Gunakan AI untuk membuat catatan Markdown dari catatan yang baru saja kau simpan.",
+            "shortTitle": "Atur"
           },
           "aiPolish": {
-            "title": "Gunakan Agen untuk terjemahan bahasa Latin",
-            "desc": "Gunakan Agen AI untuk mengubah catatan yang baru saja kau atur menjadi versi bilingual."
-          }
-        },
-        "completedStates": {
-          "create-record": {
-            "title": "Rekor pertama Anda disimpan",
-            "desc": "Sekarang kau tahu di mana mereka tinggal."
-          },
-          "organize-note": {
-            "title": "Rekormu sekarang adalah catatan.",
-            "desc": "Selanjutnya, coba gunakan AI untuk merevisi catatan."
-          },
-          "ai-polish": {
-            "title": "Anda menggunakan Agen pada catatan",
-            "desc": "Anda telah menyelesaikan arus dari penangkapan untuk mencatat organisasi ke Agency-dibantu pemrosesan."
+            "title": "Membuat catatan bilingual",
+            "desc": "Kirim sampel dalam percakapan sehingga Agen dapat menyunting catatan yang baru saja Anda buat.",
+            "shortTitle": "Terjemahkan"
           }
         },
         "spotlight": {
           "create-record": {
-            "title": "Ini adalah entri catatan cepat",
-            "desc": "Klik di sini untuk membuka penangkapan teks. Kami akan mempreload rekaman contoh sehingga Anda dapat menyimpannya segera."
+            "title": "Buka penangkapan teks",
+            "desc": "Klik Teks di batang judul. Edit sampelnya, lalu simpan."
           },
           "organize-note": {
-            "title": "Tombol ini mengatur catatan ke dalam catatan",
-            "desc": "Gunakan itu untuk mengubah rekamanmu yang tertangkap menjadi catatan Markdown penuh."
+            "title": "Atur rekamanmu dengan AI",
+            "desc": "Klik Atur Catatan di batang sisi kiri. Rekor yang kau simpan akan dipilih untukmu."
           },
           "ai-polish": {
-            "title": "Gunakan Agen pada catatan Anda hanya dibuat di sini",
-            "desc": "Masukkan sampel cepat ke percakapan dan mengirimkannya. Agen akan menghasilkan versi bilingual berdasarkan catatan saat ini."
+            "title": "Kirim sampel dalam percakapan",
+            "desc": "Sampel muncul ketika masukan obrolan tidak memiliki draft, lampiran, atau referensi. Tinjau dan klik Kirim."
           }
-        }
+        },
+        "progress": "{completed} dari {total} lengkap",
+        "status": {
+          "current": "Berikutnya",
+          "pending": "Ditunda"
+        },
+        "configureModel": "Pilih suatu model obrolan",
+        "modelRequired": "Pilih model obrolan untuk melanjutkan mengorganisir atau menerjemahkan.",
+        "recreateRecord": "Rekam lagi",
+        "recreateNote": "Atur lagi",
+        "artifactMissing": "Isi praktekmu tidak tersedia. Ulangi langkah ini untuk melanjutkan.",
+        "workspaceMismatch": "Isi praktekmu ada di ruang kerja lain. Kembali untuk melanjutkan atau mulai dari sini.",
+        "restartInWorkspace": "Mulai dari sini",
+        "openPracticeFailed": "Tidak bisa membuka langkah ini. Tolong coba lagi.",
+        "dismissHint": "Bubarkan petunjuk",
+        "sampleRecord": "Minggu ini saya ingin menuliskan ide-ide tersebut sebelum saya mencoba menulisnya.\n\nKetika sesuatu datang ke pikiran, saya akan menyimpan satu kalimat dan memilah-milah nanti.\n\nPada hari Jumat saya akan menghabiskan sepuluh menit membaca melalui catatan minggu, mengelompokkan ide-ide terkait, dan mengubah salah satu dari mereka menjadi catatan singkat."
       }
     },
     "unsupportedFile": {
@@ -5618,7 +6108,7 @@
         "accessRepo": "Repositori Akses",
         "loadingSync": "Memuat info sinkronisasi",
         "configSync": "Atur Selaraskan",
-        "newArticle": "Catatan Baru",
+        "newArticle": "Catatan baru",
         "newFolder": "Folder Baru",
         "refresh": "Segarkan",
         "toggleFolders": "Jungkitkan Folder",
@@ -5705,11 +6195,23 @@
         "rag": "Indeks RAG",
         "sync": "Sinkronisasi berkas",
         "wikiWorking": "Kompail isi sumber",
-        "wikiIdle": "Tak ada kompilasi yang berjalan",
         "ragWorking": "Memperbarui indeks",
         "ragIndexed": "Indeks tersedia",
         "ragIdle": "Belum ada indeks",
-        "ragIndexedCount": "Dokumen {count} diindeks"
+        "ragIndexedCount": "Dokumen {count} diindeks",
+        "wikiUpdating": "Terorganisir, memperbaharui",
+        "wikiUnorganized": "Belum terorganisir",
+        "wikiLoading": "Membaca status Wiki",
+        "wikiUnknown": "status Wiki tidak tersedia",
+        "wikiProgress": {
+          "ready": "{kind, select, folder {Sudah ditata: {count}} other {Sudah ditata}}",
+          "stale": "{kind, select, folder {Menunggu pembaruan: {count}} other {Menunggu pembaruan}}",
+          "pending": "{kind, select, folder {Menunggu penataan: {count}} other {Menunggu penataan}}",
+          "failed": "{kind, select, folder {Gagal menata: {count}} other {Gagal menata}}",
+          "updateFailed": "{kind, select, folder {Gagal memperbarui: {count}} other {Gagal memperbarui}}",
+          "unavailable": "{kind, select, folder {Sumber tidak tersedia: {count}} other {Sumber tidak tersedia}}",
+          "archived": "{kind, select, folder {Diarsipkan: {count}} other {Diarsipkan}}"
+        }
       },
       "syncStatus": {
         "loading": "Menyelaraskan",
@@ -5816,7 +6318,11 @@
         "autoCalcEnabled": "Perhitungan vektor otomatis diaktifkan",
         "autoCalcDisabled": "Perhitungan vektor otomatis dinonaktifkan",
         "settingFailed": "Pengaturan gagal",
-        "confirmDeleteVectors": "Anda yakin ingin menghapus vektor untuk berkas {count}?"
+        "confirmDeleteVectors": "Anda yakin ingin menghapus vektor untuk berkas {count}?",
+        "copyPath": "Salin jalur",
+        "copyRelativePath": "Salin Path Relatif",
+        "pathCopied": "Path disalin",
+        "copyPathFailed": "Gagal menyalin path"
       },
       "folderView": {
         "vectorDbNotEnabled": "Basis data ventor tak diaktifkan",
@@ -6148,6 +6654,35 @@
       "builtinDesc": "Pengenalan waktu nyata gratis",
       "model": "Pengenalan Model AI",
       "modelDesc": "Membutuhkan model STT, lebih akurat"
+    },
+    "voiceInput": "Masukan suara",
+    "partialTranscriptSaved": "Transkripsi berhenti. Tinjau transkrip parsial dalam draft Anda sebelum mengirim.",
+    "voiceGesture": "Sentuh untuk merekam atau tahan untuk berbicara",
+    "openingMic": "Memulai microphone",
+    "releaseTranscribe": "Kirim ke translate, geser ke atas untuk membatalkan",
+    "releaseCancel": "Rilis untuk membatalkan, geser kembali untuk menjaga perekaman",
+    "transcribeAndSend": "Translate dan kirim",
+    "pauseRecording": "Jeda perekaman",
+    "resumeRecording": "Lanjutkan merekam",
+    "finishRecording": "Berhenti dan tulis ulang",
+    "readSelection": "Baca pilihan dengan keras",
+    "readDocument": "Baca pilihan atau seluruh dokumen dengan keras",
+    "nothingToRead": "Tidak ada teks untuk dibaca keras-keras",
+    "transcriptionLimit": "Batas NoteGen STT tercapai. Coba lagi nanti atau gunakan modelmu sendiri.",
+    "transcriptionTooLarge": "NoteGen STT mendukung file audio hingga 25 MB.",
+    "playback": {
+      "label": "Merekam pemutaran",
+      "play": "Putar rekaman",
+      "pause": "Jeda perekaman",
+      "progress": "Posisi putar",
+      "elapsed": "{time} elap",
+      "skipBackward": "Kembali {seconds} detik",
+      "skipForward": "Maju {seconds} detik",
+      "options": "Pilihan putar, {rate} ×",
+      "currentSpeed": "Kecepatan putar, {rate} ×",
+      "loading": "Memuat perekaman",
+      "unavailable": "Tak bisa memutar rekaman",
+      "retry": "Muat ulang rekaman"
     }
   },
   "quickRecord": {
@@ -6301,7 +6836,7 @@
       "translate": "Terjemahkan",
       "translateSubtitle": "Terjemahkan ke",
       "quoteToChat": "Kutipan ke Percakapan",
-      "link": "Taut",
+      "link": "Tautan",
       "linkText": "Tampilkan teks",
       "linkTextPlaceholder": "Masukkan teks link",
       "linkUrl": "Alamat tautan",
@@ -6480,7 +7015,7 @@
       "imageUpload": {
         "success": "Upload sukses",
         "saveSuccess": "Simpan sukses",
-        "savePath": "Disimpan ke: {path}",
+        "savePath": "Lokasi penyimpanan: __PATH__",
         "failed": "Gagal menyisipkan gambar"
       },
       "fileInsert": {
@@ -6491,6 +7026,26 @@
         "placeholder": "Masukkan instruksi AI",
         "submit": "Lari"
       }
+    },
+    "diskReload": {
+      "action": "Muat ulang dari disk",
+      "changed": "Berkas ini berubah pada disk. Edits Anda harus disimpan sebelum memuat ulang.",
+      "changedAgain": "Berkas berubah lagi. Tolong konfirmasi versi barunya.",
+      "copy": "Edits Anda disimpan pada tahun {fileName}.",
+      "empty": "Berkas di disk kosong. Memuat ulang akan menghapus teks yang ditampilkan.",
+      "keep": "Pertahankan edits kini",
+      "reload": "Muat Ulang",
+      "unchanged": "Berkas pada disk belum berubah.",
+      "reloaded": "Diulang dari disk.",
+      "busy": "Sebuah penyuntingan atau simpan masih berlangsung. Teks Anda tidak berubah. Coba lagi sebentar lagi.",
+      "collaborating": "Menyelaraskan mengelola dokumen ini selama kolaborasi hidup. Memuat ulang dari disk tidak tersedia.",
+      "copyUnavailable": "Tidak dapat memverifikasi salinan yang disimpan dari edits Anda. Reload dibatalkan.",
+      "failed": "Tidak dapat membaca berkas. Teks Anda tidak berubah. Periksa apakah file itu ada dan berisi UTF-8 teks."
+    },
+    "externalSave": {
+      "title": "Catatan ini berubah pada disk",
+      "description": "Edits-mu disimpan secara terpisah pada tahun {fileName}.",
+      "failed": "Tidak dapat menyimpan catatan ini. Edits Anda tetap terbuka. Periksa akses tulis dan coba lagi."
     }
   },
   "editorWindow": {
@@ -6532,7 +7087,7 @@
     "closeGroup": "Tutup Grup Penyunting",
     "groupActions": "Aksi Grup Penyunting",
     "newTab": "Tab Baru",
-    "newNote": "Catatan Baru",
+    "newNote": "Catatan baru",
     "newRecord": "Rekam Baru",
     "newCanvas": "Kanvas Baru",
     "newBrowser": "Peramban",
@@ -6647,8 +7202,8 @@
       "sessionExpiredHint": "Sinkronisasi otomatis diistirahatkan. Masuk lagi untuk melanjutkan penyelarasan perubahan yang disimpan di perangkat ini.",
       "confirmationRequired": "Pengaturan penyelarasan perlu konfirmasi",
       "confirmationHint": "Konfirmasi koneksi server dan area kerja sebelum memulai sinkronisasi.",
-      "offline": "Menunggu server",
-      "offlineHint": "Server sementara tidak dapat dicapai. Perubahan disimpan di perangkat ini akan terus mensinkronkan ketika koneksi kembali.",
+      "offline": "Perangkat luring",
+      "offlineHint": "Perangkat ini sedang offline. Perubahan disimpan akan sinkronisasi ketika menghubungkan kembali.",
       "statusUnavailable": "Status penyelarasan tidak tersedia",
       "statusUnavailableHint": "Kami tidak dapat mengkonfirmasi bahwa semua perubahan telah sinkronisasi. Coba atau periksa koneksi dalam konfigurasi sync.",
       "attentionRequired": "Beberapa item sinkronisasi perlu perhatian",
@@ -6667,8 +7222,15 @@
       "signInAgain": "Masuk lagi",
       "viewStatus": "Lihat status sinkronisasi",
       "syncNow": "Selaraskan sekarang",
-      "preparing": "Menyiapkan sinkronisasi"
-    }
+      "preparing": "Menyiapkan sinkronisasi",
+      "serverInstanceChanged": "Instansi server berubah",
+      "serverInstanceChangedHint": "Buka pengaturan Penyelarasan, pastikan apakah server direset atau diganti, kemudian menyambung kembali.",
+      "protocolMismatch": "Protokol sinkronisasi tidak kompatibel",
+      "protocolMismatchHint": "Update NoteGen atau server Anda ke versi yang kompatibel, kemudian jalankan cek lagi.",
+      "realtimeFallback": "Alamat koneksi real-time tidak valid. Sinkronisasi berlanjut melalui pemeriksaan periodik."
+    },
+    "enableSync": "Atur sinkronisasi",
+    "details": "Selaraskan rincian"
   },
   "quickRecordWindow": {
     "loadError": "Tak bisa memuat pengaturan penangkapan. Silakan coba lagi.",
@@ -6676,25 +7238,35 @@
     "retry": "Coba lagi"
   },
   "editorImage": {
-    "changedOnDisk": "Gambar telah diperbarui oleh operasi lain atau sync. Buka kembali sebelum menyunting dan menyimpan lagi."
+    "changedOnDisk": "Gambar telah diperbarui oleh operasi lain atau sync. Buka kembali sebelum menyunting dan menyimpan lagi.",
+    "crop": "Pangkas",
+    "applyCrop": "Terapkan pemangkasan",
+    "moreTools": "Lebih banyak alat gambar",
+    "rotate": "Putar",
+    "flipHorizontal": "Balik horisontal",
+    "flipVertical": "Balik vertikal",
+    "reset": "Atur ulang",
+    "preview": "Pratinjau gambar",
+    "loadError": "Tak bisa memuat gambar",
+    "saveError": "Tak bisa menyimpan gambar"
   },
   "wiki": {
     "title": "Dasar Pengetahuan",
-    "description": "Material terorganisir ke dalam berkas Markdown dengan LLM Wiki. Aktifkan pencarian semantik RAG secara terpisah ketika koleksi Anda tumbuh.",
+    "description": "Mengatur catatan ke Markdown file dengan LLM Wiki. Aktifkan RAG pencarian semantik terpisah ketika koleksi Anda tumbuh.",
     "open": "Buka folder Wiki",
     "enabled": "Aktifkan LLM Wiki",
     "model": "Model organisasi",
     "modelDescription": "Gunakan model primer secara baku, atau pilih sebuah model yang didedikasikan.",
     "inheritModel": "Gunakan model primer",
     "scopeTitle": "Scope sumber",
-    "scopeDescription": "Pilih material untuk diorganisir AI. Setelah dimulai, isi baru dan edits perbarui Wiki secara otomatis.",
+    "scopeDescription": "Pilih catatan atau folder untuk diorganisir. Setelah dimulai, catatan baru dan diedit diperbarui Wiki secara otomatis.",
     "scopeKind": "Tipe sumber",
     "scopeItem": "Pilih bahan",
     "scopeSearch": "Bahan penyaring",
     "addScope": "Tambah ke scope",
     "removeScope": "Hapus dari scope",
     "scopeEmpty": "Tidak ada bahan yang dipilih",
-    "scopeEmptyDescription": "Tambahkan folder, catatan, tag rekaman, atau kanvas, kemudian mulai mengorganisir.",
+    "scopeEmptyDescription": "Tambahkan catatan atau folder, kemudian mulai mengorganisir.",
     "start": "Mulai mengorganisir",
     "refreshEstimate": "Estimasi ulang",
     "estimate": "{count} sumber, sekitar {tokens} token masukan",
@@ -6758,7 +7330,7 @@
       "WIKI_INVALID_RESPONSE": "Model mengembalikan format yang tidak valid. Coba lagi atau pilih model lain.",
       "WIKI_MODEL_NOT_CONFIGURED": "Atur model utama atau organisasi dulu.",
       "WIKI_OUTPUT_TRUNCATED": "Keluaran model dipotong. Coba atau atur batas keluaran.",
-      "WIKI_EMPTY_SOURCE": "Sumber tak memuat teks untuk diorganisir.",
+      "WIKI_EMPTY_SOURCE": "Melewati sumber ini karena tidak berisi teks.",
       "WIKI_SOURCE_CHANGED": "Sumber berubah dan menunggu reorganisasi.",
       "WIKI_SUMMARY_TOO_LARGE": "Ringkasan sumber terlalu besar. Atur model dan coba lagi.",
       "WIKI_TOPIC_TOO_LARGE": "Topik ini melebihi kapasitas model.",
@@ -6767,28 +7339,34 @@
       "WIKI_FILE_EDITED": "Berkas Wiki ini diedit secara manual. Organisasi otomatis telah menyimpan perubahan Anda. Untuk membuatnya lagi, klik kanan-file Wiki dan pilih Reorganisasi. Berkas yang ada akan didukung terlebih dahulu.",
       "WIKI_FILE_DELETED": "Berkas Wiki ini telah dihapus, jadi organisasi telah berhenti. Pilih sumbernya lagi atau gunakan Reorganisasi untuk membuatnya lagi.",
       "WIKI_SYNC_DEVICE_UNAVAILABLE": "Identifier perangkat tidak tersedia. Buka kembali aplikasi dan coba lagi.",
-      "WIKI_INVALID_MARKDOWN_METADATA": "Metadata sumber atau penanda daerah dalam berkas Wiki telah berubah. Berkas asli telah disimpan. Gunakan Reorganisasi dalam menu berkas untuk mendukung isi kini dan hasilkan lagi."
+      "WIKI_INVALID_MARKDOWN_METADATA": "Metadata sumber atau penanda daerah dalam berkas Wiki telah berubah. Berkas asli telah disimpan. Gunakan Reorganisasi dalam menu berkas untuk mendukung isi kini dan hasilkan lagi.",
+      "WIKI_UNSUPPORTED_SCOPE": "Pilih catatan atau folder sebagai sumber Wiki.",
+      "WIKI_SYNC_INCOMPLETE": "Tunggu Wiki sync untuk menyelesaikan sebelum mengorganisir sumber.",
+      "WIKI_SYNC_FILE_CONFLICT": "Salinan lokal dan jauh berbeda. Selesaikan catatan yang terdaftar dalam sinkronisasi berkas, kemudian coba lagi.",
+      "WIKI_SYNC_TRANSFER_FAILED": "Beberapa file Wiki tidak dapat disinkronkan.",
+      "WIKI_SYNC_ACCESS_REVOKED": "Akun anda tidak lagi memiliki akses ke area kerja ini.",
+      "WIKI_SYNC_PROTOCOL_INCOMPATIBLE": "Protokol sinkronisasi tidak kompatibel. Periksa versi NoteGen dan layanan sinkronisasi."
     },
-    "syncFailed": "Berkas Wiki tidak dapat disimpan",
-    "retrySync": "Coba lagi menyimpan",
+    "syncFailed": "Sinkronisasi Wiki gagal",
+    "retrySync": "Coba sync",
     "wikiTitle": "LLM Wiki",
     "defaultMode": "Pendekatan bawaan",
     "optionalMode": "Peningkatan opsional",
     "sharedMode": "Pengaturan bersama",
-    "wikiDescription": "Gunakan model obrolan anda untuk mengorganisir material ke dalam ringkasan Markdown dan catatan topik, dimutakhirkan sebagai perubahan materi. Tidak ada model embedding yang diperlukan.",
+    "wikiDescription": "Gunakan model obrolan Anda untuk mengorganisir catatan ke Markdown rangkuman dan topik catatan yang update dengan aslinya. Tidak diperlukan model embedding.",
     "folderManagementHint": "Buka folder di pohon berkas untuk mengelola organisasi Wiki dalam rinciannya.",
     "wikiAdvanced": "Pengaturan dan tugas tingkat lanjut Wiki",
     "outputLanguage": "Bahasa Wiki",
     "outputLanguageDescription": "Default bagi bahasa antar muka ketika organisasi pertama dimulai. Mengubah itu mengatur ulang material yang dipilih.",
     "failedTasks": "{count} tugas gagal. Ekspansi pengaturan canggih untuk melihat mengapa.",
     "chatSettingsTitle": "Materi dan obrolan",
-    "chatSettingsDescription": "Tipe sumber dan pengecualian mempengaruhi organisasi Wiki dan pengambilan RAG secara otomatis menggunakan materi dalam percakapan dikendalikan secara terpisah.",
+    "chatSettingsDescription": "Wiki organisasi menggunakan catatan aktif dan menghormati pengecualian jalur. RAG dapat mengambil catatan aktif, catatan, dan kanvas. Penggunaan otomatis dari materi dalam percakapan dikendalikan secara terpisah.",
     "chatAdvanced": "Strategi pengambilan dan pengecualian",
     "topicTask": "Organisasi Topik",
     "sourceTask": "Organisasi sumber",
     "folder": {
       "title": "Ruang pengetahuan Wiki",
-      "description": "AI mengorganisir material yang dipilih ke dalam nota Markdown terkait. Kelola lingkup sumber dalam folder asli.",
+      "description": "Ramban ringkasan dan topik, pilih sumber, dan ikuti perkembangan kompilasi.",
       "outputLabel": "Pengetahuan terorganisir",
       "overviewTitle": "Tampilan ruang Wiki",
       "overviewDescription": "Jumlah ini mencakup seluruh Wiki. Summer sumber melestarikan titik kunci, sementara catatan topik membawa pengetahuan dari berbagai sumber bersama-sama. Keduanya tetap biasa Markdown berkas.",
@@ -6808,8 +7386,109 @@
       "pendingTasks": "Menunggu dan memproses",
       "failedTasks": "Gagal tugas",
       "scopeTitle": "Kelola sumber dalam folder mereka",
-      "scopeDescription": "Termasuk material asli dari Wiki dalam rincian folder. Folder ini menyimpan hasil terorganisasi dan tidak pernah digunakan sebagai sumber lagi."
-    }
+      "scopeDescription": "Termasuk material asli dari Wiki dalam rincian folder. Folder ini menyimpan hasil terorganisasi dan tidak pernah digunakan sebagai sumber lagi.",
+      "maintenanceSettings": "Pengaturan Pemeliharaan",
+      "graph": {
+        "title": "Graf pengetahuan",
+        "topics": "Topik",
+        "sources": "Sumber",
+        "topic": "Topik",
+        "source": "Sumber",
+        "relatedSources": "Sumber Cited ({count})",
+        "relatedTopics": "Topik terkait ({count})",
+        "summaryHeading": "Ringkasan",
+        "summaryLoading": "Memuat ringkasan",
+        "noSummary": "Tidak ada ringkasan yang tersedia.",
+        "summaryError": "Tidak dapat memuat ringkasan.",
+        "expandSummary": "Tampilkan ringkasan lengkap",
+        "collapseSummary": "Ringkasan collapse",
+        "noRelatedSources": "Topik ini tidak memiliki sumber yang disebutkan.",
+        "noRelatedTopics": "Tidak ada topik yang menyebutkan sumber ini.",
+        "previousNode": "Kembali ke titik sebelumnya",
+        "chooseTopic": "Pilih topik",
+        "selectedTopic": "Topik yang dipilih: {title}",
+        "allTopics": "Semua topik",
+        "searchTopics": "Cari topik berdasarkan judul atau tapak",
+        "showMore": "Tampilkan lebih banyak",
+        "noTopicsFound": "Topik tidak ditemukan",
+        "links": "Koneksi: {count, number}",
+        "openTopic": "Baca topik",
+        "openSummary": "Baca ringkasan",
+        "fit": "Tampilkan grafik lengkap",
+        "fitView": "Cocok untuk melihat",
+        "zoomIn": "Perbesar",
+        "zoomOut": "Perkecil",
+        "close": "Tutup rincian titik",
+        "empty": "Mengatur sumber Anda untuk melihat bagaimana mereka terhubung ke topik.",
+        "loading": "Memuat grafik pengetahuan 1f",
+        "loadError": "Tidak dapat memuat grafiknya",
+        "retry": "Coba lagi"
+      },
+      "sync": {
+        "label": "Status penyelarasan",
+        "local": "Hanya lokal",
+        "localDescription": "Wiki ini disimpan di ruang kerja lokal.",
+        "unknown": "Belum ada status sinkronisasi",
+        "idle": "Selaraskan menganggur",
+        "manual": "Sinkronisasi manual",
+        "waiting": "Menunggu untuk sinkronisasi",
+        "syncing": "Menyinkronkan",
+        "failed": "Selaraskan gagal",
+        "synced": "Tersinkron",
+        "lastCheck": "Terakhir diperiksa {time}"
+      },
+      "player": {
+        "disabled": "Perawatan otomatis mati",
+        "ready": "Siap untuk memulai",
+        "paused": "Pemeliharaan dihentikan",
+        "idle": "Menunggu perubahan sumber",
+        "completed": "Selesai mengorganisir",
+        "needsAttention": "Tugas yang perlu diperhatikan: {count, number}",
+        "retryResumesQueue": "Mencoba atau membangun kembali tugas secara otomatis.",
+        "queued": "Menunggu untuk mengorganisir",
+        "configure": "Atur perawatan",
+        "queue": "Antrian",
+        "issues": "Masalah",
+        "clear": "Tidak ada masalah untuk diselesaikan"
+      },
+      "openIndex": "Indeks terbuka",
+      "selectSources": "Pilih sumber",
+      "noMatchingSources": "Tidak ada sumber yang cocok",
+      "emptySelection": "Belum ada sumber yang memenuhi syarat dalam pemilihan ini.",
+      "files": "Isi folder",
+      "backups": "Backup",
+      "upFolder": "Folder induk",
+      "emptyFolder": "Folder ini kosong",
+      "emptyResults": "Belum ada butir yang ditampilkan",
+      "progress": "Sumber tertata: {ready, number} · Menunggu: {pending, number} · Gagal: {failed, number}",
+      "workingOn": "Bekerja pada {title}",
+      "issues": "Butuh perhatian",
+      "showMore": "Tampilkan lebih banyak"
+    },
+    "retryAll": "Coba lagi semua",
+    "originalEvidence": "Sumber asli",
+    "compiledAt": "Wiki diperbarui {date}",
+    "sourceUpdatedAt": "Sumber diperbarui {date}",
+    "syncProgress": "Memeriksa {checked} dari {total} berkas",
+    "syncInProgress": "Menyelaraskan Wiki",
+    "syncWaiting": "Menunggu sinkronisasi Wiki",
+    "syncMissingPages": "Beberapa berkas Wiki hilang atau tidak dapat dibaca. Coba lagi ketika berkas tersedia.",
+    "syncManual": "Pengunduhan otomatis Wiki mati.",
+    "syncNow": "Selaraskan Wiki",
+    "includeAndOrganize": "Sertakan dan atur",
+    "showingLastResult": "Versi terakhir yang dikompile masih tersedia.",
+    "backupAndRebuild": "Mundur dan atur ulang",
+    "folderManagementMobileHint": "Dalam Menulis, membuka folder sumber dan tekan LLM Wiki di samping ruas pencarian untuk memasukkannya dan mulai mengorganisir.",
+    "relatedEmpty": "Belum ada berkas Wiki yang terhubung dengan sumber ini.",
+    "relatedPending": "Sumber ini dalam antrian. Itu Wiki file akan muncul di sini ketika siap.",
+    "relatedFailed": "Sumber ini tidak dapat terorganisir. Pengaturan Dasar Pengetahuan Terbuka untuk melihat alasan dan coba lagi.",
+    "citation": {
+      "title": "Ujiannya [{number}]",
+      "excerpts": "Kutipan dari sumber ini tentang topik ini",
+      "unavailable": "Tak ada kutipan pendukung yang tersedia.",
+      "openSummary": "Ringkasan open source"
+    },
+    "waitingForSource": "Menunggu “{source}” untuk menyelesaikan pengorganisasian."
   },
   "common": {
     "noteGenFree": "Bebas",
@@ -6868,5 +7547,129 @@
     "warning": "Peringatan",
     "info": "Informasi",
     "configureSync": "Atur Selaraskan"
+  },
+  "scheduleRun": {
+    "modelUnavailable": "Model untuk tugas ini tidak tersedia. Sunting tugas untuk memilih model lain.",
+    "webUnavailable": "Pencarian web tidak aktif untuk model ini. Periksa pengaturan modelnya.",
+    "invalidOutput": "Folder atau templat tak tersedia. Periksa pengaturan keluaran tugas.",
+    "noSearch": "Pencarian web tidak berhasil. Tidak ada catatan yang diciptakan.",
+    "noteFailed": "Tidak bisa menyimpan catatan. Laporannya masih dalam percakapan.",
+    "autoPaused": "Tugas berhenti setelah tiga kegagalan beruntun.",
+    "scheduled": "Eksekusi otomatis",
+    "preview": "Uji coba",
+    "manual": "Eksekusi manual",
+    "previewDone": "Pratilik selesai. Tak ada catatan yang disimpan secara otomatis.",
+    "goalReached": "Kondisi berhenti bertemu",
+    "completed": "Selesai",
+    "empty": "Tidak ada pembaruan",
+    "running": "Berjalan",
+    "stopped": "Dihentikan",
+    "interrupted": "Pelarian terakhir terganggu. Pilih Jalankan sekarang dari menu tugas untuk mencoba lagi.",
+    "failed": "Eksekusi gagal",
+    "range": "{first} – {last}",
+    "emptyRuns": "Eksekusi tanpa pembaruan: {count, number}",
+    "openChat": "Lihat obrolan",
+    "openNote": "Buka catatan",
+    "useHistory": "Periksa riwayat obrolan nanti untuk hasil tugas.",
+    "saved": "Disimpan ke {path}",
+    "saveAs": "Simpan pratinjau ke {path}"
+  },
+  "scheduleSettings": {
+    "title": "Pengaturan bawaan tugas",
+    "description": "Aplikasi ke tugas-tugas baru di perangkat ini. Tugas yang ada menjaga pengaturan mereka.",
+    "saveFailed": "Tak bisa menyimpan default tugas. Coba lagi.",
+    "summary": "30 hari terakhir · Eksekusi: {runs, number} · Berhasil: {successful, number} · Catatan dibuat: {notes, number}",
+    "tokens": "Token yang dilaporkan: {count, number}",
+    "statsFailed": "Jalankan statistik selama 30 hari terakhir tidak tersedia."
+  },
+  "initialSetup": {
+    "back": "Kembali",
+    "steps": {
+      "workspace": "Ruang kerja",
+      "model": "Model AI",
+      "knowledge": "Basis pengetahuan",
+      "sync": "Metode penyelarasan"
+    },
+    "welcome": {
+      "title": "Tangkap dulu, atur nanti.",
+      "description": "Mencatat sebuah ide, lalu gunakan AI untuk mengubahnya menjadi sebuah catatan.",
+      "capture": "Mulai merekam",
+      "practice": "Coba panduannya",
+      "continuePractice": "Lanjutkan panduan",
+      "viewPractice": "Melihat kemajuan",
+      "enterApp": "Buka aplikasi",
+      "enter": "Buka area kerja",
+      "close": "Tutup panduan",
+      "preferences": "Pengaturan opsional",
+      "defaultFolder": "Folder bawaan",
+      "noModel": "Tidak ada model yang dipilih"
+    },
+    "workspace": {
+      "title": "Kemana catatanmu harus pergi?",
+      "description": "NoteGen menyimpan Markdown file di sini. Gunakan lokasi baku atau buka folder yang telah memuat catatan Anda.",
+      "default": "Gunakan area kerja baku",
+      "defaultDescription": "Mulailah menulis di folder NoteGen set untukmu.",
+      "custom": "Membuka folder lokal",
+      "customDescription": "Gunakan folder dan catatan yang sudah Anda miliki.",
+      "location": "Dimana catatan Anda disimpan",
+      "notSelected": "Tidak ada folder yang dipilih",
+      "browse": "Pilih folder",
+      "chooseFolder": "Pilih folder area kerja",
+      "unsupportedDirectory": "Folder ini tidak dapat digunakan secara langsung. Pilih folder lokal yang dapat diakses atau gunakan area kerja baku.",
+      "invalidDirectory": "Pilih folder yang valid. Folder link simbolik tidak didukung.",
+      "failed": "Tidak dapat menggunakan area kerja ini. Coba lagi atau pilih area kerja baku.",
+      "changeFolder": "Ubah",
+      "apply": "Gunakan area kerja ini"
+    },
+    "model": {
+      "title": "Pilih suatu model obrolan",
+      "description": "Gunakan model ini untuk percakapan dan untuk mengubah penangkapanmu menjadi catatan.",
+      "chatHint": "Pilih model AI untuk mulai mengobrol.",
+      "chatAction": "Pilih sebuah model",
+      "save": "Gunakan model ini",
+      "choose": "Pilih bagaimana menata suatu model",
+      "free": "Model bawaan NoteGen",
+      "freeDescription": "Tidak perlu kunci API. Ketika tunjangan harian habis, NoteGen switch ke model fallback.",
+      "custom": "Hubungkan model Anda sendiri",
+      "customDescription": "Pilih penyedia atau hubungkan suatu model lokal.",
+      "settingsSavedFocusedHint": "Pengaturan penyedia disimpan secara otomatis. Pilih model obrolan, lalu pilih Gunakan model ini.",
+      "saveFailed": "Tidak dapat menyimpan konfigurasi model. Tolong coba lagi."
+    },
+    "knowledge": {
+      "title": "Pilih fitur dasar pengetahuan",
+      "description": "Anda dapat mengubah pilihan ini kapan saja dalam mendapatkan mulai panduan.",
+      "ragDescription": "Menggunakan model embedding untuk mengindek sumber Anda dan menemukan materi terkait dengan makna.",
+      "save": "Simpan pengaturan",
+      "loadFailed": "Tidak dapat memuat pengaturan dasar pengetahuan.",
+      "saveFailed": "Tidak dapat menyimpan pengaturan dasar pengetahuan. Tolong coba lagi.",
+      "retry": "Coba lagi",
+      "disabled": "Dinonaktifkan"
+    },
+    "sync": {
+      "title": "Bagaimana Anda ingin menyelaraskan?",
+      "description": "Simpan catatan Anda pada perangkat ini atau hubungkan layanan untuk melanjutkan menulis pada yang lain.",
+      "remoteTitle": "Selaraskan di perangkat",
+      "remoteDescription": "Gunakan penyimpanan awan atau hubungkan layanan Anda sendiri.",
+      "done": "Selesai",
+      "settingsSavedHint": "Atur koneksi, kemudian konfirmasi untuk mengaktifkan sinkronisasi.",
+      "loadFailed": "Tak bisa memuat pengaturan sinkronisasi. Tolong buka kembali langkah ini.",
+      "connectionFailed": "Tak bisa menyambung. Periksa alamat, kredensial, dan jaringan.",
+      "activationFailed": "Penyelarasan belum diaktifkan. Buka tugas sinkronisasi untuk memeriksanya.",
+      "selfHostedSetupLaterHint": "Kemajuan penataan sinkronisasi Anda disimpan. Anda dapat memasukkan NoteGen sekarang dan melanjutkan dari pengaturan Penyelarasan nanti.",
+      "cloudWorkspaceRequired": "Pindahkan atau tukar area kerja kini ke folder awan yang dipilih sebelum mengaktifkan sinkronisasi.",
+      "taskHint": "Tugas sinkronisasi sedang berjalan atau menunggu masukan Anda. Anda dapat meninggalkan setup dan kembali ke kemajuan nanti.",
+      "categories": {
+        "local": {
+          "title": "Simpan catatan pada perangkat ini",
+          "description": "Simpan catatan di area kerja Anda saat ini."
+        }
+      },
+      "useLocal": "Pindah ke lokal saja"
+    },
+    "reopen": {
+      "title": "Memulai",
+      "description": "Praktek menangkap dan mengorganisir catatan, atau menyesuaikan ruang kerja Anda, model obrolan, dasar pengetahuan, dan pengaturan sinkronisasi.",
+      "action": "Buka panduan"
+    }
   }
 }
