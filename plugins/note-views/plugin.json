@@ -1,0 +1,114 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.note-views",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.note-views.open",
+    "onCommand:top.notegen.note-views.filter",
+    "onCommand:top.notegen.note-views.save",
+    "onCommand:top.notegen.note-views.load",
+    "onCommand:top.notegen.note-views.remove",
+    "onCommand:top.notegen.note-views.visit",
+    "onCommand:top.notegen.note-views.refresh",
+    "onCommand:top.notegen.note-views.page",
+    "onCommand:top.notegen.note-views.more"
+  ],
+  "permissions": {
+    "notes.list": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.list%"
+    },
+    "notes.read": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.read%"
+    },
+    "notes.open": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.open%"
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.note-views.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.note-views.filter",
+        "title": "%command.filter%"
+      },
+      {
+        "id": "top.notegen.note-views.save",
+        "title": "%command.save%"
+      },
+      {
+        "id": "top.notegen.note-views.load",
+        "title": "%command.load%"
+      },
+      {
+        "id": "top.notegen.note-views.remove",
+        "title": "%command.remove%"
+      },
+      {
+        "id": "top.notegen.note-views.visit",
+        "title": "%command.visit%"
+      },
+      {
+        "id": "top.notegen.note-views.refresh",
+        "title": "%command.refresh%"
+      },
+      {
+        "id": "top.notegen.note-views.page",
+        "title": "%command.page%"
+      },
+      {
+        "id": "top.notegen.note-views.more",
+        "title": "%command.more%"
+      }
+    ],
+    "views": [
+      {
+        "id": "top.notegen.note-views.view",
+        "title": "%tabTitle%",
+        "location": "editor-tab",
+        "icon": "table-2"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.note-views.folder",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%folder.title%",
+        "description": "%folder.description%",
+        "default": "Notes",
+        "maxLength": 500,
+        "permissionPaths": [
+          "notes.list",
+          "notes.read",
+          "notes.open"
+        ]
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/note-views",
+  "license": "GPL-3.0-or-later"
+}

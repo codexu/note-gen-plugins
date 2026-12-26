@@ -1,0 +1,16 @@
+{
+  "language": "zh-CN",
+  "folderError": "请选择已存在的术语目录，并同时授予列出和读取权限。",
+  "name": "项目术语库",
+  "description": "从已保存的 Markdown 中查找术语定义，自选片段引用到聊天中。",
+  "hint": "在聊天输入框输入 /，从「插件引用」中选择「项目术语库」。",
+  "long": "请将检索词控制在 500 字符以内。",
+  "empty": "没有匹配项，请检查术语目录、关键词和笔记是否已保存。",
+  "truncated": "仅检索了部分内容，请缩小目录或使用更具体的关键词。",
+  "command.lookup": "项目术语库",
+  "permission.chat.context.provide": "仅接收你主动提交的检索词，提供可选引用。",
+  "permission.notes.list": "列出所选术语目录中已保存的 Markdown 文件。",
+  "permission.notes.read": "在该目录中查找与术语匹配的原文。",
+  "setting.title": "术语目录",
+  "setting.description": "授权时选择术语目录，移动后请重新核对目录授权。"
+}

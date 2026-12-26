@@ -1,0 +1,19 @@
+{
+  "name": "Quick Capture",
+  "description": "Preview and append ideas, tasks or selected text to an inbox, daily note or heading.",
+  "language": "en",
+  "command.open": "Quick capture",
+  "command.selection": "Capture selection",
+  "command.preview": "Preview capture",
+  "command.commit": "Confirm capture",
+  "command.back": "Edit capture",
+  "permission.notes.read": "Read Markdown notes inside the approved folder.",
+  "permission.notes.write": "Create or append to the target note after confirmation.",
+  "permission.editor.read": "Read a selection when you choose Capture selection.",
+  "inbox.title": "Inbox path",
+  "inbox.description": "Use a Markdown path inside the approved folder.",
+  "daily.title": "Daily path",
+  "daily.description": "Match any custom Daily Notes path. Supports {{year}}, {{month}}, {{day}} and {{date}}.",
+  "zone.title": "Journal time zone",
+  "zone.description": "Use system or an IANA time zone such as Asia/Shanghai."
+}

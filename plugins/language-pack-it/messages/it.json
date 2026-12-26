@@ -818,7 +818,6 @@
         "viewFailed": "Incapace di aprire la vista del plugin",
         "retry": "Recuperare",
         "empty": "Nessun contenuto",
-        "chat": "Chat con IA",
         "editor": "Editore",
         "closeView": "Chiudere {name}",
         "close": "Chiudere",
@@ -1170,7 +1169,6 @@
         "description": "Scegli dove appare questo plugin su questo dispositivo. Le modifiche si applicano immediatamente. Le voci di inserimento conservano il plugin e i suoi dati; i comandi rimangono disponibili nella tavolozza dei comandi.",
         "locations": {
           "left-sidebar": "Tavole laterali sinistra",
-          "right-sidebar": "Tavole della barra laterale destra",
           "editor-tab": "Schede dell’editor",
           "file/context": "Menù contestuale di file",
           "editor/context": "Menù contestuale dell’editore",

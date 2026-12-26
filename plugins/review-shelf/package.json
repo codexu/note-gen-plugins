@@ -1,0 +1,22 @@
+{
+  "name": "@notegen/plugin-review-shelf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Schedule spaced reviews and keep your progress when notes move within the chosen folder.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "notegen-plugin dev",
+    "build": "tsc -p tsconfig.json --noEmit && notegen-plugin build",
+    "plugin:pack": "notegen-plugin pack",
+    "validate": "tsc -p tsconfig.json --noEmit && notegen-plugin validate"
+  },
+  "notegen": {
+    "source": "src/main.ts"
+  },
+  "devDependencies": {
+    "@notegen/plugin-api": "workspace:^0.1.15",
+    "@notegen/plugin-cli": "workspace:^0.1.15",
+    "typescript": "^5.8.3"
+  }
+}

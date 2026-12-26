@@ -1,0 +1,98 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.markdown-inspector",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.markdown-inspector.open",
+    "onCommand:top.notegen.markdown-inspector.visit",
+    "onCommand:top.notegen.markdown-inspector.preview",
+    "onCommand:top.notegen.markdown-inspector.apply",
+    "onCommand:top.notegen.markdown-inspector.back",
+    "onCommand:top.notegen.markdown-inspector.refresh",
+    "onCommand:top.notegen.markdown-inspector.page"
+  ],
+  "permissions": {
+    "editor.read": {
+      "scope": "active-editor",
+      "description": "%permission.editor.read%"
+    },
+    "editor.write": {
+      "scope": "active-editor",
+      "description": "%permission.editor.write%",
+      "optional": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.markdown-inspector.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.visit",
+        "title": "%command.visit%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.preview",
+        "title": "%command.preview%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.apply",
+        "title": "%command.apply%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.back",
+        "title": "%command.back%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.refresh",
+        "title": "%command.refresh%"
+      },
+      {
+        "id": "top.notegen.markdown-inspector.page",
+        "title": "%command.page%"
+      }
+    ],
+    "views": [
+      {
+        "id": "top.notegen.markdown-inspector.view",
+        "title": "%tabTitle%",
+        "location": "left-sidebar",
+        "icon": "list"
+      }
+    ],
+    "menus": [
+      {
+        "location": "editor/context",
+        "command": "top.notegen.markdown-inspector.open",
+        "when": "editor == markdown"
+      },
+      {
+        "location": "editor/toolbar",
+        "command": "top.notegen.markdown-inspector.open",
+        "when": "editor == markdown",
+        "icon": "list"
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/markdown-inspector",
+  "license": "GPL-3.0-or-later"
+}

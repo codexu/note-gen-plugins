@@ -818,7 +818,6 @@
         "viewFailed": "Incapaz de abrir la vista del plugin",
         "retry": "Retrocedimiento",
         "empty": "Aún no hay contenido.",
-        "chat": "Chat con IA",
         "editor": "Editor",
         "closeView": "Cerca {name}",
         "close": "Cerca",
@@ -1170,7 +1169,6 @@
         "description": "Elija dónde aparece este plugin en este dispositivo. Los cambios se aplican inmediatamente. Las entradas de ocultación guardan el plugin y sus datos; los comandos permanecen disponibles en la paleta de comandos.",
         "locations": {
           "left-sidebar": "pestañas de barra lateral izquierda",
-          "right-sidebar": "pestañas derechas de barra lateral",
           "editor-tab": "Fichas de editor",
           "file/context": "Menú contextual del archivo",
           "editor/context": "Menú contextual del editor",

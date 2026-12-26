@@ -818,7 +818,6 @@
         "viewFailed": "Tak bisa membuka tilikan plugin",
         "retry": "Coba lagi",
         "empty": "Belum ada isi",
-        "chat": "Percakapan AI",
         "editor": "Penyunting",
         "closeView": "Tutup {name}",
         "close": "Tutup",
@@ -1170,7 +1169,6 @@
         "description": "Pilih di mana plugin ini muncul pada perangkat ini. Perubahan berlaku seketika. Masukan yang menyembunyikan menyimpan plugin dan datanya; perintah tetap tersedia dalam palet perintah.",
         "locations": {
           "left-sidebar": "Tab batang sisi kiri",
-          "right-sidebar": "Tab bilah sisi kanan",
           "editor-tab": "Tab penyunting",
           "file/context": "Menu konteks berkas",
           "editor/context": "Menu konteks penyunting",

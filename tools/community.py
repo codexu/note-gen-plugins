@@ -159,6 +159,8 @@ def download(url, target):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument('--offline-packages', type=Path, help='Rehearse locally with <plugin-id>-<version>.notegen-plugin files. Never download missing archives.')
+    parser.add_argument('--review-summary', help='Write a Markdown summary for reviewer inspection')
     parser.add_argument('--registry', default='community/registry.json')
     parser.add_argument('--previous-registry')
     parser.add_argument('--base-ref')
@@ -185,6 +187,10 @@ def main():
     artifacts = Path(args.artifacts)
     artifacts.mkdir(parents=True, exist_ok=True)
     result = {'schemaVersion': 1, 'publishers': data['publishers'], 'plugins': []}
+    summary = ['## Community package review', '', 'Only verified archives inspected in this run are shown.', '']
+    if args.offline_packages:
+        summary.append('Offline rehearsal only. Release asset URLs have not been fetched.')
+        result['offlinePreview'] = True
     with tempfile.TemporaryDirectory(prefix='notegen-community-') as temp:
         for plugin in data['plugins']:
             publisher = next(p for p in data['publishers'] if p['id'] == plugin['publisherId'])
@@ -207,7 +213,16 @@ def main():
                     continue
                 name = f"{plugin['id']}-{release['version']}.notegen-plugin"
                 target = artifacts / name
-                download(release['packageUrl'], target)
+                if args.offline_packages:
+                    source = args.offline_packages / name
+                    require(source.is_file() and not source.is_symlink() and source.stat().st_size <= MAX_PACKAGE,
+                            'Missing or invalid offline archive: ' + name)
+                    with source.open('rb') as package, target.open('xb') as staged:
+                        payload = package.read(MAX_PACKAGE + 1)
+                        require(len(payload) <= MAX_PACKAGE, 'Package exceeds 20 MiB')
+                        staged.write(payload)
+                else:
+                    download(release['packageUrl'], target)
                 require(hashlib.sha256(target.read_bytes()).hexdigest() == release['packageSha256'], 'Package digest mismatch: ' + name)
                 key = next(k for k in [publisher, *publisher.get('previousKeys', [])] if k['keyId'] == release['publisherKeyId'])
                 key_path = Path(temp) / 'publisher.json'
@@ -221,10 +236,20 @@ def main():
                 require(manifest.get('repository') == plugin['repository'], 'Manifest repository differs from registration')
                 require(manifest.get('license'), 'Manifest must declare a license')
                 require(manifest['platforms'] == ['desktop'], 'Only desktop plugins can be submitted')
+                names = sorted(manifest['permissions'])
+                baseline = old.get('permissions') if old else ([] if not base_plugin else None)
+                changed = sorted(set(names) - set(baseline)) if baseline is not None else None
+                summary.extend([f"### {plugin['id']} {release['version']}",
+                                'Declared permissions — ' + (', '.join(names) or 'none'),
+                                'New permissions — ' + ((', '.join(changed) or 'none') if changed is not None else 'compare with the last trusted index'),
+                                'Review all outbound destinations, credential use, background jobs and remote retention.', ''])
                 latest = latest or manifest
                 releases.append({**release, 'minAppVersion': manifest['minAppVersion'], 'apiVersion': manifest['apiVersion'],
                                  'platforms': manifest['platforms'], 'permissions': sorted(manifest['permissions'])})
             result['plugins'].append({**plugin, 'manifest': latest, 'releases': releases})
+    if args.review_summary:
+        with Path(args.review_summary).open('a', encoding='utf-8') as report:
+            report.write('\n'.join(summary) + '\n')
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('x') as f:

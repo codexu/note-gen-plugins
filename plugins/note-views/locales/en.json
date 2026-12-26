@@ -1,0 +1,20 @@
+{
+  "tabTitle": "Views",
+  "name": "Note Views",
+  "description": "Organize notes into live tables by folder, tag and YAML properties. Save reusable filters.",
+  "language": "en",
+  "command.open": "Open Note Views",
+  "command.filter": "Apply view",
+  "command.save": "Save view",
+  "command.load": "Load view",
+  "command.remove": "Delete view",
+  "command.visit": "Open result",
+  "command.refresh": "Refresh results",
+  "command.page": "Change page",
+  "command.more": "Load more notes",
+  "permission.notes.list": "List saved notes in the approved folder.",
+  "permission.notes.read": "Read Markdown notes inside the approved folder.",
+  "permission.notes.open": "Open the source note when selected.",
+  "folder.title": "Notes folder",
+  "folder.description": "Select the root folder. Each view can narrow the search to a subfolder."
+}

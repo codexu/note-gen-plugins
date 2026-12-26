@@ -797,7 +797,6 @@
         "viewFailed": "Não foi possível abrir a visualização",
         "retry": "Tentar novamente",
         "empty": "Nenhum conteúdo",
-        "chat": "Conversa com IA",
         "editor": "Editor",
         "closeView": "Fechar {name}",
         "close": "Fechar",
@@ -1149,7 +1148,6 @@
         "description": "Escolha onde este plugin aparece neste dispositivo. As alterações são imediatas. Ocultar entradas mantém o plugin e seus dados; os comandos continuam disponíveis na paleta de comandos.",
         "locations": {
           "left-sidebar": "Abas da barra lateral esquerda",
-          "right-sidebar": "Abas da barra lateral direita",
           "editor-tab": "Abas do editor",
           "file/context": "Menu de contexto de arquivos",
           "editor/context": "Menu de contexto do editor",

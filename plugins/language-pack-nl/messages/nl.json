@@ -818,7 +818,6 @@
         "viewFailed": "Kan pluginweergave niet openen",
         "retry": "Opnieuw proberen",
         "empty": "Nog geen inhoud",
-        "chat": "AI-chat",
         "editor": "Editor",
         "closeView": "Sluiten {name}",
         "close": "Sluiten",
@@ -1170,7 +1169,6 @@
         "description": "Kies waar deze plugin op dit apparaat verschijnt. Wijzigingen zijn onmiddellijk van toepassing. Verbergen items houdt de plugin en de gegevens ervan; commando’s blijven beschikbaar in het commando palet.",
         "locations": {
           "left-sidebar": "Linker zijbalktabbladen",
-          "right-sidebar": "Rechter zijbalktabbladen",
           "editor-tab": "Editortabbladen",
           "file/context": "Bestandscontextmenu",
           "editor/context": "Editor contextmenu",

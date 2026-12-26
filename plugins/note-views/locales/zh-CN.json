@@ -1,0 +1,20 @@
+{
+  "tabTitle": "视图",
+  "name": "笔记视图",
+  "description": "用目录、标签和 YAML 属性整理动态表格，保存常用筛选条件。",
+  "language": "zh-CN",
+  "command.open": "打开笔记视图",
+  "command.filter": "应用视图",
+  "command.save": "保存视图",
+  "command.load": "切换视图",
+  "command.remove": "删除视图",
+  "command.visit": "打开结果",
+  "command.refresh": "刷新结果",
+  "command.page": "翻页",
+  "command.more": "加载更多笔记",
+  "permission.notes.list": "列出授权目录下已保存的笔记。",
+  "permission.notes.read": "读取授权目录内的 Markdown 笔记。",
+  "permission.notes.open": "点击结果时打开对应笔记。",
+  "folder.title": "笔记目录",
+  "folder.description": "设置可查询的根目录。视图可以进一步筛选子目录。"
+}

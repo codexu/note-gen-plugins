@@ -818,7 +818,6 @@
         "viewFailed": "Không thể mở ô xem bổ sung",
         "retry": "Thử lại",
         "empty": "Chưa có nội dung",
-        "chat": "Tán gẫu trên Al",
         "editor": "Trình biên soạn",
         "closeView": "Đóng {name}",
         "close": "Đóng",
@@ -1170,7 +1169,6 @@
         "description": "Hãy chọn nơi nào trình bổ sung này xuất hiện trên thiết bị này. Thay đổi áp dụng ngay lập tức. Mục nhập ẩn giữ bổ sung và dữ liệu của nó; các lệnh vẫn còn sẵn sàng trong bảng chọn lệnh.",
         "locations": {
           "left-sidebar": "Thanh bên trái",
-          "right-sidebar": "Thanh bên phải",
           "editor-tab": "Thanh soạn thảo",
           "file/context": "Trình đơn ngữ cảnh tập tin",
           "editor/context": "Trình đơn ngữ cảnh soạn thảo",

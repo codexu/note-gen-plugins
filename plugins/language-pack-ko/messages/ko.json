@@ -797,7 +797,6 @@
         "viewFailed": "플러그인 화면을 열 수 없습니다",
         "retry": "다시 시도",
         "empty": "아직 콘텐츠가 없습니다",
-        "chat": "AI 대화",
         "editor": "편집기",
         "closeView": "{name} 닫기",
         "close": "닫기",
@@ -1149,7 +1148,6 @@
         "description": "이 기기에서 플러그인을 표시할 위치를 선택하세요. 변경 사항은 즉시 적용됩니다. 항목을 숨겨도 플러그인과 데이터는 유지되며 명령 팔레트에서 명령을 사용할 수 있습니다.",
         "locations": {
           "left-sidebar": "왼쪽 사이드바 탭",
-          "right-sidebar": "오른쪽 사이드바 탭",
           "editor-tab": "편집기 탭",
           "file/context": "파일 컨텍스트 메뉴",
           "editor/context": "편집기 컨텍스트 메뉴",

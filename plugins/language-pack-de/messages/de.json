@@ -797,7 +797,6 @@
         "viewFailed": "Plugin-Ansicht konnte nicht geöffnet werden",
         "retry": "Erneut versuchen",
         "empty": "Noch keine Inhalte",
-        "chat": "KI-Chat",
         "editor": "Editor",
         "closeView": "{name} schließen",
         "close": "Schließen",
@@ -1149,7 +1148,6 @@
         "description": "Wählen Sie, wo dieses Plugin auf diesem Gerät erscheint. Änderungen gelten sofort. Ausgeblendete Einträge deaktivieren weder das Plugin noch löschen sie Daten. Befehle bleiben in der Befehlspalette verfügbar.",
         "locations": {
           "left-sidebar": "Tabs der linken Seitenleiste",
-          "right-sidebar": "Tabs der rechten Seitenleiste",
           "editor-tab": "Editor-Tabs",
           "file/context": "Datei-Kontextmenü",
           "editor/context": "Editor-Kontextmenü",

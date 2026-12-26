@@ -5,6 +5,9 @@
 - 源码仓库与固定提交 / Source repository and commit:
 - 使用说明与截图 / Usage guide and screenshots:
 - 权限用途、联网行为 / Permissions and network behavior:
+- 新增和移除的权限、授权目录、目标网站 / Changed permissions, folder grants and origins:
+- 消息正文、查询词、模型及数据留存 / Message text, queries, model and retention:
+- 凭据用途、后台任务、撤权与卸载后的远端数据处理 / Credential use, jobs, revocation and remote cleanup:
 - 验证过的 NoteGen 版本与操作系统 / Tested app versions and systems:
 
 ### 作者确认 / Author checklist

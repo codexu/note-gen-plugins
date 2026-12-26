@@ -15,6 +15,47 @@
 
 签名命令见 [官网打包与验证](https://notegen.top/cn/docs/plugins/developers/package-verify)。生成密钥后长期保管私钥；投稿只提供公钥。
 
+## SDK 0.1.15 本地预演 / Local preview
+
+以下命令供使用候选 CLI 的作者在自己项目内预演。私钥放在项目外。用真实材料填好 `submission.json`，其中 `publisherRepository` 是发布者登记仓库，`repository` 必须和插件清单一致。`sourceCommit` 填完整的 40 位小写 SHA，`testedOn` 记录实际验收结果。尖括号都是待填内容。
+
+Use the candidate CLI in your project. Keep the private key outside the project. Replace every placeholder with real evidence. The publisher repository identifies the author. The plugin repository must match the manifest. Use a full lowercase commit SHA and actual test results.
+
+```json
+{
+  "publisherId": "example-author",
+  "publisherName": "Example Author",
+  "publisherRepository": "https://github.com/example/my-plugin",
+  "repository": "https://github.com/example/my-plugin",
+  "packageUrl": "https://github.com/example/my-plugin/releases/download/v0.1.0/com.example.my-plugin-0.1.0.notegen-plugin",
+  "sourceCommit": "<full source commit>",
+  "changelog": "<changes since the previous version>",
+  "buildInstructions": "<tool versions, lockfile and exact commands>",
+  "permissionsReason": "<purpose, scope, destinations, retention and background activity>",
+  "testedOn": "<OS, host, protocol and observed results>"
+}
+```
+
+```sh
+notegen-plugin release prepare
+notegen-plugin release prepare --execute --private-key ../keys/private.pem --public-key ../keys/public.json
+notegen-plugin submit <archive> --dry-run --registry ../note-gen-plugins/community/registry.json --metadata submission.json --public-key ../keys/public.json
+```
+
+用实际签名包路径替换 `<archive>`。输出包含完整登记建议和 PR 草稿。核对新权限、历史版本、发布者和摘要。预演不上传包、不推送、不提交 PR，且不证明远端资产可用。正式开放前请止步于预演。
+
+Replace `<archive>` with the signed package path. Review the full proposed registry, PR text, permissions, history, publisher and digest. A dry run cannot prove that the remote asset is available. It performs no upload, push or PR creation. Stop here until public submissions open.
+
+维护者可用本地已编译的 SDK 检查草稿。将输出的 `registry` 保存为 `draft.json`，将每个待验包按 `<插件 ID>-<版本>.notegen-plugin` 放入独立目录。使用全新的输出目录。未提供的包会报错，不会自动联网补齐。
+
+Maintainers can use the locally compiled SDK with the proposed `registry` saved as `draft.json`. Supply each signed archive as `<plugin-id>-<version>.notegen-plugin` in a separate directory. Use a fresh output location. No remote asset is fetched in this mode.
+
+```sh
+python3 tools/community.py --registry draft.json --offline-packages ../archives \
+  --sdk-cli ../note-gen-plugin-sdk/packages/plugin-cli/dist/bin.js \
+  --artifacts ../preview/packages --output ../preview/catalog.json --review-summary ../preview/review.md
+```
+
 ## 登记格式
 
 `registry.json` 的根字段为 schemaVersion（1）、publishers 和 plugins，未知字段会被拒绝。以下是格式示例，尖括号内容必须替换；它不是可直接提交的数据：

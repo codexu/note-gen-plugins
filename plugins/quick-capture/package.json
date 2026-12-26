@@ -1,0 +1,22 @@
+{
+  "name": "@notegen/plugin-quick-capture",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Preview and append ideas, tasks or selected text to an inbox, daily note or heading.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "notegen-plugin dev",
+    "build": "tsc -p tsconfig.json --noEmit && notegen-plugin build",
+    "plugin:pack": "notegen-plugin pack",
+    "validate": "tsc -p tsconfig.json --noEmit && notegen-plugin validate"
+  },
+  "notegen": {
+    "source": "src/main.ts"
+  },
+  "devDependencies": {
+    "@notegen/plugin-api": "workspace:^0.1.15",
+    "@notegen/plugin-cli": "workspace:^0.1.15",
+    "typescript": "^5.8.3"
+  }
+}

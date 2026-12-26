@@ -1,0 +1,109 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.task-center",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.task-center.open",
+    "onCommand:top.notegen.task-center.filter",
+    "onCommand:top.notegen.task-center.toggle",
+    "onCommand:top.notegen.task-center.visit",
+    "onCommand:top.notegen.task-center.refresh",
+    "onCommand:top.notegen.task-center.page",
+    "onCommand:top.notegen.task-center.more"
+  ],
+  "permissions": {
+    "notes.list": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.list%"
+    },
+    "notes.read": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.read%"
+    },
+    "notes.open": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.open%"
+    },
+    "notes.write": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.write%",
+      "optional": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.task-center.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.task-center.filter",
+        "title": "%command.filter%"
+      },
+      {
+        "id": "top.notegen.task-center.toggle",
+        "title": "%command.toggle%"
+      },
+      {
+        "id": "top.notegen.task-center.visit",
+        "title": "%command.visit%"
+      },
+      {
+        "id": "top.notegen.task-center.refresh",
+        "title": "%command.refresh%"
+      },
+      {
+        "id": "top.notegen.task-center.page",
+        "title": "%command.page%"
+      },
+      {
+        "id": "top.notegen.task-center.more",
+        "title": "%command.more%"
+      }
+    ],
+    "views": [
+      {
+        "id": "top.notegen.task-center.view",
+        "title": "%tabTitle%",
+        "location": "left-sidebar",
+        "icon": "list-todo"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.task-center.folder",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%folder.title%",
+        "description": "%folder.description%",
+        "default": "Notes",
+        "maxLength": 500,
+        "permissionPaths": [
+          "notes.list",
+          "notes.read",
+          "notes.open"
+        ]
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/task-center",
+  "license": "GPL-3.0-or-later"
+}

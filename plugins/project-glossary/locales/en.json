@@ -1,0 +1,16 @@
+{
+  "language": "en",
+  "folderError": "Select an existing glossary folder and grant both list and read access.",
+  "name": "Project Glossary",
+  "description": "Look up definitions in saved Markdown and choose which passages to quote in chat.",
+  "hint": "Type / in chat and choose Project Glossary under Plugin references.",
+  "long": "Use a search term of up to 500 characters.",
+  "empty": "No match. Check the folder, spelling and whether the note has been saved.",
+  "truncated": "Only part of the glossary was searched. Narrow the folder or use a more specific term.",
+  "command.lookup": "Project Glossary",
+  "permission.chat.context.provide": "Receive only your submitted query and offer references for selection.",
+  "permission.notes.list": "Find saved Markdown files in the selected glossary folder.",
+  "permission.notes.read": "Search matching lines within this folder.",
+  "setting.title": "Glossary folder",
+  "setting.description": "Select a folder when granting access. Review permissions again after moving it."
+}

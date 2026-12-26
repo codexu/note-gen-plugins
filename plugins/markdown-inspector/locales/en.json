@@ -1,0 +1,15 @@
+{
+  "tabTitle": "Lint",
+  "name": "Markdown Inspector",
+  "description": "Find heading, list and spacing issues in source mode. Preview fixes before applying them.",
+  "language": "en",
+  "command.open": "Inspect Markdown",
+  "command.visit": "Locate issue",
+  "command.preview": "Preview fixes",
+  "command.apply": "Apply fixes",
+  "command.back": "Back to issues",
+  "command.refresh": "Refresh results",
+  "command.page": "Change page",
+  "permission.editor.read": "Read Markdown in the active editor.",
+  "permission.editor.write": "Select issues and apply confirmed changes."
+}

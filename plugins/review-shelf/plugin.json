@@ -1,0 +1,113 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.review-shelf",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.review-shelf.open",
+    "onCommand:top.notegen.review-shelf.browse",
+    "onCommand:top.notegen.review-shelf.next",
+    "onCommand:top.notegen.review-shelf.add",
+    "onCommand:top.notegen.review-shelf.visit",
+    "onCommand:top.notegen.review-shelf.review",
+    "onCommand:top.notegen.review-shelf.remove",
+    "onCommand:top.notegen.review-shelf.scan",
+    "onCommand:top.notegen.review-shelf.scheduled"
+  ],
+  "permissions": {
+    "notes.list": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.list%"
+    },
+    "notes.open": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.open%"
+    },
+    "tasks.schedule": {
+      "scope": "application",
+      "description": "%permission.tasks.schedule%"
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.review-shelf.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.review-shelf.browse",
+        "title": "%command.browse%"
+      },
+      {
+        "id": "top.notegen.review-shelf.next",
+        "title": "%command.next%"
+      },
+      {
+        "id": "top.notegen.review-shelf.add",
+        "title": "%command.add%"
+      },
+      {
+        "id": "top.notegen.review-shelf.visit",
+        "title": "%command.visit%"
+      },
+      {
+        "id": "top.notegen.review-shelf.review",
+        "title": "%command.review%"
+      },
+      {
+        "id": "top.notegen.review-shelf.remove",
+        "title": "%command.remove%"
+      },
+      {
+        "id": "top.notegen.review-shelf.scan",
+        "title": "%command.scan%"
+      },
+      {
+        "id": "top.notegen.review-shelf.scheduled",
+        "title": "%command.scheduled%"
+      }
+    ],
+    "views": [
+      {
+        "id": "top.notegen.review-shelf.view",
+        "title": "%tabTitle%",
+        "location": "left-sidebar",
+        "icon": "library"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.review-shelf.folder",
+        "title": "%setting.title%",
+        "description": "%setting.description%",
+        "scope": "workspace",
+        "type": "string",
+        "default": "Reading",
+        "maxLength": 500,
+        "permissionPaths": [
+          "notes.list",
+          "notes.open"
+        ]
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/review-shelf",
+  "license": "GPL-3.0-or-later"
+}

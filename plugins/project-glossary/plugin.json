@@ -1,0 +1,65 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.project-glossary",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.project-glossary.lookup"
+  ],
+  "permissions": {
+    "chat.context.provide": {
+      "scope": "application",
+      "description": "%permission.chat.context.provide%"
+    },
+    "notes.list": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.list%"
+    },
+    "notes.read": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.read%"
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.project-glossary.lookup",
+        "title": "%command.lookup%"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.project-glossary.folder",
+        "title": "%setting.title%",
+        "description": "%setting.description%",
+        "scope": "workspace",
+        "type": "string",
+        "default": "Glossary",
+        "maxLength": 500,
+        "permissionPaths": [
+          "notes.list",
+          "notes.read"
+        ]
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/project-glossary",
+  "license": "GPL-3.0-or-later"
+}

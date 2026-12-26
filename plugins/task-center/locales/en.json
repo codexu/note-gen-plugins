@@ -1,0 +1,19 @@
+{
+  "tabTitle": "Tasks",
+  "name": "Task Center",
+  "description": "Review Markdown tasks by date and tag and update the original checkbox.",
+  "language": "en",
+  "command.open": "Open Task Center",
+  "command.filter": "Filter tasks",
+  "command.toggle": "Toggle task",
+  "command.visit": "Open task source",
+  "command.refresh": "Refresh results",
+  "command.page": "Change page",
+  "command.more": "Load more notes",
+  "permission.notes.list": "List saved notes in the approved folder.",
+  "permission.notes.read": "Read Markdown notes inside the approved folder.",
+  "permission.notes.open": "Open the source note when selected.",
+  "permission.notes.write": "Change the selected task checkbox.",
+  "folder.title": "Task folder",
+  "folder.description": "Scan the approved folder and its subfolders. Allow writing there to toggle tasks."
+}

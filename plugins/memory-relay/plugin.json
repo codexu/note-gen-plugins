@@ -1,0 +1,122 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.memory-relay",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.2.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.memory-relay.configure",
+    "onCommand:top.notegen.memory-relay.save",
+    "onCommand:top.notegen.memory-relay.search",
+    "onCommand:top.notegen.memory-relay.clearLocal"
+  ],
+  "permissions": {
+    "chat.message.read": {
+      "scope": "application",
+      "description": "%permission.chat.message.read%"
+    },
+    "chat.context.provide": {
+      "scope": "application",
+      "description": "%permission.chat.context.provide%"
+    },
+    "credentials.use": {
+      "scope": "application",
+      "description": "%permission.credentials.use%",
+      "aliases": [
+        "memory"
+      ],
+      "optional": true
+    },
+    "network.fetch": {
+      "scope": "network-origins",
+      "description": "%permission.network.fetch%",
+      "optional": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.memory-relay.configure",
+        "title": "%command.configure%"
+      },
+      {
+        "id": "top.notegen.memory-relay.save",
+        "title": "%command.save%"
+      },
+      {
+        "id": "top.notegen.memory-relay.search",
+        "title": "%command.search%"
+      },
+      {
+        "id": "top.notegen.memory-relay.clearLocal",
+        "title": "%command.clearLocal%"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.memory-relay.provider",
+        "type": "select",
+        "scope": "workspace",
+        "title": "%provider%",
+        "description": "%providerHelp%",
+        "default": "local",
+        "options": [
+          {
+            "label": "%local%",
+            "value": "local"
+          },
+          {
+            "label": "%mem0%",
+            "value": "mem0"
+          },
+          {
+            "label": "%supermemory%",
+            "value": "supermemory"
+          },
+          {
+            "label": "%custom%",
+            "value": "custom"
+          }
+        ]
+      },
+      {
+        "key": "top.notegen.memory-relay.namespace",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%namespace%",
+        "description": "%namespaceHelp%",
+        "default": "",
+        "maxLength": 100,
+        "placeholder": "team_notes"
+      },
+      {
+        "key": "top.notegen.memory-relay.origin",
+        "title": "%setting.title%",
+        "description": "%setting.description%",
+        "scope": "workspace",
+        "type": "string",
+        "default": "",
+        "maxLength": 255,
+        "placeholder": "https://memory.example.org"
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/memory-relay",
+  "license": "GPL-3.0-or-later"
+}

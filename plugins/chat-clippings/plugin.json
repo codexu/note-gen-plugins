@@ -1,0 +1,75 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.chat-clippings",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onWorkspace:open",
+    "onCommand:top.notegen.chat-clippings.clip",
+    "onCommand:top.notegen.chat-clippings.open",
+    "onCommand:top.notegen.chat-clippings.search",
+    "onCommand:top.notegen.chat-clippings.read",
+    "onCommand:top.notegen.chat-clippings.remove",
+    "onCommand:top.notegen.chat-clippings.clear"
+  ],
+  "permissions": {
+    "chat.message.read": {
+      "scope": "application",
+      "description": "%permission.chat.message.read%"
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.chat-clippings.clip",
+        "title": "%command.clip%"
+      },
+      {
+        "id": "top.notegen.chat-clippings.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.chat-clippings.search",
+        "title": "%command.search%"
+      },
+      {
+        "id": "top.notegen.chat-clippings.read",
+        "title": "%command.view%"
+      },
+      {
+        "id": "top.notegen.chat-clippings.remove",
+        "title": "%command.remove%"
+      },
+      {
+        "id": "top.notegen.chat-clippings.clear",
+        "title": "%command.clear%"
+      }
+    ],
+    "views": [
+      {
+        "id": "top.notegen.chat-clippings.view",
+        "title": "%tabTitle%",
+        "location": "left-sidebar",
+        "icon": "bookmark"
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/chat-clippings",
+  "license": "GPL-3.0-or-later"
+}

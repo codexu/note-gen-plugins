@@ -818,7 +818,6 @@
         "viewFailed": "Nie można otworzyć widoku wtyczki",
         "retry": "Spróbuj ponownie",
         "empty": "Brak treści",
-        "chat": "Rozmowa z AI",
         "editor": "Edytor",
         "closeView": "Zamknij {name}",
         "close": "Zamknij",
@@ -1170,7 +1169,6 @@
         "description": "Wybierz, gdzie ta wtyczka pojawia się na tym urządzeniu. Zmiany mają zastosowanie natychmiast. Ukrywanie wpisów zachowuje wtyczkę i jej dane; polecenia pozostają dostępne w palecie poleceń.",
         "locations": {
           "left-sidebar": "Lewe zakładki boczne",
-          "right-sidebar": "Prawe zakładki boczne",
           "editor-tab": "Karta edytora",
           "file/context": "Menu kontekstowe pliku",
           "editor/context": "Menu kontekstowe edytora",

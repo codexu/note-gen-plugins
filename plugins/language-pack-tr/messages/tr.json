@@ -818,7 +818,6 @@
         "viewFailed": "Eklenti görünümü açmak için kullanılamaz",
         "retry": "Yeniden deneme",
         "empty": "Henüz içerik yok",
-        "chat": "Yapay zekâ sohbeti",
         "editor": "Editor Editor Editor",
         "closeView": "{name}",
         "close": "Kapat",
@@ -1170,7 +1169,6 @@
         "description": "Bu eklentinin bu cihazda nerede göründüğünü seçin. Değişiklikler hemen uygulanır. Hiding girişleri eklentiyi ve verilerini tutar; komut paletinde komutlar kullanılabilir.",
         "locations": {
           "left-sidebar": "Left sidebar sekmeleri",
-          "right-sidebar": "Doğru tarafbar sekmeleri",
           "editor-tab": "Editör sekmeleri",
           "file/context": "File context menu menüsü",
           "editor/context": "Editörlük menüsü",

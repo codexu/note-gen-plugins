@@ -818,7 +818,6 @@
         "viewFailed": "Impossible d’ouvrir la vue du plugin",
         "retry": "Réessayer",
         "empty": "Pas encore de contenu",
-        "chat": "Discussion avec l’IA",
         "editor": "Éditeur",
         "closeView": "Fermer {name}",
         "close": "Fermer",
@@ -1170,7 +1169,6 @@
         "description": "Choisissez l’endroit où ce plugin apparaît sur ce périphérique. Les modifications s’appliquent immédiatement. Les entrées cachent le plugin et ses données; les commandes restent disponibles dans la palette de commandes.",
         "locations": {
           "left-sidebar": "Tables latéraux gauches",
-          "right-sidebar": "Onglets de la barre latérale droite",
           "editor-tab": "onglets de l’éditeur",
           "file/context": "Menu contextuel du fichier",
           "editor/context": "Menu contextuel de l’éditeur",

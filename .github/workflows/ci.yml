@@ -58,5 +58,6 @@ jobs:
             previous_args=(--base-ref "$BASE_SHA" --changes-only)
           fi
           python3 tools/community.py "${previous_args[@]}" \
+            --review-summary "$GITHUB_STEP_SUMMARY" \
             --artifacts "$RUNNER_TEMP/community-packages" \
             --output "$RUNNER_TEMP/community-catalog.json"

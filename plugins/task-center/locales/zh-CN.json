@@ -1,0 +1,19 @@
+{
+  "tabTitle": "任务",
+  "name": "任务中心",
+  "description": "汇总 Markdown 待办，按日期和标签筛选，在原笔记中勾选完成。",
+  "language": "zh-CN",
+  "command.open": "打开任务中心",
+  "command.filter": "筛选任务",
+  "command.toggle": "更新任务状态",
+  "command.visit": "打开任务来源",
+  "command.refresh": "刷新结果",
+  "command.page": "翻页",
+  "command.more": "加载更多笔记",
+  "permission.notes.list": "列出授权目录下已保存的笔记。",
+  "permission.notes.read": "读取授权目录内的 Markdown 笔记。",
+  "permission.notes.open": "点击结果时打开对应笔记。",
+  "permission.notes.write": "只修改点击的任务复选框。",
+  "folder.title": "任务目录",
+  "folder.description": "只扫描已授权目录及其子目录。需要勾选任务时，请为同一目录授权写入。"
+}

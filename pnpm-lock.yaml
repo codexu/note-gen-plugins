@@ -18,7 +18,7 @@ importers:
   .sdk/packages/create-notegen-plugin:
     dependencies:
       '@notegen/plugin-cli':
-        specifier: workspace:^0.1.14
+        specifier: workspace:^0.1.15
         version: link:../plugin-cli
     devDependencies:
       '@types/node':
@@ -41,7 +41,7 @@ importers:
   .sdk/packages/plugin-cli:
     dependencies:
       '@notegen/plugin-api':
-        specifier: workspace:^0.1.14
+        specifier: workspace:^0.1.15
         version: link:../plugin-api
       canonicalize:
         specifier: ^4.0.0
@@ -87,7 +87,7 @@ importers:
   .sdk/packages/plugin-test:
     dependencies:
       '@notegen/plugin-api':
-        specifier: workspace:^0.1.14
+        specifier: workspace:^0.1.15
         version: link:../plugin-api
     devDependencies:
       '@types/node':
@@ -146,6 +146,18 @@ importers:
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
+
+  plugins/chat-clippings:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
 
   plugins/d2:
     dependencies:
@@ -430,6 +442,18 @@ importers:
         specifier: ^5.8.3
         version: 5.9.3
 
+  plugins/markdown-inspector:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
   plugins/markdown-publisher:
     devDependencies:
       '@notegen/plugin-api':
@@ -470,6 +494,18 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
 
+  plugins/memory-relay:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
   plugins/nomnoml:
     dependencies:
       nomnoml:
@@ -489,6 +525,18 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
 
+  plugins/note-views:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
   plugins/plantuml:
     dependencies:
       '@plantuml/core':
@@ -507,6 +555,54 @@ importers:
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
+
+  plugins/project-glossary:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  plugins/quick-capture:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  plugins/review-shelf:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  plugins/task-center:
+    devDependencies:
+      '@notegen/plugin-api':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-api
+      '@notegen/plugin-cli':
+        specifier: workspace:^0.1.15
+        version: link:../../.sdk/packages/plugin-cli
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
 
   plugins/templates:
     devDependencies:

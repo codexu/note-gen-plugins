@@ -1,0 +1,15 @@
+{
+  "tabTitle": "体检",
+  "name": "Markdown 体检",
+  "description": "检查源码中的标题、列表和空白，定位问题并预览可撤销的修改。",
+  "language": "zh-CN",
+  "command.open": "检查 Markdown",
+  "command.visit": "定位问题",
+  "command.preview": "预览修复",
+  "command.apply": "应用修复",
+  "command.back": "返回检查结果",
+  "command.refresh": "刷新结果",
+  "command.page": "翻页",
+  "permission.editor.read": "读取当前编辑器的 Markdown 源码。",
+  "permission.editor.write": "定位问题并应用你确认的修改。"
+}

@@ -1,0 +1,111 @@
+{
+  "manifestVersion": 1,
+  "id": "top.notegen.quick-capture",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.13",
+  "minAppVersion": "0.42.0",
+  "platforms": [
+    "desktop"
+  ],
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onCommand:top.notegen.quick-capture.open",
+    "onCommand:top.notegen.quick-capture.selection",
+    "onCommand:top.notegen.quick-capture.preview",
+    "onCommand:top.notegen.quick-capture.commit",
+    "onCommand:top.notegen.quick-capture.back"
+  ],
+  "permissions": {
+    "notes.read": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.read%"
+    },
+    "notes.write": {
+      "scope": "workspace-folder",
+      "description": "%permission.notes.write%"
+    },
+    "editor.read": {
+      "scope": "active-editor",
+      "description": "%permission.editor.read%",
+      "optional": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "top.notegen.quick-capture.open",
+        "title": "%command.open%"
+      },
+      {
+        "id": "top.notegen.quick-capture.selection",
+        "title": "%command.selection%"
+      },
+      {
+        "id": "top.notegen.quick-capture.preview",
+        "title": "%command.preview%"
+      },
+      {
+        "id": "top.notegen.quick-capture.commit",
+        "title": "%command.commit%"
+      },
+      {
+        "id": "top.notegen.quick-capture.back",
+        "title": "%command.back%"
+      }
+    ],
+    "menus": [
+      {
+        "location": "editor/selection",
+        "command": "top.notegen.quick-capture.selection",
+        "when": "editor == markdown && selection == true"
+      },
+      {
+        "location": "editor/context",
+        "command": "top.notegen.quick-capture.open",
+        "when": "editor == markdown"
+      }
+    ],
+    "settings": [
+      {
+        "key": "top.notegen.quick-capture.inbox",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%inbox.title%",
+        "description": "%inbox.description%",
+        "default": "Notes/Inbox.md",
+        "maxLength": 500
+      },
+      {
+        "key": "top.notegen.quick-capture.daily",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%daily.title%",
+        "description": "%daily.description%",
+        "default": "Daily/{{year}}/{{month}}/{{date}}.md",
+        "maxLength": 500
+      },
+      {
+        "key": "top.notegen.quick-capture.zone",
+        "type": "string",
+        "scope": "workspace",
+        "title": "%zone.title%",
+        "description": "%zone.description%",
+        "default": "system",
+        "maxLength": 500
+      }
+    ]
+  },
+  "defaultLocale": "en",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "author": {
+    "name": "NoteGen",
+    "url": "https://notegen.top"
+  },
+  "repository": "https://github.com/codexu/note-gen-plugins/tree/main/plugins/quick-capture",
+  "license": "GPL-3.0-or-later"
+}

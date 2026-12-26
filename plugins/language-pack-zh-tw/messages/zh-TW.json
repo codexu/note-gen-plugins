@@ -797,7 +797,6 @@
         "viewFailed": "無法開啟外掛視圖",
         "retry": "重試",
         "empty": "暫無內容",
-        "chat": "AI 對話",
         "editor": "編輯器",
         "closeView": "關閉 {name}",
         "close": "關閉",
@@ -1149,7 +1148,6 @@
         "description": "控制此外掛在各處的入口，儲存至目前裝置並立即生效。隱藏入口不會停用外掛或刪除資料，仍可使用命令面板。",
         "locations": {
           "left-sidebar": "左側邊欄分頁",
-          "right-sidebar": "右側邊欄分頁",
           "editor-tab": "編輯器分頁",
           "file/context": "檔案右鍵選單",
           "editor/context": "編輯器右鍵選單",
